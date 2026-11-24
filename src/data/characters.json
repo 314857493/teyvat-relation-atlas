@@ -1,0 +1,4313 @@
+[
+  {
+    "id": "aether",
+    "name": "空",
+    "en": "Aether",
+    "avatar": "avatars/UI_AvatarIcon_PlayerBoy.webp",
+    "nation": "旅行者",
+    "regionOrder": 0,
+    "element": "多元素",
+    "elementColor": "#f3d28a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      10,
+      29
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-28",
+    "title": "异世而来的旅人",
+    "description": "从世界之外漂流而来的旅行者，在提瓦特寻找失散的血亲。与派蒙一同旅行，旅程中结识了七国的众多伙伴。",
+    "constellation": "旅人座",
+    "faction": "旅行者",
+    "cv": "龙",
+    "degree": 47,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%A9%BA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000005"
+      }
+    ]
+  },
+  {
+    "id": "paimon",
+    "name": "派蒙",
+    "en": "Paimon",
+    "avatar": "avatars/UI_AvatarIcon_Paimon.webp",
+    "nation": "旅行者",
+    "regionOrder": 0,
+    "element": "无",
+    "elementColor": "#c8c2b4",
+    "rarity": 0,
+    "weapon": "—",
+    "birthday": null,
+    "release": 1601244000,
+    "releaseDate": "2020-09-28",
+    "title": "最好的伙伴",
+    "description": "旅行者在提瓦特结识的第一位伙伴，也是旅程中最忠实的同行者。贪吃、爱财、好奇心旺盛，却总在最关键的时候站在旅行者身边。",
+    "constellation": "—",
+    "faction": "旅行者",
+    "cv": "多多poi",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B4%BE%E8%92%99"
+      }
+    ]
+  },
+  {
+    "id": "lumine",
+    "name": "荧",
+    "en": "Lumine",
+    "avatar": "avatars/UI_AvatarIcon_PlayerGirl.webp",
+    "nation": "旅行者",
+    "regionOrder": 0,
+    "element": "多元素",
+    "elementColor": "#f3d28a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      10,
+      29
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-28",
+    "title": "异世而来的旅人",
+    "description": "与兄长空失散的血亲，在提瓦特以「反主」的身份行走。兄妹重逢，是这段旅程最深处的牵挂。 作为「反主」，她的故事主要围绕深渊教团与戴因斯雷布展开，与可玩角色的直接交集相对较少。",
+    "constellation": "旅人座",
+    "faction": "旅行者",
+    "cv": "宴宁",
+    "degree": 2,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8D%A7"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000007"
+      }
+    ]
+  },
+  {
+    "id": "10000021",
+    "name": "安柏",
+    "en": "Amber",
+    "avatar": "avatars/UI_AvatarIcon_Ambor.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      8,
+      10
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "飞行冠军",
+    "description": "永远充满活力的女孩，骑士团最优秀，同时也是最后的侦察骑士。",
+    "constellation": "小兔座",
+    "faction": "西风骑士团",
+    "cv": "蔡书瑾",
+    "degree": 16,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%AE%89%E6%9F%8F"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000021"
+      }
+    ]
+  },
+  {
+    "id": "10000014",
+    "name": "芭芭拉",
+    "en": "Barbara",
+    "avatar": "avatars/UI_AvatarIcon_Barbara.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      7,
+      5
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "闪耀偶像",
+    "description": "蒙德城的大家都喜欢芭芭拉。「偶像」这个词是她从一本杂志里看到的。",
+    "constellation": "金杯座",
+    "faction": "西风教会",
+    "cv": "宋媛媛",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8A%AD%E8%8A%AD%E6%8B%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000014"
+      }
+    ]
+  },
+  {
+    "id": "10000032",
+    "name": "班尼特",
+    "en": "Bennett",
+    "avatar": "avatars/UI_AvatarIcon_Bennett.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      2,
+      29
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "命运试金石",
+    "description": "蒙德的冒险家少年，拥有与他的善良毫不相称的霉运。",
+    "constellation": "险路座",
+    "faction": "冒险家协会",
+    "cv": "穆雪婷",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%8F%AD%E5%B0%BC%E7%89%B9"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000032"
+      }
+    ]
+  },
+  {
+    "id": "10000016",
+    "name": "迪卢克",
+    "en": "Diluc",
+    "avatar": "avatars/UI_AvatarIcon_Diluc.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      4,
+      30
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "晨曦的暗面",
+    "description": "坐拥蒙德大半酒业的贵公子，财力、人望、能力都令人无法小觑。",
+    "constellation": "夜枭座",
+    "faction": "晨曦酒庄",
+    "cv": "马洋",
+    "degree": 16,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BF%AA%E5%8D%A2%E5%85%8B"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000016"
+      }
+    ]
+  },
+  {
+    "id": "10000031",
+    "name": "菲谢尔",
+    "en": "Fischl",
+    "avatar": "avatars/UI_AvatarIcon_Fischl.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      5,
+      27
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "断罪皇女！！",
+    "description": "自称「断罪之皇女」，与名为奥兹的漆黑夜鸦同行的神秘少女。",
+    "constellation": "幻鸦座",
+    "faction": "冒险家协会",
+    "cv": "Mace&赵悦程",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8F%B2%E8%B0%A2%E5%B0%94"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000031"
+      }
+    ]
+  },
+  {
+    "id": "10000015",
+    "name": "凯亚",
+    "en": "Kaeya",
+    "avatar": "avatars/UI_AvatarIcon_Kaeya.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      11,
+      30
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "寒风剑士",
+    "description": "异国面容的剑斗士，西风骑士团的头脑派人物。",
+    "constellation": "孔雀羽座",
+    "faction": "西风骑士团",
+    "cv": "孙晔",
+    "degree": 19,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%87%AF%E4%BA%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000015"
+      }
+    ]
+  },
+  {
+    "id": "10000029",
+    "name": "可莉",
+    "en": "Klee",
+    "avatar": "avatars/UI_AvatarIcon_Klee.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      7,
+      27
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "逃跑的太阳",
+    "description": "西风骑士团禁闭室的常客，蒙德的爆破大师。人称「逃跑的太阳」。",
+    "constellation": "四叶草座",
+    "faction": "西风骑士团",
+    "cv": "花玲",
+    "degree": 22,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8F%AF%E8%8E%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000029"
+      }
+    ]
+  },
+  {
+    "id": "10000020",
+    "name": "雷泽",
+    "en": "Razor",
+    "avatar": "avatars/UI_AvatarIcon_Razor.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      9,
+      9
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "狼少年",
+    "description": "住在蒙德地区奔狼领，远离城市与人群，和狼一同生活的少年。直觉锐利，身姿迅捷。",
+    "constellation": "小狼座",
+    "faction": "奔狼领",
+    "cv": "周帅",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%9B%B7%E6%B3%BD"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000020"
+      }
+    ]
+  },
+  {
+    "id": "10000006",
+    "name": "丽莎",
+    "en": "Lisa",
+    "avatar": "avatars/UI_AvatarIcon_Lisa.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      6,
+      9
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "蔷薇魔女",
+    "description": "慵懒而博学的图书管理员，须弥教令院「两百年一见」的天才毕业生。",
+    "constellation": "沙漏座",
+    "faction": "西风骑士团",
+    "cv": "钟可",
+    "degree": 22,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%B8%BD%E8%8E%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000006"
+      }
+    ]
+  },
+  {
+    "id": "10000041",
+    "name": "莫娜",
+    "en": "Mona",
+    "avatar": "avatars/UI_AvatarIcon_Mona.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      8,
+      31
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "星天水镜",
+    "description": "神秘的少女占星术士，声称自己是「伟大的占星术士莫娜」，拥有与名号相符的不俗实力，博学而高傲。",
+    "constellation": "映天座",
+    "faction": "蒙德城",
+    "cv": "陈婷婷",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8E%AB%E5%A8%9C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000041"
+      }
+    ]
+  },
+  {
+    "id": "10000034",
+    "name": "诺艾尔",
+    "en": "Noelle",
+    "avatar": "avatars/UI_AvatarIcon_Noel.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      3,
+      21
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "未授勋之花",
+    "description": "「西风骑士团」的可靠女仆，梦想有一天能成为正式的骑士。",
+    "constellation": "心护座",
+    "faction": "西风骑士团",
+    "cv": "宴宁",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%AF%BA%E8%89%BE%E5%B0%94"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000034"
+      }
+    ]
+  },
+  {
+    "id": "10000003",
+    "name": "琴",
+    "en": "Jean",
+    "avatar": "avatars/UI_AvatarIcon_Qin.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      14
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "蒲公英骑士",
+    "description": "正直严谨的蒲公英骑士，蒙德西风骑士团的代理团长。",
+    "constellation": "幼狮座",
+    "faction": "西风骑士团",
+    "cv": "林簌",
+    "degree": 22,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%90%B4"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000003"
+      }
+    ]
+  },
+  {
+    "id": "10000043",
+    "name": "砂糖",
+    "en": "Sucrose",
+    "avatar": "avatars/UI_AvatarIcon_Sucrose.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      11,
+      26
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "无害甜度",
+    "description": "对万物充满好奇的炼金术士，「生物炼金」学派的研究者。",
+    "constellation": "烧瓶座",
+    "faction": "西风骑士团",
+    "cv": "小敢",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%A0%82%E7%B3%96"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000043"
+      }
+    ]
+  },
+  {
+    "id": "10000022",
+    "name": "温迪",
+    "en": "Venti",
+    "avatar": "avatars/UI_AvatarIcon_Venti.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      6,
+      16
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "风色诗人",
+    "description": "蒙德城诸多吟游诗人中的一位，自由自在地穿行在街头巷尾。",
+    "constellation": "歌仙座",
+    "faction": "蒙德城",
+    "cv": "喵酱",
+    "degree": 22,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B8%A9%E8%BF%AA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000022"
+      }
+    ]
+  },
+  {
+    "id": "10000039",
+    "name": "迪奥娜",
+    "en": "Diona",
+    "avatar": "avatars/UI_AvatarIcon_Diona.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      1,
+      18
+    ],
+    "release": 1605060000,
+    "releaseDate": "2020-11-11",
+    "title": "猫尾特调",
+    "description": "遗传了稀薄的「非人」血统的少女，「猫尾酒馆」的超人气调酒师。",
+    "constellation": "小猫座",
+    "faction": "猫尾酒馆",
+    "cv": "诺亚",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BF%AA%E5%A5%A5%E5%A8%9C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000039"
+      }
+    ]
+  },
+  {
+    "id": "10000038",
+    "name": "阿贝多",
+    "en": "Albedo",
+    "avatar": "avatars/UI_AvatarIcon_Albedo.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      9,
+      13
+    ],
+    "release": 1608588000,
+    "releaseDate": "2020-12-21",
+    "title": "白垩之子",
+    "description": "西风骑士团首席炼金术士兼调查小队队长，被称做「白垩之子」的天才。",
+    "constellation": "白垩之子座",
+    "faction": "西风骑士团",
+    "cv": "Mace",
+    "degree": 18,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%98%BF%E8%B4%9D%E5%A4%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000038"
+      }
+    ]
+  },
+  {
+    "id": "10000045",
+    "name": "罗莎莉亚",
+    "en": "Rosaria",
+    "avatar": "avatars/UI_AvatarIcon_Rosaria.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      1,
+      24
+    ],
+    "release": 1617721200,
+    "releaseDate": "2021-04-06",
+    "title": "棘冠恩典",
+    "description": "除了打扮哪里都不像神职人员的修女。冷淡的言行中透着锐利。总是单独行动。",
+    "constellation": "荆冠座",
+    "faction": "西风教会",
+    "cv": "张安琪",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%BD%97%E8%8E%8E%E8%8E%89%E4%BA%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000045"
+      }
+    ]
+  },
+  {
+    "id": "10000051",
+    "name": "优菈",
+    "en": "Eula",
+    "avatar": "avatars/UI_AvatarIcon_Eula.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      10,
+      25
+    ],
+    "release": 1621350000,
+    "releaseDate": "2021-05-18",
+    "title": "浪沫的旋舞",
+    "description": "古老家族出身的「浪花骑士」，西风骑士团游击小队队长。身为旧贵族后裔却加入了堪称死对头的西风骑士团，该事件至今仍是蒙德一大谜团。",
+    "constellation": "浪沫座",
+    "faction": "西风骑士团",
+    "cv": "子音",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BC%98%E8%8F%88"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000051"
+      }
+    ]
+  },
+  {
+    "id": "10000080",
+    "name": "米卡",
+    "en": "Mika",
+    "avatar": "avatars/UI_AvatarIcon_Mika.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      8,
+      11
+    ],
+    "release": 1679414400,
+    "releaseDate": "2023-03-21",
+    "title": "晴霜的标绘",
+    "description": "平凡家庭出身的年轻骑士，在小队中担任「前进测绘员」一职。为人低调，谨小慎微。",
+    "constellation": "林鸽座",
+    "faction": "西风骑士团",
+    "cv": "邓宥希",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%B1%B3%E5%8D%A1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000080"
+      }
+    ]
+  },
+  {
+    "id": "10000115",
+    "name": "塔利雅",
+    "en": "Dahlia",
+    "avatar": "avatars/UI_AvatarIcon_Dahlia.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      5,
+      25
+    ],
+    "release": 1750107600,
+    "releaseDate": "2025-06-16",
+    "title": "颂礼祝祭",
+    "description": "西风教会的助祭，风神在教会的代行人。",
+    "constellation": "礼赞歌座",
+    "faction": "西风教会",
+    "cv": "风袖",
+    "degree": 7,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A1%94%E5%88%A9%E9%9B%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000115"
+      }
+    ]
+  },
+  {
+    "id": "10000123",
+    "name": "杜林",
+    "en": "Durin",
+    "avatar": "avatars/UI_AvatarIcon_Durin.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      14
+    ],
+    "release": 1764626400,
+    "releaseDate": "2025-12-01",
+    "title": "「不熄灭的火」",
+    "description": "在魔女M笔下诞生的龙，最终来到了人类的世界。而他的「故事」，也仍在继续。",
+    "constellation": "赤龙座",
+    "faction": "魔女会",
+    "cv": "陶典",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%9D%9C%E6%9E%97"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000123"
+      }
+    ]
+  },
+  {
+    "id": "10000128",
+    "name": "法尔伽",
+    "en": "Varka",
+    "avatar": "avatars/UI_AvatarIcon_Varka.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      2,
+      17
+    ],
+    "release": 1771884000,
+    "releaseDate": "2026-02-23",
+    "title": "北风骑士",
+    "description": "西风骑士团大团长，守护蒙德的北风骑士。",
+    "constellation": "天狼座",
+    "faction": "西风骑士团",
+    "cv": "郝祥海",
+    "degree": 27,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B3%95%E5%B0%94%E4%BC%BD"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000128"
+      }
+    ]
+  },
+  {
+    "id": "10000132",
+    "name": "布伦妮",
+    "en": "Prune",
+    "avatar": "avatars/UI_AvatarIcon_Prune.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      11,
+      20
+    ],
+    "release": 1779138000,
+    "releaseDate": "2026-05-18",
+    "title": "稚梦归心",
+    "description": "小小的「魔女猎人」。从挪德卡莱跋涉而来，只为了讨伐那位在她口中以大欺小、无恶不作的魔女。",
+    "constellation": "魔塔座",
+    "faction": "蒙德城",
+    "cv": "宴宁",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%B8%83%E4%BC%A6%E5%A6%AE"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000132"
+      }
+    ]
+  },
+  {
+    "id": "10000129",
+    "name": "洛恩",
+    "en": "Lohen",
+    "avatar": "avatars/UI_AvatarIcon_Lohen.webp",
+    "nation": "蒙德",
+    "regionOrder": 1,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      4,
+      3
+    ],
+    "release": 1781017200,
+    "releaseDate": "2026-06-09",
+    "title": "恣锐锋镞",
+    "description": "西风骑士团远程小队副队长，行事不拘一格，钟情于非常规战术的骑士。",
+    "constellation": "狡兔座",
+    "faction": "西风骑士团",
+    "cv": "林婧南",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B4%9B%E6%81%A9"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000129"
+      }
+    ]
+  },
+  {
+    "id": "10000024",
+    "name": "北斗",
+    "en": "Beidou",
+    "avatar": "avatars/UI_AvatarIcon_Beidou.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      2,
+      14
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "无冕的龙王",
+    "description": "武装船队「南十字」的首领，豪快的大姐头。",
+    "constellation": "南天海山座",
+    "faction": "南十字船队",
+    "cv": "唐雅菁",
+    "degree": 16,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8C%97%E6%96%97"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000024"
+      }
+    ]
+  },
+  {
+    "id": "10000042",
+    "name": "刻晴",
+    "en": "Keqing",
+    "avatar": "avatars/UI_AvatarIcon_Keqing.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      11,
+      20
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "霆霓快雨",
+    "description": "璃月七星之一，玉衡星。对「帝君一言而决的璃月」颇有微词——但实际上，神挺欣赏她这样的人。",
+    "constellation": "金紫定垂座",
+    "faction": "璃月七星",
+    "cv": "谢莹",
+    "degree": 19,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%88%BB%E6%99%B4"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000042"
+      }
+    ]
+  },
+  {
+    "id": "10000027",
+    "name": "凝光",
+    "en": "Ningguang",
+    "avatar": "avatars/UI_AvatarIcon_Ningguang.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      8,
+      26
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "掩月天权",
+    "description": "「璃月七星」中的「天权」，其名下财富之多，全大陆鲜有人能望其项背。",
+    "constellation": "玑衡仪座",
+    "faction": "璃月七星",
+    "cv": "杜冥鸦",
+    "degree": 18,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%87%9D%E5%85%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000027"
+      }
+    ]
+  },
+  {
+    "id": "10000035",
+    "name": "七七",
+    "en": "Qiqi",
+    "avatar": "avatars/UI_AvatarIcon_Qiqi.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      3
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "冻冻回魂夜",
+    "description": "药庐「不卜庐」的采药姑娘兼学徒，面色苍白如纸的不死之人。话很少，也没有什么表情。",
+    "constellation": "三清铃座",
+    "faction": "不卜庐",
+    "cv": "宴宁",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%B8%83%E4%B8%83"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000035"
+      }
+    ]
+  },
+  {
+    "id": "10000023",
+    "name": "香菱",
+    "en": "Xiangling",
+    "avatar": "avatars/UI_AvatarIcon_Xiangling.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      11,
+      2
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "万民百味",
+    "description": "来自璃月、名声在外的少女厨师，对料理之道极具热情，拿手麻辣菜肴堪称一绝。",
+    "constellation": "长杓座",
+    "faction": "万民堂",
+    "cv": "小N",
+    "degree": 18,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%A6%99%E8%8F%B1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000023"
+      }
+    ]
+  },
+  {
+    "id": "10000025",
+    "name": "行秋",
+    "en": "Xingqiu",
+    "avatar": "avatars/UI_AvatarIcon_Xingqiu.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      10,
+      9
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "少年春衫薄",
+    "description": "经常能在书摊看到的少年人。手执长剑，胸中常怀侠义之心。",
+    "constellation": "锦织座",
+    "faction": "飞云商会",
+    "cv": "唐雅菁",
+    "degree": 17,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%A1%8C%E7%A7%8B"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000025"
+      }
+    ]
+  },
+  {
+    "id": "10000036",
+    "name": "重云",
+    "en": "Chongyun",
+    "avatar": "avatars/UI_AvatarIcon_Chongyun.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      9,
+      7
+    ],
+    "release": 1601244000,
+    "releaseDate": "2020-09-27",
+    "title": "雪融有踪",
+    "description": "驱邪世家出身的年轻方士，为压制自身的「纯阳之体」费尽心思。",
+    "constellation": "乾坤锋座",
+    "faction": "天衡方士",
+    "cv": "kinsen",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%87%8D%E4%BA%91"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000036"
+      }
+    ]
+  },
+  {
+    "id": "10000044",
+    "name": "辛焱",
+    "en": "Xinyan",
+    "avatar": "avatars/UI_AvatarIcon_Xinyan.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      10,
+      16
+    ],
+    "release": 1606874400,
+    "releaseDate": "2020-12-02",
+    "title": "燥热旋律",
+    "description": "璃月港唯一的摇滚乐手，以音乐和热情歌颂着对「成见」的反抗。",
+    "constellation": "红檀四弦座",
+    "faction": "「红弦」",
+    "cv": "王雅欣",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BE%9B%E7%84%B1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000044"
+      }
+    ]
+  },
+  {
+    "id": "10000030",
+    "name": "钟离",
+    "en": "Zhongli",
+    "avatar": "avatars/UI_AvatarIcon_Zhongli.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      12,
+      31
+    ],
+    "release": 1606874400,
+    "releaseDate": "2020-12-02",
+    "title": "尘世闲游",
+    "description": "被「往生堂」请来的神秘客人，知识渊博，对各种事物都颇有见地。",
+    "constellation": "岩王帝君座",
+    "faction": "璃月港",
+    "cv": "彭博",
+    "degree": 26,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%92%9F%E7%A6%BB"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000030"
+      }
+    ]
+  },
+  {
+    "id": "10000037",
+    "name": "甘雨",
+    "en": "Ganyu",
+    "avatar": "avatars/UI_AvatarIcon_Ganyu.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      12,
+      2
+    ],
+    "release": 1610467200,
+    "releaseDate": "2021-01-12",
+    "title": "循循守月",
+    "description": "月海亭的秘书，体内流淌着仙兽「麒麟」的血脉。",
+    "constellation": "仙麟座",
+    "faction": "月海亭",
+    "cv": "林簌",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%94%98%E9%9B%A8"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000037"
+      }
+    ]
+  },
+  {
+    "id": "10000026",
+    "name": "魈",
+    "en": "Xiao",
+    "avatar": "avatars/UI_AvatarIcon_Xiao.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      4,
+      17
+    ],
+    "release": 1612216800,
+    "releaseDate": "2021-02-01",
+    "title": "护法夜叉",
+    "description": "守护璃月的仙人，「夜叉」。美号「降魔大圣」，妙称「护法夜叉大将」。",
+    "constellation": "金翅鹏王座",
+    "faction": "璃月仙人",
+    "cv": "kinsen",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%AD%88"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000026"
+      }
+    ]
+  },
+  {
+    "id": "10000046",
+    "name": "胡桃",
+    "en": "Hu Tao",
+    "avatar": "avatars/UI_AvatarIcon_Hutao.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      7,
+      15
+    ],
+    "release": 1614700800,
+    "releaseDate": "2021-03-02",
+    "title": "雪霁梅香",
+    "description": "「往生堂」七十七代堂主，年纪轻轻就已主掌璃月的葬仪事务。",
+    "constellation": "引蝶座",
+    "faction": "往生堂",
+    "cv": "陶典",
+    "degree": 18,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%83%A1%E6%A1%83"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000046"
+      }
+    ]
+  },
+  {
+    "id": "10000048",
+    "name": "烟绯",
+    "en": "Yanfei",
+    "avatar": "avatars/UI_AvatarIcon_Feiyan.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      7,
+      28
+    ],
+    "release": 1619470800,
+    "releaseDate": "2021-04-26",
+    "title": "智明无邪",
+    "description": "活跃在璃月港的知名律法咨询师，混有仙兽血脉的精明少女。",
+    "constellation": "法兽座",
+    "faction": "烟绯律法咨询事务所",
+    "cv": "苏子芜",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%83%9F%E7%BB%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000048"
+      }
+    ]
+  },
+  {
+    "id": "10000063",
+    "name": "申鹤",
+    "en": "Shenhe",
+    "avatar": "avatars/UI_AvatarIcon_Shenhe.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      3,
+      10
+    ],
+    "release": 1641333600,
+    "releaseDate": "2022-01-04",
+    "title": "孤辰茕怀",
+    "description": "气质出尘的仙家子弟。隐修在璃月群山之间，个性也如仙人般淡漠疏离。",
+    "constellation": "愁疏座",
+    "faction": "留云借风真君洞天",
+    "cv": "秦紫翼",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%94%B3%E9%B9%A4"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000063"
+      }
+    ]
+  },
+  {
+    "id": "10000064",
+    "name": "云堇",
+    "en": "Yun Jin",
+    "avatar": "avatars/UI_AvatarIcon_Yunjin.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      5,
+      21
+    ],
+    "release": 1641333600,
+    "releaseDate": "2022-01-04",
+    "title": "红毹婵娟",
+    "description": "集剧作与演唱能力于一身的璃月戏曲名角。风格自成一派，雅致柔美，恰如其人。",
+    "constellation": "虹章座",
+    "faction": "云翰社",
+    "cv": "贺文潇&杨扬",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BA%91%E5%A0%87"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000064"
+      }
+    ]
+  },
+  {
+    "id": "10000060",
+    "name": "夜兰",
+    "en": "Yelan",
+    "avatar": "avatars/UI_AvatarIcon_Yelan.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      4,
+      20
+    ],
+    "release": 1653944400,
+    "releaseDate": "2022-05-30",
+    "title": "兰生幽谷",
+    "description": "自称供职于总务司的神秘人士，却又是总务司名录里的「不存在之人」。",
+    "constellation": "幽客座",
+    "faction": "岩上茶室",
+    "cv": "徐慧",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A4%9C%E5%85%B0"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000060"
+      }
+    ]
+  },
+  {
+    "id": "10000077",
+    "name": "瑶瑶",
+    "en": "Yaoyao",
+    "avatar": "avatars/UI_AvatarIcon_Yaoyao.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      3,
+      6
+    ],
+    "release": 1673906400,
+    "releaseDate": "2023-01-16",
+    "title": "仙蕊玲珑",
+    "description": "歌尘浪市真君膝下最年幼的弟子，温柔体贴的「小大人」。",
+    "constellation": "木樨座",
+    "faction": "歌尘浪市真君洞天",
+    "cv": "刘颐诺",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%91%B6%E7%91%B6"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000077"
+      }
+    ]
+  },
+  {
+    "id": "10000082",
+    "name": "白术",
+    "en": "Baizhu",
+    "avatar": "avatars/UI_AvatarIcon_Baizhuer.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      4,
+      25
+    ],
+    "release": 1683039600,
+    "releaseDate": "2023-05-02",
+    "title": "遵生合和",
+    "description": "药庐「不卜庐」的主人，随身悬着名为「长生」的白蛇。精于药石，深于城府。",
+    "constellation": "悬壶座",
+    "faction": "不卜庐",
+    "cv": "秦且歌&王晓彤",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%99%BD%E6%9C%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000082"
+      }
+    ]
+  },
+  {
+    "id": "10000092",
+    "name": "嘉明",
+    "en": "Gaming",
+    "avatar": "avatars/UI_AvatarIcon_Gaming.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      12,
+      22
+    ],
+    "release": 1706565600,
+    "releaseDate": "2024-01-29",
+    "title": "骏猊頕首",
+    "description": "剑匣镖局的镖师，威水舞兽队的话事人。",
+    "constellation": "醒狮座",
+    "faction": "剑匣镖局",
+    "cv": "谢莹",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%98%89%E6%98%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000092"
+      }
+    ]
+  },
+  {
+    "id": "10000093",
+    "name": "闲云",
+    "en": "Xianyun",
+    "avatar": "avatars/UI_AvatarIcon_Liuyun.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      4,
+      11
+    ],
+    "release": 1706565600,
+    "releaseDate": "2024-01-29",
+    "title": "鸾音鹤信",
+    "description": "绝云仙众「三眼五显仙人」之一，雅号「留云借风真君」。擅使机关奇术，心向红尘烟火，正以「闲云」之名行走人间。",
+    "constellation": "闲鹤座",
+    "faction": "奥藏山",
+    "cv": "秦紫翼",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%97%B2%E4%BA%91"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000093"
+      }
+    ]
+  },
+  {
+    "id": "10000108",
+    "name": "蓝砚",
+    "en": "Lan Yan",
+    "avatar": "avatars/UI_AvatarIcon_Lanyan.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      1,
+      6
+    ],
+    "release": 1737475200,
+    "releaseDate": "2025-01-21",
+    "title": "翦玉编春",
+    "description": "沉玉谷来的藤编师，神清骨秀，像山间清泉一般灵动。",
+    "constellation": "玄燕座",
+    "faction": "沉玉谷",
+    "cv": "刘十四",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%93%9D%E7%A0%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000108"
+      }
+    ]
+  },
+  {
+    "id": "10000126",
+    "name": "兹白",
+    "en": "Zibai",
+    "avatar": "avatars/UI_AvatarIcon_Zibai.webp",
+    "nation": "璃月",
+    "regionOrder": 2,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      5,
+      15
+    ],
+    "release": 1770134400,
+    "releaseDate": "2026-02-03",
+    "title": "驹隙隐泉",
+    "description": "璃月传说中的白马仙人，其名为兹白，璃月仙话中最神秘的一位。",
+    "constellation": "白驹座",
+    "faction": "璃月港",
+    "cv": "Mace",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%85%B9%E7%99%BD"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000126"
+      }
+    ]
+  },
+  {
+    "id": "10000047",
+    "name": "枫原万叶",
+    "en": "Kaedehara Kazuha",
+    "avatar": "avatars/UI_AvatarIcon_Kazuha.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      10,
+      29
+    ],
+    "release": 1624978800,
+    "releaseDate": "2021-06-29",
+    "title": "红叶逐荒波",
+    "description": "来自稻妻的浪人武士，如今栖身于璃月船队「南十字」中。性情温和而洒脱，心中埋藏着许多往事。",
+    "constellation": "枫红座",
+    "faction": "南十字船队",
+    "cv": "斑马",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%9E%AB%E5%8E%9F%E4%B8%87%E5%8F%B6"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000047"
+      }
+    ]
+  },
+  {
+    "id": "10000002",
+    "name": "神里绫华",
+    "en": "Kamisato Ayaka",
+    "avatar": "avatars/UI_AvatarIcon_Ayaka.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      9,
+      28
+    ],
+    "release": 1626814800,
+    "releaseDate": "2021-07-20",
+    "title": "白鹭霜华",
+    "description": "稻妻「社奉行」神里家的大小姐。端庄而文雅，聪慧又坚韧。",
+    "constellation": "雪鹤座",
+    "faction": "社奉行",
+    "cv": "小N",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%A5%9E%E9%87%8C%E7%BB%AB%E5%8D%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000002"
+      }
+    ]
+  },
+  {
+    "id": "10000049",
+    "name": "宵宫",
+    "en": "Yoimiya",
+    "avatar": "avatars/UI_AvatarIcon_Yoimiya.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      6,
+      21
+    ],
+    "release": 1628607600,
+    "releaseDate": "2021-08-10",
+    "title": "琉焰华舞",
+    "description": "「长野原烟花店」店长，「夏祭的女王」，将人们的愿望寄托于烟花中的能工巧匠。",
+    "constellation": "琉金座",
+    "faction": "长野原烟花店",
+    "cv": "金娜",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%AE%B5%E5%AE%AB"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000049"
+      }
+    ]
+  },
+  {
+    "id": "10000053",
+    "name": "早柚",
+    "en": "Sayu",
+    "avatar": "avatars/UI_AvatarIcon_Sayu.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      10,
+      19
+    ],
+    "release": 1628607600,
+    "releaseDate": "2021-08-10",
+    "title": "忍里之貉",
+    "description": "隶属于「终末番」的忍者。身形小巧，总像没睡饱一样。",
+    "constellation": "小貉座",
+    "faction": "终末番",
+    "cv": "Sakula小舞",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%97%A9%E6%9F%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000053"
+      }
+    ]
+  },
+  {
+    "id": "10000056",
+    "name": "九条裟罗",
+    "en": "Kujou Sara",
+    "avatar": "avatars/UI_AvatarIcon_Sara.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      7,
+      14
+    ],
+    "release": 1630443600,
+    "releaseDate": "2021-08-31",
+    "title": "黑羽鸣镝",
+    "description": "「天领奉行」的大将，杀伐果断，骁勇善战。",
+    "constellation": "羽团扇座",
+    "faction": "天领奉行",
+    "cv": "杨梦露",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%B9%9D%E6%9D%A1%E8%A3%9F%E7%BD%97"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000056"
+      }
+    ]
+  },
+  {
+    "id": "10000052",
+    "name": "雷电将军",
+    "en": "Raiden Shogun",
+    "avatar": "avatars/UI_AvatarIcon_Shougun.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      6,
+      26
+    ],
+    "release": 1630443600,
+    "releaseDate": "2021-08-31",
+    "title": "一心净土",
+    "description": "其身为御建鸣神主尊大御所大人，许稻妻人民以亘古不变之「永恒」。",
+    "constellation": "天下人座",
+    "faction": "稻妻城",
+    "cv": "菊花花",
+    "degree": 21,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000052"
+      }
+    ]
+  },
+  {
+    "id": "10000054",
+    "name": "珊瑚宫心海",
+    "en": "Sangonomiya Kokomi",
+    "avatar": "avatars/UI_AvatarIcon_Kokomi.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      2,
+      22
+    ],
+    "release": 1632236400,
+    "releaseDate": "2021-09-21",
+    "title": "真珠之智",
+    "description": "海祇岛的「现人神巫女」，统管海祇岛各项事宜的少女。",
+    "constellation": "眠龙座",
+    "faction": "海祇岛",
+    "cv": "龟娘",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%8F%8A%E7%91%9A%E5%AE%AB%E5%BF%83%E6%B5%B7"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000054"
+      }
+    ]
+  },
+  {
+    "id": "10000050",
+    "name": "托马",
+    "en": "Thoma",
+    "avatar": "avatars/UI_AvatarIcon_Tohma.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      1,
+      9
+    ],
+    "release": 1635868800,
+    "releaseDate": "2021-11-02",
+    "title": "渡来介者",
+    "description": "神里家的家政官，活跃在稻妻的「地头蛇」。",
+    "constellation": "赤楯座",
+    "faction": "社奉行",
+    "cv": "张沛",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%89%98%E9%A9%AC"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000050"
+      }
+    ]
+  },
+  {
+    "id": "10000057",
+    "name": "荒泷一斗",
+    "en": "Arataki Itto",
+    "avatar": "avatars/UI_AvatarIcon_Itto.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      6,
+      1
+    ],
+    "release": 1639497600,
+    "releaseDate": "2021-12-14",
+    "title": "花坂豪快",
+    "description": "活跃在稻妻城花见坂的「荒泷派」初代目头领。什么，从没听说过荒泷派？你是想找茬吗？",
+    "constellation": "天牛座",
+    "faction": "荒泷派",
+    "cv": "刘照坤",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8D%92%E6%B3%B7%E4%B8%80%E6%96%97"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000057"
+      }
+    ]
+  },
+  {
+    "id": "10000055",
+    "name": "五郎",
+    "en": "Gorou",
+    "avatar": "avatars/UI_AvatarIcon_Gorou.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      5,
+      18
+    ],
+    "release": 1639497600,
+    "releaseDate": "2021-12-14",
+    "title": "戎犬锵锵",
+    "description": "海祇岛军的大将，深受部下信赖。",
+    "constellation": "柴犬座",
+    "faction": "海祇岛",
+    "cv": "杨昕燃",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BA%94%E9%83%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000055"
+      }
+    ]
+  },
+  {
+    "id": "10000058",
+    "name": "八重神子",
+    "en": "Yae Miko",
+    "avatar": "avatars/UI_AvatarIcon_Yae.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      6,
+      27
+    ],
+    "release": 1644962400,
+    "releaseDate": "2022-02-15",
+    "title": "浮世笑百姿",
+    "description": "鸣神大社的宫司大人，兼任「八重堂」总编。艳丽动人的外表下藏着令人意想不到的聪慧与狡黠。",
+    "constellation": "仙狐座",
+    "faction": "鸣神大社",
+    "cv": "杜冥鸦",
+    "degree": 19,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%85%AB%E9%87%8D%E7%A5%9E%E5%AD%90"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000058"
+      }
+    ]
+  },
+  {
+    "id": "10000066",
+    "name": "神里绫人",
+    "en": "Kamisato Ayato",
+    "avatar": "avatars/UI_AvatarIcon_Ayato.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      26
+    ],
+    "release": 1648587600,
+    "releaseDate": "2022-03-29",
+    "title": "磐祭叶守",
+    "description": "社奉行神里家年轻有为的现任家主，为人温雅有礼，处事颇有手段。",
+    "constellation": "神守柏座",
+    "faction": "社奉行",
+    "cv": "赵路",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%A5%9E%E9%87%8C%E7%BB%AB%E4%BA%BA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000066"
+      }
+    ]
+  },
+  {
+    "id": "10000065",
+    "name": "久岐忍",
+    "en": "Kuki Shinobu",
+    "avatar": "avatars/UI_AvatarIcon_Shinobu.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      7,
+      27
+    ],
+    "release": 1655823600,
+    "releaseDate": "2022-06-21",
+    "title": "烦恼刈除",
+    "description": "干练可靠的「荒泷派」的副手——特别注明：干练可靠形容的不是「荒泷派」而是副手。",
+    "constellation": "烦恼刈座",
+    "faction": "荒泷派",
+    "cv": "杨凝",
+    "degree": 7,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%B9%85%E5%B2%90%E5%BF%8D"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000065"
+      }
+    ]
+  },
+  {
+    "id": "10000059",
+    "name": "鹿野院平藏",
+    "en": "Shikanoin Heizou",
+    "avatar": "avatars/UI_AvatarIcon_Heizo.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      7,
+      24
+    ],
+    "release": 1657659600,
+    "releaseDate": "2022-07-12",
+    "title": "心朝乂安",
+    "description": "天领奉行的天才少年侦探，直觉敏锐，心思玲珑。",
+    "constellation": "幼鹿座",
+    "faction": "天领奉行",
+    "cv": "林景",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%B9%BF%E9%87%8E%E9%99%A2%E5%B9%B3%E8%97%8F"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000059"
+      }
+    ]
+  },
+  {
+    "id": "10000061",
+    "name": "绮良良",
+    "en": "Kirara",
+    "avatar": "avatars/UI_AvatarIcon_Momoka.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      1,
+      22
+    ],
+    "release": 1684789200,
+    "releaseDate": "2023-05-22",
+    "title": "檐宇猫游",
+    "description": "稻妻快递公司「狛荷屋」的送货员，一只热爱自己工作、向往人类社会的「猫又」。",
+    "constellation": "箱筥座",
+    "faction": "狛荷屋",
+    "cv": "孙艳琦",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%BB%AE%E8%89%AF%E8%89%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000061"
+      }
+    ]
+  },
+  {
+    "id": "10000094",
+    "name": "千织",
+    "en": "Chiori",
+    "avatar": "avatars/UI_AvatarIcon_Chiori.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      8,
+      17
+    ],
+    "release": 1710194400,
+    "releaseDate": "2024-03-11",
+    "title": "鸣雷的裁锦师",
+    "description": "「千织屋」的老板。枫丹著名服装设计师。",
+    "constellation": "丝切铗座",
+    "faction": "枫丹廷",
+    "cv": "陈阳",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8D%83%E7%BB%87"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000094"
+      }
+    ]
+  },
+  {
+    "id": "10000109",
+    "name": "梦见月瑞希",
+    "en": "Yumemizuki Mizuki",
+    "avatar": "avatars/UI_AvatarIcon_Mizuki.webp",
+    "nation": "稻妻",
+    "regionOrder": 3,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      3,
+      16
+    ],
+    "release": 1739224800,
+    "releaseDate": "2025-02-10",
+    "title": "绮梦缱绻",
+    "description": "「秋沙钱汤」的股东，梦貘一族的心理诊疗师，致力于驱散噩梦，为人们带来安宁的心境。",
+    "constellation": "貘枕座",
+    "faction": "稻妻",
+    "cv": "浮梦若薇",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%A2%A6%E8%A7%81%E6%9C%88%E7%91%9E%E5%B8%8C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000109"
+      }
+    ]
+  },
+  {
+    "id": "10000067",
+    "name": "柯莱",
+    "en": "Collei",
+    "avatar": "avatars/UI_AvatarIcon_Collei.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      5,
+      8
+    ],
+    "release": 1661288400,
+    "releaseDate": "2022-08-23",
+    "title": "萃念初蘖",
+    "description": "活跃于道成林的见习巡林员，热情的言行背后是一颗依旧稍显内向的心。",
+    "constellation": "薮猫座",
+    "faction": "化城郭",
+    "cv": "秦文静",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%9F%AF%E8%8E%B1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000067"
+      }
+    ]
+  },
+  {
+    "id": "10000069",
+    "name": "提纳里",
+    "en": "Tighnari",
+    "avatar": "avatars/UI_AvatarIcon_Tighnari.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      12,
+      29
+    ],
+    "release": 1661288400,
+    "releaseDate": "2022-08-23",
+    "title": "浅蔚轻行",
+    "description": "精通植物学的少年学者，现于道成林任巡林官一职。直率热忱，擅长教导脑瓜糊涂的人。",
+    "constellation": "郭狐座",
+    "faction": "化城郭",
+    "cv": "莫然",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%8F%90%E7%BA%B3%E9%87%8C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000069"
+      }
+    ]
+  },
+  {
+    "id": "10000068",
+    "name": "多莉",
+    "en": "Dori",
+    "avatar": "avatars/UI_AvatarIcon_Dori.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      12,
+      21
+    ],
+    "release": 1662735600,
+    "releaseDate": "2022-09-09",
+    "title": "梦园藏金",
+    "description": "神出鬼没的旅行百货商人，最喜欢亮闪闪的摩拉。",
+    "constellation": "神灯座",
+    "faction": "艾尔卡萨扎莱宫",
+    "cv": "王晓彤",
+    "degree": 16,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A4%9A%E8%8E%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000068"
+      }
+    ]
+  },
+  {
+    "id": "10000072",
+    "name": "坎蒂丝",
+    "en": "Candace",
+    "avatar": "avatars/UI_AvatarIcon_Candace.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      5,
+      3
+    ],
+    "release": 1664226000,
+    "releaseDate": "2022-09-26",
+    "title": "浮金的誓愿",
+    "description": "有着琥珀色左眼的赤王后裔，阿如村的守护者。",
+    "constellation": "箭盾座",
+    "faction": "阿如村",
+    "cv": "张琦",
+    "degree": 7,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%9D%8E%E8%92%82%E4%B8%9D"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000072"
+      }
+    ]
+  },
+  {
+    "id": "10000071",
+    "name": "赛诺",
+    "en": "Cyno",
+    "avatar": "avatars/UI_AvatarIcon_Cyno.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      6,
+      23
+    ],
+    "release": 1664226000,
+    "releaseDate": "2022-09-26",
+    "title": "缄秘的裁遣",
+    "description": "教令院内负责监管学者们的「大风纪官」。工作时比刹诃伐罗学院制作的「大风机关」更有效率。",
+    "constellation": "金狼座",
+    "faction": "缄默之殿",
+    "cv": "李轻扬",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%B5%9B%E8%AF%BA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000071"
+      }
+    ]
+  },
+  {
+    "id": "10000070",
+    "name": "妮露",
+    "en": "Nilou",
+    "avatar": "avatars/UI_AvatarIcon_Nilou.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      12,
+      3
+    ],
+    "release": 1665759600,
+    "releaseDate": "2022-10-14",
+    "title": "莲光落舞筵",
+    "description": "祖拜尔剧场的知名舞者，舞姿灵动优美，为人纯真亲善。",
+    "constellation": "睡莲座",
+    "faction": "祖拜尔剧场",
+    "cv": "紫苏九月",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A6%AE%E9%9C%B2"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000070"
+      }
+    ]
+  },
+  {
+    "id": "10000073",
+    "name": "纳西妲",
+    "en": "Nahida",
+    "avatar": "avatars/UI_AvatarIcon_Nahida.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      10,
+      27
+    ],
+    "release": 1667253600,
+    "releaseDate": "2022-10-31",
+    "title": "白草净华",
+    "description": "深居净善宫的笼中之鸟，只能在梦中将世界尽收眼底。",
+    "constellation": "智慧主座",
+    "faction": "须弥城",
+    "cv": "花玲",
+    "degree": 20,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%BA%B3%E8%A5%BF%E5%A6%B2"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000073"
+      }
+    ]
+  },
+  {
+    "id": "10000074",
+    "name": "莱依拉",
+    "en": "Layla",
+    "avatar": "avatars/UI_AvatarIcon_Layla.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      12,
+      19
+    ],
+    "release": 1668787200,
+    "releaseDate": "2022-11-18",
+    "title": "绮思晚星",
+    "description": "专攻理论星相学的梨多梵谛学院学生。时常梦游，长期缺觉，饱受睡眠问题困扰。",
+    "constellation": "夜莺座",
+    "faction": "梨多梵谛学院",
+    "cv": "侯小菲",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8E%B1%E4%BE%9D%E6%8B%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000074"
+      }
+    ]
+  },
+  {
+    "id": "10000076",
+    "name": "珐露珊",
+    "en": "Faruzan",
+    "avatar": "avatars/UI_AvatarIcon_Faruzan.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      8,
+      20
+    ],
+    "release": 1670277600,
+    "releaseDate": "2022-12-05",
+    "title": "机逐封秘",
+    "description": "来自「一百年前」的学者，喜欢以前辈自居，对各类古老文字与古典机关都颇有研究。",
+    "constellation": "蔓藤花饰座",
+    "faction": "室罗婆耽学院",
+    "cv": "阎萌萌",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%8F%90%E9%9C%B2%E7%8F%8A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000076"
+      }
+    ]
+  },
+  {
+    "id": "10000075",
+    "name": "流浪者",
+    "en": "Wanderer",
+    "avatar": "avatars/UI_AvatarIcon_Wanderer.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      1,
+      3
+    ],
+    "release": 1670277600,
+    "releaseDate": "2022-12-05",
+    "title": "久世浮倾",
+    "description": "身份成谜的流浪人士。衣着打扮像是修验者，言行却并不是修验者应有的模样。",
+    "constellation": "浪客座",
+    "faction": "无",
+    "cv": "鹿喑",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B5%81%E6%B5%AA%E8%80%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000075"
+      }
+    ]
+  },
+  {
+    "id": "10000078",
+    "name": "艾尔海森",
+    "en": "Alhaitham",
+    "avatar": "avatars/UI_AvatarIcon_Alhatham.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      2,
+      11
+    ],
+    "release": 1673906400,
+    "releaseDate": "2023-01-16",
+    "title": "诲韬诤言",
+    "description": "须弥教令院现任书记官，有过人的智慧与才能。生活得自由自在，一般人基本找不到他。",
+    "constellation": "天隼座",
+    "faction": "须弥教令院",
+    "cv": "杨超然",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%89%BE%E5%B0%94%E6%B5%B7%E6%A3%AE"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000078"
+      }
+    ]
+  },
+  {
+    "id": "10000079",
+    "name": "迪希雅",
+    "en": "Dehya",
+    "avatar": "avatars/UI_AvatarIcon_Dehya.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      4,
+      7
+    ],
+    "release": 1677535200,
+    "releaseDate": "2023-02-27",
+    "title": "炽鬃之狮",
+    "description": "横行须弥沙漠的佣兵组织「镀金旅团」的成员，勇敢而又强大的战士，在「镀金旅团」内部声名赫赫。",
+    "constellation": "蝎尾鬃狮座",
+    "faction": "镀金旅团",
+    "cv": "陈雨",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BF%AA%E5%B8%8C%E9%9B%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000079"
+      }
+    ]
+  },
+  {
+    "id": "10000081",
+    "name": "卡维",
+    "en": "Kaveh",
+    "avatar": "avatars/UI_AvatarIcon_Kaveh.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      7,
+      9
+    ],
+    "release": 1683039600,
+    "releaseDate": "2023-05-02",
+    "title": "天穹之镜",
+    "description": "须弥著名建筑设计师，对太多事物抱有过度关怀心。美学主义者，为现实所困扰。",
+    "constellation": "天堂鸟座",
+    "faction": "独立设计工作室",
+    "cv": "刘三木",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8D%A1%E7%BB%B4"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000081"
+      }
+    ]
+  },
+  {
+    "id": "10000097",
+    "name": "赛索斯",
+    "en": "Sethos",
+    "avatar": "avatars/UI_AvatarIcon_Sethos.webp",
+    "nation": "须弥",
+    "regionOrder": 4,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      5,
+      31
+    ],
+    "release": 1717448400,
+    "releaseDate": "2024-06-03",
+    "title": "衡明知度",
+    "description": "缄默之殿的继承者。背负着秘密，自沙中而来。",
+    "constellation": "圣名环座",
+    "faction": "缄默之殿",
+    "cv": "李兰陵",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%B5%9B%E7%B4%A2%E6%96%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000097"
+      }
+    ]
+  },
+  {
+    "id": "10000084",
+    "name": "林尼",
+    "en": "Lyney",
+    "avatar": "avatars/UI_AvatarIcon_Liney.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      2,
+      2
+    ],
+    "release": 1692046800,
+    "releaseDate": "2023-08-14",
+    "title": "惑光幻戏",
+    "description": "伶牙俐齿，演技精湛的著名枫丹魔术师，以精妙的手法和言语牵动着观众的心。",
+    "constellation": "黑斑猫座",
+    "faction": "布法蒂公馆",
+    "cv": "锦鲤",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%9E%97%E5%B0%BC"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000084"
+      }
+    ]
+  },
+  {
+    "id": "10000083",
+    "name": "琳妮特",
+    "en": "Lynette",
+    "avatar": "avatars/UI_AvatarIcon_Linette.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      2,
+      2
+    ],
+    "release": 1692046800,
+    "releaseDate": "2023-08-14",
+    "title": "丽影绮行",
+    "description": "寡言少语，罕有表情的魔术助手，性情像猫一样难以猜测。",
+    "constellation": "白尾猫座",
+    "faction": "布法蒂公馆",
+    "cv": "可可味",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%90%B3%E5%A6%AE%E7%89%B9"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000083"
+      }
+    ]
+  },
+  {
+    "id": "10000085",
+    "name": "菲米尼",
+    "en": "Freminet",
+    "avatar": "avatars/UI_AvatarIcon_Freminet.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      9,
+      24
+    ],
+    "release": 1693926000,
+    "releaseDate": "2023-09-05",
+    "title": "潜怀遐梦",
+    "description": "精于潜水的寡言少年，在如寒冰般拒人千里的外表下，藏有一颗无瑕的纯真之心。",
+    "constellation": "机巧座",
+    "faction": "布法蒂公馆",
+    "cv": "锦鲤",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8F%B2%E7%B1%B3%E5%B0%BC"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000085"
+      }
+    ]
+  },
+  {
+    "id": "10000087",
+    "name": "那维莱特",
+    "en": "Neuvillette",
+    "avatar": "avatars/UI_AvatarIcon_Neuvillette.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      12,
+      18
+    ],
+    "release": 1695675600,
+    "releaseDate": "2023-09-25",
+    "title": "谕告的潮音",
+    "description": "枫丹的最高审判官，因其无懈可击的「秉公无私」而闻名。",
+    "constellation": "原海巨灵座",
+    "faction": "枫丹廷",
+    "cv": "桑毓泽",
+    "degree": 21,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%82%A3%E7%BB%B4%E8%8E%B1%E7%89%B9"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000087"
+      }
+    ]
+  },
+  {
+    "id": "10000086",
+    "name": "莱欧斯利",
+    "en": "Wriothesley",
+    "avatar": "avatars/UI_AvatarIcon_Wriothesley.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      11,
+      23
+    ],
+    "release": 1697554800,
+    "releaseDate": "2023-10-17",
+    "title": "寂罪的密使",
+    "description": "梅洛彼得堡的公爵，隐于漆黑海底的领主。",
+    "constellation": "守狱犬座",
+    "faction": "梅洛彼得堡",
+    "cv": "刘北辰",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8E%B1%E6%AC%A7%E6%96%AF%E5%88%A9"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000086"
+      }
+    ]
+  },
+  {
+    "id": "10000089",
+    "name": "芙宁娜",
+    "en": "Furina",
+    "avatar": "avatars/UI_AvatarIcon_Furina.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      10,
+      13
+    ],
+    "release": 1699308000,
+    "releaseDate": "2023-11-06",
+    "title": "不休独舞",
+    "description": "审判舞台上的绝对焦点，直至谢幕的掌声响起。",
+    "constellation": "司颂座",
+    "faction": "枫丹廷",
+    "cv": "钱琛",
+    "degree": 17,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8A%99%E5%AE%81%E5%A8%9C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000089"
+      }
+    ]
+  },
+  {
+    "id": "10000088",
+    "name": "夏洛蒂",
+    "en": "Charlotte",
+    "avatar": "avatars/UI_AvatarIcon_Charlotte.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      4,
+      10
+    ],
+    "release": 1699308000,
+    "releaseDate": "2023-11-06",
+    "title": "朗镜索真",
+    "description": "充满活力的蒸汽鸟报记者，每时每刻都在为「真相」而奔走。",
+    "constellation": "真视镜座",
+    "faction": "蒸汽鸟报社",
+    "cv": "阮从青",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A4%8F%E6%B4%9B%E8%92%82"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000088"
+      }
+    ]
+  },
+  {
+    "id": "10000091",
+    "name": "娜维娅",
+    "en": "Navia",
+    "avatar": "avatars/UI_AvatarIcon_Navia.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      8,
+      16
+    ],
+    "release": 1702936800,
+    "releaseDate": "2023-12-18",
+    "title": "明花蔓舵",
+    "description": "刺玫会现任会长，一位可爱、尽责的好老板。",
+    "constellation": "野蔷薇座",
+    "faction": "刺玫会",
+    "cv": "小敢",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A8%9C%E7%BB%B4%E5%A8%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000091"
+      }
+    ]
+  },
+  {
+    "id": "10000090",
+    "name": "夏沃蕾",
+    "en": "Chevreuse",
+    "avatar": "avatars/UI_AvatarIcon_Chevreuse.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      1,
+      10
+    ],
+    "release": 1704816000,
+    "releaseDate": "2024-01-09",
+    "title": "明律决罚",
+    "description": "时刻恪守着心中「正义」的特巡队队长，手中的铳枪只会指向负罪之人。",
+    "constellation": "剑铳座",
+    "faction": "特巡队",
+    "cv": "潘丹妮",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A4%8F%E6%B2%83%E8%95%BE"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000090"
+      }
+    ]
+  },
+  {
+    "id": "10000098",
+    "name": "克洛琳德",
+    "en": "Clorinde",
+    "avatar": "avatars/UI_AvatarIcon_Clorinde.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      9,
+      20
+    ],
+    "release": 1717448400,
+    "releaseDate": "2024-06-03",
+    "title": "秉烛狝影",
+    "description": "不败的决斗代理人。以手中的剑维护着枫丹廷的「公义」。",
+    "constellation": "迅捷剑座",
+    "faction": "审判庭",
+    "cv": "赵涵雨",
+    "degree": 13,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%85%8B%E6%B4%9B%E7%90%B3%E5%BE%B7"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000098"
+      }
+    ]
+  },
+  {
+    "id": "10000095",
+    "name": "希格雯",
+    "en": "Sigewinne",
+    "avatar": "avatars/UI_AvatarIcon_Sigewinne.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      3,
+      30
+    ],
+    "release": 1719414000,
+    "releaseDate": "2024-06-26",
+    "title": "龙女妙变",
+    "description": "梅洛彼得堡的美露莘护士长，平等地关爱着海底监牢中的每一名罪人。",
+    "constellation": "海精座",
+    "faction": "梅洛彼得堡",
+    "cv": "赵爽",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%B8%8C%E6%A0%BC%E9%9B%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000095"
+      }
+    ]
+  },
+  {
+    "id": "10000099",
+    "name": "艾梅莉埃",
+    "en": "Emilie",
+    "avatar": "avatars/UI_AvatarIcon_Emilie.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      9,
+      22
+    ],
+    "release": 1722956400,
+    "releaseDate": "2024-08-06",
+    "title": "千缕之踪",
+    "description": "枫丹香水设计师，将秘密藏于瓶中之人。",
+    "constellation": "香氛瓶座",
+    "faction": "枫丹廷",
+    "cv": "木子橙",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%89%BE%E6%A2%85%E8%8E%89%E5%9F%83"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000099"
+      }
+    ]
+  },
+  {
+    "id": "10000112",
+    "name": "爱可菲",
+    "en": "Escoffier",
+    "avatar": "avatars/UI_AvatarIcon_Escoffier.webp",
+    "nation": "枫丹",
+    "regionOrder": 5,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      6,
+      8
+    ],
+    "release": 1746478800,
+    "releaseDate": "2025-05-05",
+    "title": "明绚千韵",
+    "description": "闻名枫丹的前德波大饭店主厨，有着「甜点大校」荣誉的「技术料理」先驱，对烹饪的要求无比严格。",
+    "constellation": "香糕塔座",
+    "faction": "枫丹",
+    "cv": "蔡海婷",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%88%B1%E5%8F%AF%E8%8F%B2"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000112"
+      }
+    ]
+  },
+  {
+    "id": "10000100",
+    "name": "卡齐娜",
+    "en": "Kachina",
+    "avatar": "avatars/UI_AvatarIcon_Kachina.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      4,
+      22
+    ],
+    "release": 1724706000,
+    "releaseDate": "2024-08-26",
+    "title": "斑金矿朴",
+    "description": "纳茨卡延的年轻战士，受赐古名「乌沙博蒂」。善良执着的少女，在挫折中不断成长。",
+    "constellation": "鼠兔座",
+    "faction": "纳茨卡延",
+    "cv": "静宸",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8D%A1%E9%BD%90%E5%A8%9C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000100"
+      }
+    ]
+  },
+  {
+    "id": "10000102",
+    "name": "玛拉妮",
+    "en": "Mualani",
+    "avatar": "avatars/UI_AvatarIcon_Mualani.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      8,
+      3
+    ],
+    "release": 1724706000,
+    "releaseDate": "2024-08-26",
+    "title": "哗啦啦逐浪客",
+    "description": "纳塔远近闻名的向导，水上用品商店的经营者，精通各类水上运动的逐浪客。",
+    "constellation": "浪海豹座",
+    "faction": "梅兹特利",
+    "cv": "王晓彤",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%8E%9B%E6%8B%89%E5%A6%AE"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000102"
+      }
+    ]
+  },
+  {
+    "id": "10000101",
+    "name": "基尼奇",
+    "en": "Kinich",
+    "avatar": "avatars/UI_AvatarIcon_Kinich.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      11,
+      11
+    ],
+    "release": 1726585200,
+    "releaseDate": "2024-09-17",
+    "title": "回火之狩",
+    "description": "维茨特兰的猎龙人，精于度量代价。",
+    "constellation": "幻瑞兽座",
+    "faction": "维茨特兰",
+    "cv": "斑马&弭洋",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%9F%BA%E5%B0%BC%E5%A5%87"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000101"
+      }
+    ]
+  },
+  {
+    "id": "10000103",
+    "name": "希诺宁",
+    "en": "Xilonen",
+    "avatar": "avatars/UI_AvatarIcon_Xilonen.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      13
+    ],
+    "release": 1728334800,
+    "releaseDate": "2024-10-07",
+    "title": "焮火铸魂",
+    "description": "纳茨卡延的铸名师，善于在工作的重担与舒适的生活之间找到平衡点。",
+    "constellation": "豹猫座",
+    "faction": "纳茨卡延",
+    "cv": "弭洋",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%B8%8C%E8%AF%BA%E5%AE%81"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000103"
+      }
+    ]
+  },
+  {
+    "id": "10000105",
+    "name": "欧洛伦",
+    "en": "Ororon",
+    "avatar": "avatars/UI_AvatarIcon_Olorun.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      10,
+      14
+    ],
+    "release": 1731967200,
+    "releaseDate": "2024-11-18",
+    "title": "深黯的谜烟",
+    "description": "来自烟谜主的年轻人，却与万千生灵一起，生活在原野之中。",
+    "constellation": "夜蝠座",
+    "faction": "米克特兰",
+    "cv": "梁达伟",
+    "degree": 7,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%AC%A7%E6%B4%9B%E4%BC%A6"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000105"
+      }
+    ]
+  },
+  {
+    "id": "10000104",
+    "name": "恰斯卡",
+    "en": "Chasca",
+    "avatar": "avatars/UI_AvatarIcon_Chasca.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      12,
+      10
+    ],
+    "release": 1731967200,
+    "releaseDate": "2024-11-18",
+    "title": "巡宇翦定",
+    "description": "特拉洛坎的「调停人」，万千争端的终结者。",
+    "constellation": "神鹫座",
+    "faction": "特拉洛坎",
+    "cv": "张若瑜",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%81%B0%E6%96%AF%E5%8D%A1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000104"
+      }
+    ]
+  },
+  {
+    "id": "10000106",
+    "name": "玛薇卡",
+    "en": "Mavuika",
+    "avatar": "avatars/UI_AvatarIcon_Mavuika.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      8,
+      28
+    ],
+    "release": 1735596000,
+    "releaseDate": "2024-12-30",
+    "title": "焚夜以炎",
+    "description": "纳塔的领袖，继承「基扬戈兹」之古名，誓以圣火为战争国度照亮未来。",
+    "constellation": "不败阳焰座",
+    "faction": "维茨特兰",
+    "cv": "李晔",
+    "degree": 15,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%8E%9B%E8%96%87%E5%8D%A1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000106"
+      }
+    ]
+  },
+  {
+    "id": "10000107",
+    "name": "茜特菈莉",
+    "en": "Citlali",
+    "avatar": "avatars/UI_AvatarIcon_Citlali.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      1,
+      20
+    ],
+    "release": 1735596000,
+    "releaseDate": "2024-12-30",
+    "title": "白星黑曜",
+    "description": "烟谜主的大萨满，令所有族人敬畏的黑曜石奶奶。",
+    "constellation": "石心镜座",
+    "faction": "米克特兰",
+    "cv": "柳知萧",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8C%9C%E7%89%B9%E8%8F%88%E8%8E%89"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000107"
+      }
+    ]
+  },
+  {
+    "id": "10000111",
+    "name": "瓦雷莎",
+    "en": "Varesa",
+    "avatar": "avatars/UI_AvatarIcon_Varesa.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      11,
+      15
+    ],
+    "release": 1742853600,
+    "releaseDate": "2025-03-24",
+    "title": "悠暇豪劲",
+    "description": "悠悠哉哉，无比松弛的「沃陆之邦」战士兼果园主，喜欢充满力量的英雄，还有巨量美食！",
+    "constellation": "斗士假面座",
+    "faction": "特特奥坎",
+    "cv": "乔苏",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%93%A6%E9%9B%B7%E8%8E%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000111"
+      }
+    ]
+  },
+  {
+    "id": "10000110",
+    "name": "伊安珊",
+    "en": "Iansan",
+    "avatar": "avatars/UI_AvatarIcon_Iansan.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      8,
+      8
+    ],
+    "release": 1742853600,
+    "releaseDate": "2025-03-24",
+    "title": "熔石百炼",
+    "description": "沃陆之邦健身俱乐部的总教练，闻名纳塔的营养师。",
+    "constellation": "牨龙座",
+    "faction": "特特奥坎",
+    "cv": "真理",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BC%8A%E5%AE%89%E7%8F%8A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000110"
+      }
+    ]
+  },
+  {
+    "id": "10000113",
+    "name": "伊法",
+    "en": "Ifa",
+    "avatar": "avatars/UI_AvatarIcon_Ifa.webp",
+    "nation": "纳塔",
+    "regionOrder": 6,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "法器",
+    "birthday": [
+      3,
+      23
+    ],
+    "release": 1746478800,
+    "releaseDate": "2025-05-05",
+    "title": "蔚风引灵",
+    "description": "来自花羽会的兽医，由衷热爱着与人、动物，以及其他生灵为伴的生活。",
+    "constellation": "佩链座",
+    "faction": "特拉洛坎",
+    "cv": "吕书君",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BC%8A%E6%B3%95"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000113"
+      }
+    ]
+  },
+  {
+    "id": "10000116",
+    "name": "伊涅芙",
+    "en": "Ineffa",
+    "avatar": "avatars/UI_AvatarIcon_Ineffa.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      4,
+      2
+    ],
+    "release": 1753736400,
+    "releaseDate": "2025-07-28",
+    "title": "轰隆雷鸣波",
+    "description": "集成了各国机关部件的全能型机器人，胸口处的秘源核心已历经弥久岁月。",
+    "constellation": "香荚兰座",
+    "faction": "叮铃哐啷蛋卷工坊",
+    "cv": "美加",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%BC%8A%E6%B6%85%E8%8A%99"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000116"
+      }
+    ]
+  },
+  {
+    "id": "10000121",
+    "name": "爱诺",
+    "en": "Aino",
+    "avatar": "avatars/UI_AvatarIcon_Aino.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 4,
+    "weapon": "双手剑",
+    "birthday": [
+      9,
+      21
+    ],
+    "release": 1757365200,
+    "releaseDate": "2025-09-08",
+    "title": "妙械咣咣铛",
+    "description": "挪德卡莱的天才机械发明家，喜欢有趣的机械和甜食。",
+    "constellation": "砰砰盒座",
+    "faction": "叮铃哐啷蛋卷工坊",
+    "cv": "葛子瑞",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%88%B1%E8%AF%BA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000121"
+      }
+    ]
+  },
+  {
+    "id": "10000119",
+    "name": "菈乌玛",
+    "en": "Lauma",
+    "avatar": "avatars/UI_AvatarIcon_Lauma.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      3,
+      1
+    ],
+    "release": 1757365200,
+    "releaseDate": "2025-09-08",
+    "title": "永月的祀歌",
+    "description": "被月光与森林祝福的圣女，一个诞生在「霜月之子」中的希望。",
+    "constellation": "银鹿座",
+    "faction": "霜月之子",
+    "cv": "张安琪",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8F%88%E4%B9%8C%E7%8E%9B"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000119"
+      }
+    ]
+  },
+  {
+    "id": "10000120",
+    "name": "菲林斯",
+    "en": "Flins",
+    "avatar": "avatars/UI_AvatarIcon_Flins.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      10,
+      31
+    ],
+    "release": 1759244400,
+    "releaseDate": "2025-09-30",
+    "title": "诡灯陌影",
+    "description": "挪德卡莱的「执灯人」，看守着北方小岛上的灯塔与墓地。一位言行举止极富修养的神秘绅士。",
+    "constellation": "夜行灯座",
+    "faction": "执灯人",
+    "cv": "马正阳",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8F%B2%E6%9E%97%E6%96%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000120"
+      }
+    ]
+  },
+  {
+    "id": "10000122",
+    "name": "奈芙尔",
+    "en": "Nefer",
+    "avatar": "avatars/UI_AvatarIcon_Nefer.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "草",
+    "elementColor": "#9fc94a",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      5,
+      9
+    ],
+    "release": 1760994000,
+    "releaseDate": "2025-10-20",
+    "title": "湮沙的秘闻",
+    "description": "神通广大的「秘闻馆」之主。",
+    "constellation": "游棋座",
+    "faction": "秘闻馆",
+    "cv": "曾彤",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A5%88%E8%8A%99%E5%B0%94"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000122"
+      }
+    ]
+  },
+  {
+    "id": "10000124",
+    "name": "雅珂达",
+    "en": "Jahoda",
+    "avatar": "avatars/UI_AvatarIcon_Jahoda.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 4,
+    "weapon": "弓",
+    "birthday": [
+      1,
+      5
+    ],
+    "release": 1764626400,
+    "releaseDate": "2025-12-01",
+    "title": "系风攘影",
+    "description": "十分可靠，无所不能（自称）的「秘闻馆」员工。",
+    "constellation": "莓果座",
+    "faction": "秘闻馆",
+    "cv": "韩娇娇",
+    "degree": 7,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%9B%85%E7%8F%82%E8%BE%BE"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000124"
+      }
+    ]
+  },
+  {
+    "id": "10000125",
+    "name": "哥伦比娅",
+    "en": "Columbina",
+    "avatar": "avatars/UI_AvatarIcon_Columbina.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      1,
+      14
+    ],
+    "release": 1768255200,
+    "releaseDate": "2026-01-12",
+    "title": "空月归乡",
+    "description": "于挪德卡莱诞生的「月之少女」，亦是归乡的空月。",
+    "constellation": "御月鸽座",
+    "faction": "银月之庭",
+    "cv": "杨梦露",
+    "degree": 9,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%93%A5%E4%BC%A6%E6%AF%94%E5%A8%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000125"
+      }
+    ]
+  },
+  {
+    "id": "10000127",
+    "name": "叶洛亚",
+    "en": "Illuga",
+    "avatar": "avatars/UI_AvatarIcon_Illuga.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      12,
+      23
+    ],
+    "release": 1770134400,
+    "releaseDate": "2026-02-03",
+    "title": "魇夜燃芯",
+    "description": "调查分队「魇夜之莺」成员，执灯人最年轻的分队长。",
+    "constellation": "金莺座",
+    "faction": "执灯人",
+    "cv": "昱头",
+    "degree": 6,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%8F%B6%E6%B4%9B%E4%BA%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000127"
+      }
+    ]
+  },
+  {
+    "id": "10000130",
+    "name": "莉奈娅",
+    "en": "Linnea",
+    "avatar": "avatars/UI_AvatarIcon_Linnea.webp",
+    "nation": "挪德卡莱",
+    "regionOrder": 7,
+    "element": "岩",
+    "elementColor": "#f3b74a",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      5,
+      23
+    ],
+    "release": 1775509200,
+    "releaseDate": "2026-04-06",
+    "title": "博闻异旅",
+    "description": "冒险家协会挪德卡莱分会顾问，博物学家。",
+    "constellation": "启喻鸟座",
+    "faction": "冒险家协会",
+    "cv": "周侗",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%8E%89%E5%A5%88%E5%A8%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000130"
+      }
+    ]
+  },
+  {
+    "id": "10000033",
+    "name": "达达利亚",
+    "en": "Tartaglia",
+    "avatar": "avatars/UI_AvatarIcon_Tartaglia.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      7,
+      20
+    ],
+    "release": 1605060000,
+    "releaseDate": "2020-11-11",
+    "title": "「公子」",
+    "description": "愚人众执行官第十一位，「公子」，其战绩威名远扬。",
+    "constellation": "鲸天座",
+    "faction": "愚人众",
+    "cv": "鱼冻",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BE%BE%E8%BE%BE%E5%88%A9%E4%BA%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000033"
+      }
+    ]
+  },
+  {
+    "id": "10000096",
+    "name": "阿蕾奇诺",
+    "en": "Arlecchino",
+    "avatar": "avatars/UI_AvatarIcon_Arlecchino.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "长柄武器",
+    "birthday": [
+      8,
+      22
+    ],
+    "release": 1713819600,
+    "releaseDate": "2024-04-22",
+    "title": "孤暝厄月",
+    "description": "愚人众执行官第四席，「仆人」。沉静冷酷的外交官，「壁炉之家」所有孩子们畏惧又依赖的「父亲」。",
+    "constellation": "净炼火座",
+    "faction": "愚人众",
+    "cv": "黄莺",
+    "degree": 14,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%98%BF%E8%95%BE%E5%A5%87%E8%AF%BA"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000096"
+      }
+    ]
+  },
+  {
+    "id": "10000133",
+    "name": "桑多涅",
+    "en": "Sandrone",
+    "avatar": "avatars/UI_AvatarIcon_MarionetteNew.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      1,
+      13
+    ],
+    "release": 1782766800,
+    "releaseDate": "2026-06-29",
+    "title": "镜水析谬",
+    "description": "愚人众执行官第七席，「木偶」。以数理解析事象之人，茶会上永不缺席的优雅淑女。",
+    "constellation": "镜中奇械座",
+    "faction": "愚人众",
+    "cv": "洪海天",
+    "degree": 12,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%A1%91%E5%A4%9A%E6%B6%85"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000133"
+      }
+    ]
+  },
+  {
+    "id": "10000148",
+    "name": "阿罗夏",
+    "en": "Alyosha",
+    "avatar": "avatars/UI_AvatarIcon_Alyosha.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "长柄武器",
+    "birthday": [
+      2,
+      9
+    ],
+    "release": 1786395600,
+    "releaseDate": "2026-08-10",
+    "title": "疾掠弋缇",
+    "description": "纵横于至冬雪原的「职业猎手」。其冷静的外表下，似乎隐藏着别样炙热的「理想」。",
+    "constellation": "迅捷犬座",
+    "faction": "至冬",
+    "cv": "王辅平",
+    "degree": 5,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E9%98%BF%E7%BD%97%E5%A4%8F"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000148"
+      }
+    ]
+  },
+  {
+    "id": "10000150",
+    "name": "奥黛塔",
+    "en": "Odette",
+    "avatar": "avatars/UI_AvatarIcon_Odette.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      2,
+      20
+    ],
+    "release": 1786395600,
+    "releaseDate": "2026-08-10",
+    "title": "翾风回雪",
+    "description": "至冬知名芭蕾舞者，于冰雪中绽放的凛冽之花。",
+    "constellation": "雪鹄座",
+    "faction": "科洛列夫茨基剧团",
+    "cv": "潘丹妮",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A5%A5%E9%BB%9B%E5%A1%94"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000150"
+      }
+    ]
+  },
+  {
+    "id": "10000143",
+    "name": "薇斯纳",
+    "en": "Vesna",
+    "avatar": "avatars/UI_AvatarIcon_Vesna.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "风",
+    "elementColor": "#74c9b4",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      2,
+      4
+    ],
+    "release": 1790024400,
+    "releaseDate": "2026-09-21",
+    "title": "雪宴之锋",
+    "description": "「冬契军」司令官、女皇的锋刃。",
+    "constellation": "花序座",
+    "faction": "冬契军",
+    "cv": "龟娘",
+    "degree": 6,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%96%87%E6%96%AF%E7%BA%B3"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000143"
+      }
+    ]
+  },
+  {
+    "id": "10000140",
+    "name": "沃雅妮莎",
+    "en": "Vodyanitsa",
+    "avatar": "avatars/UI_AvatarIcon_Vodyanitsa.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "水",
+    "elementColor": "#4cc3f2",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      3,
+      29
+    ],
+    "release": 1790024400,
+    "releaseDate": "2026-09-21",
+    "title": "幽歌萦渊",
+    "description": "科洛列夫茨基剧团的首席女高音，离群的水妖。",
+    "constellation": "金鳍座",
+    "faction": "科洛列夫茨基剧团",
+    "cv": "苏婉",
+    "degree": 10,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E6%B2%83%E9%9B%85%E5%A6%AE%E8%8E%8E"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000140"
+      }
+    ]
+  },
+  {
+    "id": "10000136",
+    "name": "米提亚",
+    "en": "Mitya",
+    "avatar": "avatars/UI_AvatarIcon_Mitya.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      2,
+      8
+    ],
+    "release": 1793656800,
+    "releaseDate": "2026-11-02",
+    "title": "列律名虚",
+    "description": "极富水平的能源专家，独具匠心的「日程逃脱」大师。",
+    "constellation": "纽结座",
+    "faction": "至冬皇家能源协会",
+    "cv": "苏尚卿",
+    "degree": 5,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%B1%B3%E6%8F%90%E4%BA%9A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000136"
+      }
+    ]
+  },
+  {
+    "id": "10000137",
+    "name": "瓦列里",
+    "en": "Valeriy",
+    "avatar": "avatars/UI_AvatarIcon_Valeriy.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 4,
+    "weapon": "单手剑",
+    "birthday": [
+      3,
+      24
+    ],
+    "release": 1793656800,
+    "releaseDate": "2026-11-02",
+    "title": "霆骇军垒",
+    "description": "「特殊任务营」领队，善于保护要员和推进计划的军人。",
+    "constellation": "熊罴座",
+    "faction": "愚人众第一近卫掷弹兵团",
+    "cv": "淦子齐",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E7%93%A6%E5%88%97%E9%87%8C"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000137"
+      }
+    ]
+  },
+  {
+    "id": "10000062",
+    "name": "埃洛伊",
+    "en": "Aloy",
+    "avatar": "avatars/UI_AvatarIcon_Aloy.webp",
+    "nation": "其他",
+    "regionOrder": 9,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      4,
+      4
+    ],
+    "release": 1630443600,
+    "releaseDate": "2021-08-31",
+    "title": "「异界的救世主」",
+    "description": "曾经是流放者，如今则是无比机敏的猎手。随时准备着为了正当之事而挽弓放箭。",
+    "constellation": "诺拉勇者座",
+    "faction": "游侠",
+    "cv": "沐霏",
+    "degree": 1,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%9F%83%E6%B4%9B%E4%BC%8A"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000062"
+      }
+    ]
+  },
+  {
+    "id": "10000114",
+    "name": "丝柯克",
+    "en": "Skirk",
+    "avatar": "avatars/UI_AvatarIcon_SkirkNew.webp",
+    "nation": "其他",
+    "regionOrder": 9,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      11,
+      5
+    ],
+    "release": 1750107600,
+    "releaseDate": "2025-06-16",
+    "title": "虚渊暗星",
+    "description": "曾现身于深渊裂隙和原始胎海的来访者，教导达达利亚武技的老师。孤身一人的女武者。",
+    "constellation": "磷星座",
+    "faction": "寰宇劫灭",
+    "cv": "谢莹",
+    "degree": 5,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E4%B8%9D%E6%9F%AF%E5%85%8B"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000114"
+      }
+    ]
+  },
+  {
+    "id": "10000117",
+    "name": "奇偶·男",
+    "en": "Manekin",
+    "avatar": "avatars/UI_AvatarIcon_MannequinBoy.webp",
+    "nation": "其他",
+    "regionOrder": 9,
+    "element": "无",
+    "elementColor": "#b8bed0",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      0,
+      0
+    ],
+    "release": 1760994000,
+    "releaseDate": "2025-10-20",
+    "title": "千星奇域的人偶",
+    "description": "笔名「欧科塔维亚」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。",
+    "constellation": "——",
+    "faction": "——",
+    "cv": "——",
+    "degree": 2,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A5%87%E5%81%B6%C2%B7%E7%94%B7%E6%80%A7"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000117"
+      }
+    ]
+  },
+  {
+    "id": "10000118",
+    "name": "奇偶·女",
+    "en": "Manekina",
+    "avatar": "avatars/UI_AvatarIcon_MannequinGirl.webp",
+    "nation": "其他",
+    "regionOrder": 9,
+    "element": "无",
+    "elementColor": "#b8bed0",
+    "rarity": 5,
+    "weapon": "单手剑",
+    "birthday": [
+      0,
+      0
+    ],
+    "release": 1760994000,
+    "releaseDate": "2025-10-20",
+    "title": "千星奇域的人偶",
+    "description": "笔名「欧科塔维亚」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。",
+    "constellation": "——",
+    "faction": "——",
+    "cv": "——",
+    "degree": 2,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%A5%87%E5%81%B6%C2%B7%E5%A5%B3%E6%80%A7"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000118"
+      }
+    ]
+  },
+  {
+    "id": "10000131",
+    "name": "尼可",
+    "en": "Nicole",
+    "avatar": "avatars/UI_AvatarIcon_Nicole.webp",
+    "nation": "其他",
+    "regionOrder": 9,
+    "element": "火",
+    "elementColor": "#ef7d57",
+    "rarity": 5,
+    "weapon": "法器",
+    "birthday": [
+      9,
+      29
+    ],
+    "release": 1779138000,
+    "releaseDate": "2026-05-18",
+    "title": "喧寂于心",
+    "description": "无言的「魔女」，弃声的「天使」。",
+    "constellation": "金匣座",
+    "faction": "魔女会",
+    "cv": "云鹤追",
+    "degree": 11,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%B0%BC%E5%8F%AF"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000131"
+      }
+    ]
+  }
+]

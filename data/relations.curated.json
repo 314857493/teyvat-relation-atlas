@@ -1,0 +1,2370 @@
+[
+  {
+    "source": "空",
+    "target": "荧",
+    "category": "family",
+    "label": "兄妹",
+    "note": "在提瓦特苏醒后失散，空踏上寻找荧的旅程。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "派蒙",
+    "category": "friend",
+    "label": "旅伴",
+    "note": "从海中钓起派蒙，从此一同旅行。",
+    "prov": "main"
+  },
+  {
+    "source": "荧",
+    "target": "派蒙",
+    "category": "bond",
+    "label": "同行者",
+    "note": "荧作为「反主」与派蒙在旅途中有过交集。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "温迪",
+    "category": "bond",
+    "label": "蒙德的风",
+    "note": "引导旅行者认识提瓦特与风神。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "钟离",
+    "category": "bond",
+    "label": "璃月的契约",
+    "note": "送仙典仪与岩王帝君的契约。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "雷电将军",
+    "category": "bond",
+    "label": "稻妻的永恒",
+    "note": "眼狩令与一心净土。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "纳西妲",
+    "category": "bond",
+    "label": "须弥的贤者",
+    "note": "净化世界树，成为草神最初的贤者。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "芙宁娜",
+    "category": "bond",
+    "label": "枫丹的审判",
+    "note": "见证芙宁娜五百年的孤独与谢幕。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "玛薇卡",
+    "category": "bond",
+    "label": "纳塔的火",
+    "note": "与火神并肩对抗深渊。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "那维莱特",
+    "category": "bond",
+    "label": "水之龙",
+    "note": "枫丹审判与谕示裁定枢机。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "丝柯克",
+    "category": "bond",
+    "label": "深渊的指引",
+    "note": "丝柯克在深渊中与旅行者产生交集。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "阿蕾奇诺",
+    "category": "bond",
+    "label": "壁炉之家",
+    "note": "在枫丹与「仆人」交锋。",
+    "prov": "main"
+  },
+  {
+    "source": "琴",
+    "target": "芭芭拉",
+    "category": "family",
+    "label": "姐妹",
+    "note": "西风骑士团代理团长与祈礼牧师是亲姐妹。",
+    "prov": "story"
+  },
+  {
+    "source": "琴",
+    "target": "迪卢克",
+    "category": "colleague",
+    "label": "旧日同僚",
+    "note": "迪卢克曾是西风骑士团最年轻的队长。",
+    "prov": "story"
+  },
+  {
+    "source": "琴",
+    "target": "凯亚",
+    "category": "colleague",
+    "label": "骑士团同僚",
+    "note": "骑兵队长与代理团长。",
+    "prov": "voice"
+  },
+  {
+    "source": "琴",
+    "target": "丽莎",
+    "category": "colleague",
+    "label": "骑士团同僚",
+    "note": "图书管理员与代理团长。",
+    "prov": "voice"
+  },
+  {
+    "source": "琴",
+    "target": "安柏",
+    "category": "colleague",
+    "label": "侦察骑士",
+    "note": "安柏是西风骑士团侦察骑士。",
+    "prov": "voice"
+  },
+  {
+    "source": "琴",
+    "target": "诺艾尔",
+    "category": "mentor",
+    "label": "团长与见习骑士",
+    "note": "诺艾尔以琴为榜样，渴望得到她的认可。",
+    "prov": "voice"
+  },
+  {
+    "source": "琴",
+    "target": "法尔伽",
+    "category": "colleague",
+    "label": "大团长与代理团长",
+    "note": "法尔伽远征期间由琴代理团务。",
+    "prov": "voice"
+  },
+  {
+    "source": "琴",
+    "target": "可莉",
+    "category": "family",
+    "label": "监护",
+    "note": "可莉闯祸时常被琴关禁闭，也是她的监护人之一。",
+    "prov": "voice"
+  },
+  {
+    "source": "凯亚",
+    "target": "迪卢克",
+    "category": "family",
+    "label": "义兄弟",
+    "note": "凯亚被晨曦酒庄收养，与迪卢克兄弟相称。",
+    "prov": "story"
+  },
+  {
+    "source": "凯亚",
+    "target": "可莉",
+    "category": "friend",
+    "label": "骑士团兄妹",
+    "note": "凯亚帮可莉写《骑士团生存守则》。",
+    "prov": "voice"
+  },
+  {
+    "source": "凯亚",
+    "target": "法尔伽",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "法尔伽信任凯亚，并了解他的过去。",
+    "prov": "voice"
+  },
+  {
+    "source": "迪卢克",
+    "target": "迪奥娜",
+    "category": "rival",
+    "label": "酒业对手",
+    "note": "迪奥娜把蒙德酒业的账算在迪卢克头上。",
+    "prov": "voice"
+  },
+  {
+    "source": "迪卢克",
+    "target": "温迪",
+    "category": "friend",
+    "label": "酒友",
+    "note": "温迪常去天使的馈赠，迪卢克嘴上嫌弃却默许。",
+    "prov": "voice"
+  },
+  {
+    "source": "迪卢克",
+    "target": "法尔伽",
+    "category": "colleague",
+    "label": "旧识",
+    "note": "法尔伽一直劝迪卢克回骑士团。",
+    "prov": "voice"
+  },
+  {
+    "source": "温迪",
+    "target": "法尔伽",
+    "category": "friend",
+    "label": "风神与北风骑士",
+    "note": "法尔伽敬仰巴巴托斯，也懂他的随性。",
+    "prov": "voice"
+  },
+  {
+    "source": "温迪",
+    "target": "杜林",
+    "category": "friend",
+    "label": "诗与龙",
+    "note": "温迪为杜林唱过一首关于星辰与风的诗。",
+    "prov": "voice"
+  },
+  {
+    "source": "温迪",
+    "target": "雷泽",
+    "category": "friend",
+    "label": "风与大地的孩子",
+    "note": "雷泽觉得温迪身上的气息令人怀念。",
+    "prov": "voice"
+  },
+  {
+    "source": "温迪",
+    "target": "魈",
+    "category": "bond",
+    "label": "风神与夜叉",
+    "note": "风神与守护璃月的夜叉。",
+    "prov": "voice"
+  },
+  {
+    "source": "丽莎",
+    "target": "雷泽",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "丽莎教雷泽识字与人类常识。",
+    "prov": "voice"
+  },
+  {
+    "source": "丽莎",
+    "target": "阿贝多",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "炼金术士与图书管理员。",
+    "prov": "voice"
+  },
+  {
+    "source": "丽莎",
+    "target": "米卡",
+    "category": "mentor",
+    "label": "导师",
+    "note": "丽莎指导米卡测绘与查阅资料。",
+    "prov": "voice"
+  },
+  {
+    "source": "丽莎",
+    "target": "杜林",
+    "category": "mentor",
+    "label": "老师",
+    "note": "丽莎给杜林布置作业。",
+    "prov": "voice"
+  },
+  {
+    "source": "安柏",
+    "target": "优菈",
+    "category": "friend",
+    "label": "挚友",
+    "note": "安柏是优菈加入骑士团后的第一位朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "安柏",
+    "target": "柯莱",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "柯莱在蒙德受安柏照顾。",
+    "prov": "story"
+  },
+  {
+    "source": "安柏",
+    "target": "可莉",
+    "category": "friend",
+    "label": "好朋友",
+    "note": "可莉很喜欢安柏姐姐。",
+    "prov": "voice"
+  },
+  {
+    "source": "安柏",
+    "target": "米卡",
+    "category": "colleague",
+    "label": "侦察前辈",
+    "note": "米卡敬仰安柏的侦察经验。",
+    "prov": "voice"
+  },
+  {
+    "source": "优菈",
+    "target": "琴",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "琴邀请优菈加入西风骑士团。",
+    "prov": "voice"
+  },
+  {
+    "source": "可莉",
+    "target": "阿贝多",
+    "category": "family",
+    "label": "兄妹",
+    "note": "阿贝多把可莉当作亲妹妹照顾。",
+    "prov": "voice"
+  },
+  {
+    "source": "可莉",
+    "target": "杜林",
+    "category": "friend",
+    "label": "龙与孩子",
+    "note": "杜林常陪可莉玩，可莉叫他「小杜林哥哥」。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿贝多",
+    "target": "杜林",
+    "category": "family",
+    "label": "创造者与新生之龙",
+    "note": "阿贝多的炼金术让杜林以新的身体来到人间。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿贝多",
+    "target": "砂糖",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "砂糖是阿贝多的助手与学生。",
+    "prov": "voice"
+  },
+  {
+    "source": "菲谢尔",
+    "target": "莫娜",
+    "category": "friend",
+    "label": "挚友",
+    "note": "菲谢尔与莫娜是好友。",
+    "prov": "voice"
+  },
+  {
+    "source": "菲谢尔",
+    "target": "班尼特",
+    "category": "friend",
+    "label": "冒险伙伴",
+    "note": "班尼特与菲谢尔常一起冒险。",
+    "prov": "voice"
+  },
+  {
+    "source": "班尼特",
+    "target": "雷泽",
+    "category": "friend",
+    "label": "好友",
+    "note": "班尼特与雷泽是朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "班尼特",
+    "target": "可莉",
+    "category": "friend",
+    "label": "玩伴",
+    "note": "班尼特陪可莉玩，但总担心炸弹。",
+    "prov": "voice"
+  },
+  {
+    "source": "班尼特",
+    "target": "法尔伽",
+    "category": "bond",
+    "label": "崇拜",
+    "note": "班尼特非常崇拜大团长法尔伽。",
+    "prov": "voice"
+  },
+  {
+    "source": "诺艾尔",
+    "target": "法尔伽",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "法尔伽关注诺艾尔的骑士试炼。",
+    "prov": "voice"
+  },
+  {
+    "source": "罗莎莉亚",
+    "target": "芭芭拉",
+    "category": "colleague",
+    "label": "西风教会",
+    "note": "同属西风教会。",
+    "prov": "voice"
+  },
+  {
+    "source": "塔利雅",
+    "target": "芭芭拉",
+    "category": "colleague",
+    "label": "西风教会",
+    "note": "助祭与祈礼牧师。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "米卡",
+    "category": "mentor",
+    "label": "导师",
+    "note": "米卡视法尔伽为人生与行军上的导师。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "洛恩",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "洛恩是法尔伽的部下。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "杜林",
+    "category": "bond",
+    "label": "战友",
+    "note": "法尔伽认可杜林是蒙德值得信赖的助力。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "尼可",
+    "category": "friend",
+    "label": "异乡友人",
+    "note": "法尔伽欣赏尼可的方向感与心声通讯。",
+    "prov": "voice"
+  },
+  {
+    "source": "布伦妮",
+    "target": "可莉",
+    "category": "friend",
+    "label": "朋友",
+    "note": "布伦妮本想套取魔女情报，却被可莉的真诚打动。",
+    "prov": "voice"
+  },
+  {
+    "source": "布伦妮",
+    "target": "丽莎",
+    "category": "colleague",
+    "label": "魔女猎人",
+    "note": "布伦妮对「蔷薇魔女」丽莎保持警惕。",
+    "prov": "voice"
+  },
+  {
+    "source": "布伦妮",
+    "target": "莫娜",
+    "category": "friend",
+    "label": "误会的朋友",
+    "note": "布伦妮曾把莫娜错认成魔女B，后来和解。",
+    "prov": "voice"
+  },
+  {
+    "source": "洛恩",
+    "target": "凯亚",
+    "category": "colleague",
+    "label": "骑士团",
+    "note": "洛恩与凯亚同属西风骑士团。",
+    "prov": "voice"
+  },
+  {
+    "source": "洛恩",
+    "target": "迪卢克",
+    "category": "bond",
+    "label": "新仇旧恨",
+    "note": "洛恩与迪卢克被同一个人坑害，如今已清算。",
+    "prov": "voice"
+  },
+  {
+    "source": "杜林",
+    "target": "流浪者",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "阿帽带杜林去过须弥，杜林很信任他。",
+    "prov": "voice"
+  },
+  {
+    "source": "杜林",
+    "target": "妮露",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "杜林在须弥看妮露跳舞。",
+    "prov": "voice"
+  },
+  {
+    "source": "杜林",
+    "target": "娜维娅",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "杜林想去感谢「星轨王城的国王」娜维娅。",
+    "prov": "voice"
+  },
+  {
+    "source": "杜林",
+    "target": "绮良良",
+    "category": "friend",
+    "label": "猫与龙",
+    "note": "杜林希望猫尾酒馆的猫都像绮良良一样不怕他。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "杜林",
+    "category": "friend",
+    "label": "书迷",
+    "note": "尼可是安雅（杜林故事）最早的书迷之一。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "布伦妮",
+    "category": "friend",
+    "label": "魔女会",
+    "note": "艾莉丝扶持的魔女猎人，尼可觉得她很有趣。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "可莉",
+    "category": "friend",
+    "label": "小姨",
+    "note": "尼可被可莉当作古怪的小姨。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "阿贝多",
+    "category": "bond",
+    "label": "观测者",
+    "note": "尼可观测过另一个可能性中的阿贝多。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "莫娜",
+    "category": "friend",
+    "label": "魔女会",
+    "note": "尼可与莫娜、芭比洛斯同属魔女会。",
+    "prov": "voice"
+  },
+  {
+    "source": "尼可",
+    "target": "八重神子",
+    "category": "friend",
+    "label": "跨地区书友",
+    "note": "尼可欣赏八重堂的审美与经营。",
+    "prov": "voice"
+  },
+  {
+    "source": "钟离",
+    "target": "胡桃",
+    "category": "colleague",
+    "label": "往生堂",
+    "note": "客卿与堂主。",
+    "prov": "voice"
+  },
+  {
+    "source": "钟离",
+    "target": "甘雨",
+    "category": "colleague",
+    "label": "岩神与七星秘书",
+    "note": "甘雨侍奉岩王帝君与璃月七星。",
+    "prov": "voice"
+  },
+  {
+    "source": "钟离",
+    "target": "魈",
+    "category": "bond",
+    "label": "契约与救赎",
+    "note": "钟离救下魈，并赐名「魈」。",
+    "prov": "story"
+  },
+  {
+    "source": "钟离",
+    "target": "凝光",
+    "category": "colleague",
+    "label": "璃月七星",
+    "note": "岩神与天权星。",
+    "prov": "voice"
+  },
+  {
+    "source": "钟离",
+    "target": "刻晴",
+    "category": "colleague",
+    "label": "璃月七星",
+    "note": "岩神与玉衡星。",
+    "prov": "voice"
+  },
+  {
+    "source": "钟离",
+    "target": "申鹤",
+    "category": "bond",
+    "label": "仙人之友",
+    "note": "申鹤感知到钟离与仙人有旧。",
+    "prov": "voice"
+  },
+  {
+    "source": "甘雨",
+    "target": "凝光",
+    "category": "colleague",
+    "label": "七星秘书",
+    "note": "甘雨辅佐璃月七星。",
+    "prov": "voice"
+  },
+  {
+    "source": "甘雨",
+    "target": "刻晴",
+    "category": "colleague",
+    "label": "七星同僚",
+    "note": "甘雨与玉衡星共事。",
+    "prov": "voice"
+  },
+  {
+    "source": "甘雨",
+    "target": "闲云",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "闲云是甘雨的师父。",
+    "prov": "voice"
+  },
+  {
+    "source": "甘雨",
+    "target": "申鹤",
+    "category": "colleague",
+    "label": "同门",
+    "note": "甘雨与申鹤同受闲云教导。",
+    "prov": "voice"
+  },
+  {
+    "source": "甘雨",
+    "target": "瑶瑶",
+    "category": "friend",
+    "label": "姐妹",
+    "note": "瑶瑶像妹妹一样关心甘雨。",
+    "prov": "voice"
+  },
+  {
+    "source": "凝光",
+    "target": "北斗",
+    "category": "friend",
+    "label": "挚友",
+    "note": "北斗是「璃月港唯一敢赢凝光钱的人」。",
+    "prov": "voice"
+  },
+  {
+    "source": "凝光",
+    "target": "夜兰",
+    "category": "colleague",
+    "label": "上司与特工",
+    "note": "夜兰的情报工作由凝光推荐。",
+    "prov": "voice"
+  },
+  {
+    "source": "凝光",
+    "target": "刻晴",
+    "category": "colleague",
+    "label": "七星同僚",
+    "note": "天权星与玉衡星。",
+    "prov": "voice"
+  },
+  {
+    "source": "凝光",
+    "target": "烟绯",
+    "category": "rival",
+    "label": "律法对手",
+    "note": "烟绯常修订凝光主导的法典，两人理念不同。",
+    "prov": "voice"
+  },
+  {
+    "source": "北斗",
+    "target": "香菱",
+    "category": "friend",
+    "label": "好友",
+    "note": "香菱常为南十字船队做饭。",
+    "prov": "voice"
+  },
+  {
+    "source": "北斗",
+    "target": "辛焱",
+    "category": "friend",
+    "label": "好友",
+    "note": "辛焱为南十字船队写歌。",
+    "prov": "voice"
+  },
+  {
+    "source": "北斗",
+    "target": "瑶瑶",
+    "category": "friend",
+    "label": "大姐姐",
+    "note": "瑶瑶很想上北斗的船。",
+    "prov": "voice"
+  },
+  {
+    "source": "北斗",
+    "target": "枫原万叶",
+    "category": "colleague",
+    "label": "船长与船员",
+    "note": "枫原万叶暂居南十字船队。",
+    "prov": "voice"
+  },
+  {
+    "source": "行秋",
+    "target": "重云",
+    "category": "friend",
+    "label": "挚友",
+    "note": "行秋与重云是挚友，也是「受害者同盟」。",
+    "prov": "voice"
+  },
+  {
+    "source": "行秋",
+    "target": "香菱",
+    "category": "friend",
+    "label": "好友",
+    "note": "行秋与香菱是好友。",
+    "prov": "voice"
+  },
+  {
+    "source": "行秋",
+    "target": "辛焱",
+    "category": "friend",
+    "label": "好友",
+    "note": "行秋欣赏辛焱的摇滚。",
+    "prov": "voice"
+  },
+  {
+    "source": "行秋",
+    "target": "夜兰",
+    "category": "colleague",
+    "label": "商会往来",
+    "note": "飞云商会与夜兰有情报往来。",
+    "prov": "voice"
+  },
+  {
+    "source": "香菱",
+    "target": "辛焱",
+    "category": "friend",
+    "label": "好友",
+    "note": "辛焱常去万民堂吃夜宵。",
+    "prov": "voice"
+  },
+  {
+    "source": "香菱",
+    "target": "云堇",
+    "category": "friend",
+    "label": "好友",
+    "note": "香菱与云堇是好友。",
+    "prov": "story"
+  },
+  {
+    "source": "香菱",
+    "target": "瑶瑶",
+    "category": "mentor",
+    "label": "师姐",
+    "note": "香菱是瑶瑶的师姐。",
+    "prov": "voice"
+  },
+  {
+    "source": "香菱",
+    "target": "嘉明",
+    "category": "friend",
+    "label": "好友",
+    "note": "嘉明非常喜欢香菱的菜。",
+    "prov": "voice"
+  },
+  {
+    "source": "香菱",
+    "target": "蓝砚",
+    "category": "friend",
+    "label": "好友",
+    "note": "蓝砚因为香菱留在璃月港。",
+    "prov": "voice"
+  },
+  {
+    "source": "香菱",
+    "target": "爱可菲",
+    "category": "friend",
+    "label": "跨地区厨友",
+    "note": "两位厨师互相欣赏。",
+    "prov": "voice"
+  },
+  {
+    "source": "辛焱",
+    "target": "云堇",
+    "category": "friend",
+    "label": "好友",
+    "note": "云堇常去看辛焱的演唱会。",
+    "prov": "voice"
+  },
+  {
+    "source": "云堇",
+    "target": "申鹤",
+    "category": "friend",
+    "label": "好友",
+    "note": "《神女劈观》让云堇与申鹤结缘。",
+    "prov": "voice"
+  },
+  {
+    "source": "胡桃",
+    "target": "七七",
+    "category": "rival",
+    "label": "捉迷藏",
+    "note": "胡桃想把七七安葬，七七则躲着她。",
+    "prov": "voice"
+  },
+  {
+    "source": "胡桃",
+    "target": "白术",
+    "category": "colleague",
+    "label": "往生堂与不卜庐",
+    "note": "白术的师父是胡桃的叔公。",
+    "prov": "voice"
+  },
+  {
+    "source": "白术",
+    "target": "七七",
+    "category": "family",
+    "label": "收养",
+    "note": "白术照顾并收留了七七。",
+    "prov": "voice"
+  },
+  {
+    "source": "白术",
+    "target": "瑶瑶",
+    "category": "colleague",
+    "label": "药庐",
+    "note": "瑶瑶在不卜庐帮忙。",
+    "prov": "voice"
+  },
+  {
+    "source": "申鹤",
+    "target": "闲云",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "闲云收申鹤为徒。",
+    "prov": "voice"
+  },
+  {
+    "source": "申鹤",
+    "target": "重云",
+    "category": "family",
+    "label": "姨甥",
+    "note": "申鹤是重云的小姨。",
+    "prov": "voice"
+  },
+  {
+    "source": "夜兰",
+    "target": "烟绯",
+    "category": "friend",
+    "label": "旧识",
+    "note": "夜兰与烟绯有旧交，也欣赏她的律法才能。",
+    "prov": "voice"
+  },
+  {
+    "source": "刻晴",
+    "target": "蓝砚",
+    "category": "friend",
+    "label": "好友",
+    "note": "蓝砚想请刻晴吃饭道谢。",
+    "prov": "voice"
+  },
+  {
+    "source": "嘉明",
+    "target": "蓝砚",
+    "category": "friend",
+    "label": "好友",
+    "note": "嘉明与蓝砚在璃月港相识。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "钟离",
+    "category": "bond",
+    "label": "仙人",
+    "note": "兹白是璃月的「白马仙人」，与钟离有旧。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "凝光",
+    "category": "colleague",
+    "label": "璃月七星",
+    "note": "兹白观察并认可天权星。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "刻晴",
+    "category": "colleague",
+    "label": "璃月七星",
+    "note": "兹白赞赏玉衡星的果决。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "七七",
+    "category": "bond",
+    "label": "仙躯",
+    "note": "兹白想为七七诊断仙躯之症。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "闲云",
+    "category": "friend",
+    "label": "仙人",
+    "note": "兹白与闲云交换机关图纸。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "烟绯",
+    "category": "friend",
+    "label": "仙人之脉",
+    "note": "兹白识得烟绯的仙人血脉。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "魈",
+    "category": "bond",
+    "label": "夜叉",
+    "note": "兹白关心魈的业障。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "瑶瑶",
+    "category": "bond",
+    "label": "后辈",
+    "note": "兹白赞赏瑶瑶的毅力与灵性。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "蓝砚",
+    "category": "bond",
+    "label": "故人之后",
+    "note": "蓝砚是万象风角灵官的后人。",
+    "prov": "voice"
+  },
+  {
+    "source": "兹白",
+    "target": "胡桃",
+    "category": "bond",
+    "label": "后辈",
+    "note": "兹白听闻胡桃孤身赴死地的壮举。",
+    "prov": "voice"
+  },
+  {
+    "source": "神里绫华",
+    "target": "神里绫人",
+    "category": "family",
+    "label": "兄妹",
+    "note": "社奉行神里家的兄妹。",
+    "prov": "story"
+  },
+  {
+    "source": "神里绫华",
+    "target": "托马",
+    "category": "friend",
+    "label": "近仆与挚友",
+    "note": "托马是神里家的一员，也是绫华重要的朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "神里绫人",
+    "target": "托马",
+    "category": "colleague",
+    "label": "家主与家臣",
+    "note": "托马是神里家的家臣。",
+    "prov": "voice"
+  },
+  {
+    "source": "神里绫人",
+    "target": "早柚",
+    "category": "colleague",
+    "label": "上司与部下",
+    "note": "早柚受神里家差遣。",
+    "prov": "voice"
+  },
+  {
+    "source": "神里绫人",
+    "target": "八重神子",
+    "category": "colleague",
+    "label": "社奉行与鸣神大社",
+    "note": "业务往来，彼此试探。",
+    "prov": "voice"
+  },
+  {
+    "source": "神里绫人",
+    "target": "荒泷一斗",
+    "category": "friend",
+    "label": "损友",
+    "note": "一斗把「绫人兄」当朋友，绫人则常逗他。",
+    "prov": "voice"
+  },
+  {
+    "source": "雷电将军",
+    "target": "八重神子",
+    "category": "friend",
+    "label": "眷属与挚友",
+    "note": "八重神子是雷神的眷属与旧友。",
+    "prov": "story"
+  },
+  {
+    "source": "雷电将军",
+    "target": "九条裟罗",
+    "category": "colleague",
+    "label": "君臣",
+    "note": "九条裟罗效忠幕府与将军。",
+    "prov": "voice"
+  },
+  {
+    "source": "雷电将军",
+    "target": "枫原万叶",
+    "category": "rival",
+    "label": "眼狩令",
+    "note": "枫原万叶的好友死于眼狩令，枫原万叶挡下无想的一刀。",
+    "prov": "story"
+  },
+  {
+    "source": "雷电将军",
+    "target": "珊瑚宫心海",
+    "category": "rival",
+    "label": "幕府与反抗军",
+    "note": "稻妻内战中的两方领袖。",
+    "prov": "story"
+  },
+  {
+    "source": "雷电将军",
+    "target": "流浪者",
+    "category": "family",
+    "label": "创造者与人偶",
+    "note": "雷电将军创造的人偶，后来成为流浪者。",
+    "prov": "story"
+  },
+  {
+    "source": "九条裟罗",
+    "target": "鹿野院平藏",
+    "category": "colleague",
+    "label": "天领奉行",
+    "note": "同属天领奉行。",
+    "prov": "voice"
+  },
+  {
+    "source": "九条裟罗",
+    "target": "珊瑚宫心海",
+    "category": "rival",
+    "label": "战场对手",
+    "note": "内战中的宿敌，彼此认可。",
+    "prov": "voice"
+  },
+  {
+    "source": "九条裟罗",
+    "target": "五郎",
+    "category": "rival",
+    "label": "战场对手",
+    "note": "多次交锋，各有胜负。",
+    "prov": "voice"
+  },
+  {
+    "source": "珊瑚宫心海",
+    "target": "五郎",
+    "category": "colleague",
+    "label": "军师与大将",
+    "note": "心海是反抗军军师，五郎是大将。",
+    "prov": "voice"
+  },
+  {
+    "source": "珊瑚宫心海",
+    "target": "枫原万叶",
+    "category": "colleague",
+    "label": "反抗军",
+    "note": "枫原万叶曾在反抗军待过。",
+    "prov": "voice"
+  },
+  {
+    "source": "五郎",
+    "target": "枫原万叶",
+    "category": "friend",
+    "label": "战友",
+    "note": "枫原万叶与五郎并肩作战。",
+    "prov": "voice"
+  },
+  {
+    "source": "五郎",
+    "target": "荒泷一斗",
+    "category": "friend",
+    "label": "欢喜冤家",
+    "note": "五郎与一斗经常较量。",
+    "prov": "voice"
+  },
+  {
+    "source": "荒泷一斗",
+    "target": "久岐忍",
+    "category": "colleague",
+    "label": "老大与副手",
+    "note": "久岐忍是荒泷派实际上的管事人。",
+    "prov": "voice"
+  },
+  {
+    "source": "宵宫",
+    "target": "神里绫华",
+    "category": "friend",
+    "label": "好友",
+    "note": "社奉行与长野原烟花店常有合作。",
+    "prov": "voice"
+  },
+  {
+    "source": "宵宫",
+    "target": "托马",
+    "category": "friend",
+    "label": "好友",
+    "note": "宵宫与托马是好友。",
+    "prov": "voice"
+  },
+  {
+    "source": "宵宫",
+    "target": "枫原万叶",
+    "category": "friend",
+    "label": "好友",
+    "note": "宵宫懂枫原万叶的诗与心事。",
+    "prov": "voice"
+  },
+  {
+    "source": "宵宫",
+    "target": "北斗",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "北斗帮宵宫把烟花运出稻妻。",
+    "prov": "voice"
+  },
+  {
+    "source": "早柚",
+    "target": "神里绫华",
+    "category": "colleague",
+    "label": "上司与部下",
+    "note": "早柚受神里家差遣。",
+    "prov": "voice"
+  },
+  {
+    "source": "早柚",
+    "target": "八重神子",
+    "category": "colleague",
+    "label": "巫女与宫司",
+    "note": "早柚是鸣神大社的巫女。",
+    "prov": "voice"
+  },
+  {
+    "source": "八重神子",
+    "target": "梦见月瑞希",
+    "category": "friend",
+    "label": "好友",
+    "note": "八重神子与梦见月瑞希是好友。",
+    "prov": "voice"
+  },
+  {
+    "source": "八重神子",
+    "target": "千织",
+    "category": "colleague",
+    "label": "生意伙伴",
+    "note": "八重堂与千织屋有往来。",
+    "prov": "story"
+  },
+  {
+    "source": "千织",
+    "target": "绮良良",
+    "category": "friend",
+    "label": "店主与猫又",
+    "note": "绮良良常为千织送货。",
+    "prov": "voice"
+  },
+  {
+    "source": "绮良良",
+    "target": "八重神子",
+    "category": "mentor",
+    "label": "妖狐教导",
+    "note": "八重神子教绮良良人类社会的礼仪。",
+    "prov": "voice"
+  },
+  {
+    "source": "纳西妲",
+    "target": "流浪者",
+    "category": "bond",
+    "label": "救赎与新生",
+    "note": "纳西妲接纳流浪者，让他以新的身份生活。",
+    "prov": "story"
+  },
+  {
+    "source": "纳西妲",
+    "target": "赛诺",
+    "category": "colleague",
+    "label": "草神与大风纪官",
+    "note": "赛诺效忠须弥与草神。",
+    "prov": "voice"
+  },
+  {
+    "source": "纳西妲",
+    "target": "提纳里",
+    "category": "colleague",
+    "label": "草神与巡林官",
+    "note": "提纳里守护须弥雨林。",
+    "prov": "voice"
+  },
+  {
+    "source": "纳西妲",
+    "target": "艾尔海森",
+    "category": "colleague",
+    "label": "草神与书记官",
+    "note": "艾尔海森协助解决教令院危机。",
+    "prov": "voice"
+  },
+  {
+    "source": "纳西妲",
+    "target": "妮露",
+    "category": "bond",
+    "label": "花神之舞",
+    "note": "妮露为草神献上花神之舞。",
+    "prov": "voice"
+  },
+  {
+    "source": "纳西妲",
+    "target": "珐露珊",
+    "category": "colleague",
+    "label": "教令院",
+    "note": "珐露珊是教令院的前辈学者。",
+    "prov": "voice"
+  },
+  {
+    "source": "提纳里",
+    "target": "柯莱",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "提纳里收柯莱为徒，教她医术与巡林。",
+    "prov": "voice"
+  },
+  {
+    "source": "提纳里",
+    "target": "赛诺",
+    "category": "friend",
+    "label": "挚友",
+    "note": "提纳里与赛诺是挚友。",
+    "prov": "voice"
+  },
+  {
+    "source": "赛诺",
+    "target": "赛索斯",
+    "category": "rival",
+    "label": "同族对手",
+    "note": "赛诺与赛索斯在比赛中相识，彼此竞争。",
+    "prov": "voice"
+  },
+  {
+    "source": "赛诺",
+    "target": "艾尔海森",
+    "category": "colleague",
+    "label": "风纪官与书记官",
+    "note": "因「集群意识」案件共事。",
+    "prov": "voice"
+  },
+  {
+    "source": "艾尔海森",
+    "target": "卡维",
+    "category": "friend",
+    "label": "室友与冤家",
+    "note": "艾尔海森与卡维是室友，经常拌嘴。",
+    "prov": "voice"
+  },
+  {
+    "source": "卡维",
+    "target": "多莉",
+    "category": "colleague",
+    "label": "债主与债务人",
+    "note": "卡维欠多莉一大笔钱。",
+    "prov": "voice"
+  },
+  {
+    "source": "多莉",
+    "target": "奈芙尔",
+    "category": "colleague",
+    "label": "跨地区商人",
+    "note": "多莉与秘闻馆有生意往来。",
+    "prov": "voice"
+  },
+  {
+    "source": "迪希雅",
+    "target": "坎蒂丝",
+    "category": "friend",
+    "label": "挚友",
+    "note": "迪希雅与坎蒂丝是沙漠中的挚友。",
+    "prov": "voice"
+  },
+  {
+    "source": "迪希雅",
+    "target": "赛诺",
+    "category": "friend",
+    "label": "沙漠同伴",
+    "note": "迪希雅与赛诺在沙漠中并肩作战。",
+    "prov": "voice"
+  },
+  {
+    "source": "妮露",
+    "target": "迪希雅",
+    "category": "friend",
+    "label": "好友",
+    "note": "迪希雅保护大巴扎的妮露。",
+    "prov": "voice"
+  },
+  {
+    "source": "莱依拉",
+    "target": "莫娜",
+    "category": "friend",
+    "label": "跨地区星相学",
+    "note": "莱依拉很敬佩莫娜的星相学文章。",
+    "prov": "voice"
+  },
+  {
+    "source": "珐露珊",
+    "target": "卡维",
+    "category": "colleague",
+    "label": "教令院",
+    "note": "珐露珊与卡维同属教令院。",
+    "prov": "voice"
+  },
+  {
+    "source": "珐露珊",
+    "target": "赛索斯",
+    "category": "friend",
+    "label": "教令院",
+    "note": "珐露珊把赛索斯当成新生，闹出笑话。",
+    "prov": "voice"
+  },
+  {
+    "source": "赛诺",
+    "target": "丽莎",
+    "category": "colleague",
+    "label": "同门",
+    "note": "两人曾向同一位贤者求学。",
+    "prov": "voice"
+  },
+  {
+    "source": "坎蒂丝",
+    "target": "奈芙尔",
+    "category": "friend",
+    "label": "旧识",
+    "note": "奈芙尔流落阿如村时与坎蒂丝相识。",
+    "prov": "voice"
+  },
+  {
+    "source": "多莉",
+    "target": "爱诺",
+    "category": "colleague",
+    "label": "跨地区生意",
+    "note": "多莉想压低爱诺的机械报价。",
+    "prov": "voice"
+  },
+  {
+    "source": "林尼",
+    "target": "琳妮特",
+    "category": "family",
+    "label": "兄妹",
+    "note": "枫丹著名的魔术师兄妹。",
+    "prov": "story"
+  },
+  {
+    "source": "林尼",
+    "target": "菲米尼",
+    "category": "family",
+    "label": "兄弟",
+    "note": "壁炉之家的孩子，以兄弟相称。",
+    "prov": "story"
+  },
+  {
+    "source": "琳妮特",
+    "target": "菲米尼",
+    "category": "family",
+    "label": "兄妹",
+    "note": "壁炉之家的孩子，以兄妹相称。",
+    "prov": "story"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "林尼",
+    "category": "family",
+    "label": "壁炉之家",
+    "note": "林尼等孩子称阿蕾奇诺为「父亲」。",
+    "prov": "story"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "琳妮特",
+    "category": "family",
+    "label": "壁炉之家",
+    "note": "琳妮特称阿蕾奇诺为「父亲」。",
+    "prov": "story"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "菲米尼",
+    "category": "family",
+    "label": "壁炉之家",
+    "note": "菲米尼称阿蕾奇诺为「父亲」。",
+    "prov": "story"
+  },
+  {
+    "source": "那维莱特",
+    "target": "芙宁娜",
+    "category": "colleague",
+    "label": "审判官与水神",
+    "note": "共同支撑枫丹的审判与谕示裁定枢机。",
+    "prov": "story"
+  },
+  {
+    "source": "那维莱特",
+    "target": "莱欧斯利",
+    "category": "colleague",
+    "label": "审判官与公爵",
+    "note": "梅洛彼得堡与枫丹廷的合作。",
+    "prov": "voice"
+  },
+  {
+    "source": "那维莱特",
+    "target": "希格雯",
+    "category": "colleague",
+    "label": "美露莘",
+    "note": "希格雯是梅洛彼得堡的护士长。",
+    "prov": "voice"
+  },
+  {
+    "source": "莱欧斯利",
+    "target": "希格雯",
+    "category": "friend",
+    "label": "梅洛彼得堡",
+    "note": "莱欧斯利与希格雯共同管理梅洛彼得堡。",
+    "prov": "voice"
+  },
+  {
+    "source": "娜维娅",
+    "target": "克洛琳德",
+    "category": "friend",
+    "label": "发小与决斗代理人",
+    "note": "两人因娜维娅父亲的决斗产生嫌隙，最终和解。",
+    "prov": "story"
+  },
+  {
+    "source": "娜维娅",
+    "target": "夏洛蒂",
+    "category": "friend",
+    "label": "记者与大小姐",
+    "note": "夏洛蒂常采访娜维娅。",
+    "prov": "voice"
+  },
+  {
+    "source": "克洛琳德",
+    "target": "夏沃蕾",
+    "category": "colleague",
+    "label": "特巡队",
+    "note": "克洛琳德与夏沃蕾在枫丹执法体系中共事。",
+    "prov": "voice"
+  },
+  {
+    "source": "夏沃蕾",
+    "target": "千织",
+    "category": "colleague",
+    "label": "跨地区合作",
+    "note": "夏沃蕾与千织合作调查案件。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱可菲",
+    "target": "琳妮特",
+    "category": "friend",
+    "label": "甜点茶话会",
+    "note": "琳妮特是爱可菲甜点茶话会的成员。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "达达利亚",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "同属愚人众十一执行官。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "哥伦比娅",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "同属愚人众十一执行官。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿蕾奇诺",
+    "target": "桑多涅",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "桑多涅认可阿蕾奇诺的品格。",
+    "prov": "voice"
+  },
+  {
+    "source": "林尼",
+    "target": "克洛琳德",
+    "category": "friend",
+    "label": "观众与演员",
+    "note": "克洛琳德以观众身份欣赏林尼的魔术。",
+    "prov": "voice"
+  },
+  {
+    "source": "林尼",
+    "target": "艾梅莉埃",
+    "category": "friend",
+    "label": "朋友",
+    "note": "林尼喜欢艾梅莉埃设计的香水。",
+    "prov": "voice"
+  },
+  {
+    "source": "丝柯克",
+    "target": "达达利亚",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "丝柯克是达达利亚的师父。",
+    "prov": "story"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "卡齐娜",
+    "category": "mentor",
+    "label": "火神与年轻战士",
+    "note": "玛薇卡关注并鼓励卡齐娜。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "玛拉妮",
+    "category": "bond",
+    "label": "火神与向导",
+    "note": "玛拉妮是纳塔的向导，与玛薇卡并肩。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "基尼奇",
+    "category": "bond",
+    "label": "火神与猎手",
+    "note": "基尼奇受玛薇卡信任。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "希诺宁",
+    "category": "bond",
+    "label": "火神与工匠",
+    "note": "希诺宁为玛薇卡打造古名与装备。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "恰斯卡",
+    "category": "bond",
+    "label": "火神与花羽会",
+    "note": "恰斯卡是花羽会的调停人。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "欧洛伦",
+    "category": "bond",
+    "label": "火神与烟谜主",
+    "note": "欧洛伦效力于玛薇卡。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "伊安珊",
+    "category": "friend",
+    "label": "贴心朋友",
+    "note": "伊安珊把玛薇卡当作贴心朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "瓦雷莎",
+    "category": "bond",
+    "label": "火神与勇士",
+    "note": "瓦雷莎是纳塔的勇士。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "茜特菈莉",
+    "category": "friend",
+    "label": "好友",
+    "note": "玛薇卡与茜特菈莉是好友。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛薇卡",
+    "target": "伊法",
+    "category": "bond",
+    "label": "火神与龙医生",
+    "note": "伊法为纳塔的龙与战士提供治疗。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛拉妮",
+    "target": "卡齐娜",
+    "category": "friend",
+    "label": "第一个好朋友",
+    "note": "卡齐娜说玛拉妮是她的第一个好朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "卡齐娜",
+    "target": "恰斯卡",
+    "category": "friend",
+    "label": "好友",
+    "note": "卡齐娜与恰斯卡互相尊重。",
+    "prov": "voice"
+  },
+  {
+    "source": "基尼奇",
+    "target": "瓦雷莎",
+    "category": "rival",
+    "label": "对手",
+    "note": "归火圣夜巡礼中的对手。",
+    "prov": "voice"
+  },
+  {
+    "source": "欧洛伦",
+    "target": "伊法",
+    "category": "friend",
+    "label": "好友",
+    "note": "伊法很了解欧洛伦的怪想法。",
+    "prov": "voice"
+  },
+  {
+    "source": "伊安珊",
+    "target": "瓦雷莎",
+    "category": "mentor",
+    "label": "师徒",
+    "note": "伊安珊是瓦雷莎的老师与长官。",
+    "prov": "voice"
+  },
+  {
+    "source": "茜特菈莉",
+    "target": "欧洛伦",
+    "category": "family",
+    "label": "祖孙",
+    "note": "欧洛伦称茜特菈莉为奶奶。",
+    "prov": "voice"
+  },
+  {
+    "source": "伊安珊",
+    "target": "希诺宁",
+    "category": "friend",
+    "label": "好友",
+    "note": "伊安珊在回声之子最早认识的朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "玛拉妮",
+    "target": "梦见月瑞希",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "梦见月瑞希是流泉之众的朋友。",
+    "prov": "voice"
+  },
+  {
+    "source": "瓦雷莎",
+    "target": "玛拉妮",
+    "category": "friend",
+    "label": "好友",
+    "note": "玛拉妮帮瓦雷莎做游泳特训。",
+    "prov": "voice"
+  },
+  {
+    "source": "伊法",
+    "target": "希诺宁",
+    "category": "friend",
+    "label": "好友",
+    "note": "伊法喜欢和希诺宁聊天。",
+    "prov": "voice"
+  },
+  {
+    "source": "希诺宁",
+    "target": "伊涅芙",
+    "category": "friend",
+    "label": "跨地区技术交流",
+    "note": "希诺宁为伊涅芙做机体检查。",
+    "prov": "voice"
+  },
+  {
+    "source": "恰斯卡",
+    "target": "伊涅芙",
+    "category": "friend",
+    "label": "跨地区好友",
+    "note": "恰斯卡载着伊涅芙在花羽会飞行。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱诺",
+    "target": "伊涅芙",
+    "category": "family",
+    "label": "家人",
+    "note": "爱诺用捡来的金属造出伊涅芙，视她为最重要的家人。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱诺",
+    "target": "雅珂达",
+    "category": "friend",
+    "label": "好友",
+    "note": "雅珂达常带着零件去爱诺的工坊串门。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱诺",
+    "target": "莉奈娅",
+    "category": "friend",
+    "label": "海螺帮伙伴",
+    "note": "两人小时候是海螺帮的伙伴。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱诺",
+    "target": "布伦妮",
+    "category": "friend",
+    "label": "好友",
+    "note": "布伦妮认真听爱诺讲机械原理。",
+    "prov": "voice"
+  },
+  {
+    "source": "爱诺",
+    "target": "菈乌玛",
+    "category": "bond",
+    "label": "霜月之子",
+    "note": "菈乌玛很照顾爱诺。",
+    "prov": "voice"
+  },
+  {
+    "source": "伊涅芙",
+    "target": "雅珂达",
+    "category": "friend",
+    "label": "好友",
+    "note": "雅珂达第一次来访时把蛋卷当成武器，后来常来串门。",
+    "prov": "voice"
+  },
+  {
+    "source": "雅珂达",
+    "target": "奈芙尔",
+    "category": "colleague",
+    "label": "老板与员工",
+    "note": "雅珂达是秘闻馆最重要的员工。",
+    "prov": "voice"
+  },
+  {
+    "source": "奈芙尔",
+    "target": "菲林斯",
+    "category": "colleague",
+    "label": "互相试探",
+    "note": "两人都用礼节保持距离。",
+    "prov": "voice"
+  },
+  {
+    "source": "菲林斯",
+    "target": "叶洛亚",
+    "category": "colleague",
+    "label": "执灯人",
+    "note": "同属执灯人，叶洛亚常去拜访菲林斯。",
+    "prov": "voice"
+  },
+  {
+    "source": "叶洛亚",
+    "target": "菈乌玛",
+    "category": "friend",
+    "label": "传统友谊",
+    "note": "执灯人与霜月之子世代交好。",
+    "prov": "voice"
+  },
+  {
+    "source": "叶洛亚",
+    "target": "法尔伽",
+    "category": "friend",
+    "label": "并肩作战",
+    "note": "两人曾并肩对抗狂猎。",
+    "prov": "voice"
+  },
+  {
+    "source": "叶洛亚",
+    "target": "莉奈娅",
+    "category": "friend",
+    "label": "朋友",
+    "note": "莉奈娅对叶洛亚的信鸟阿咚很感兴趣。",
+    "prov": "voice"
+  },
+  {
+    "source": "莉奈娅",
+    "target": "菈乌玛",
+    "category": "friend",
+    "label": "朋友",
+    "note": "莉奈娅很想摸菈乌玛的角冠。",
+    "prov": "voice"
+  },
+  {
+    "source": "莉奈娅",
+    "target": "奈芙尔",
+    "category": "colleague",
+    "label": "合作伙伴",
+    "note": "莉奈娅认为奈芙尔是最可靠的合作伙伴。",
+    "prov": "voice"
+  },
+  {
+    "source": "莉奈娅",
+    "target": "伊涅芙",
+    "category": "bond",
+    "label": "本能地躲开",
+    "note": "莉奈娅害怕会动的机械，但认可伊涅芙的蛋卷。",
+    "prov": "voice"
+  },
+  {
+    "source": "菈乌玛",
+    "target": "奈芙尔",
+    "category": "colleague",
+    "label": "作风不同",
+    "note": "两人行事风格不同，但认为可以相处。",
+    "prov": "voice"
+  },
+  {
+    "source": "菈乌玛",
+    "target": "哥伦比娅",
+    "category": "bond",
+    "label": "咏月使与月神",
+    "note": "霜月之子的咏月使与新生的月神。",
+    "prov": "voice"
+  },
+  {
+    "source": "哥伦比娅",
+    "target": "尼可",
+    "category": "friend",
+    "label": "书友",
+    "note": "尼可为哥伦比娅和月灵们推荐书籍。",
+    "prov": "voice"
+  },
+  {
+    "source": "哥伦比娅",
+    "target": "桑多涅",
+    "category": "friend",
+    "label": "发条与月光",
+    "note": "哥伦比娅对桑多涅的发条很好奇，两人关系复杂而亲近。",
+    "prov": "voice"
+  },
+  {
+    "source": "桑多涅",
+    "target": "达达利亚",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "桑多涅吐槽达达利亚太好战。",
+    "prov": "voice"
+  },
+  {
+    "source": "桑多涅",
+    "target": "琳妮特",
+    "category": "colleague",
+    "label": "机械监修",
+    "note": "琳妮特总能找到机械最薄弱的地方。",
+    "prov": "voice"
+  },
+  {
+    "source": "米提亚",
+    "target": "瓦列里",
+    "category": "colleague",
+    "label": "同事",
+    "note": "米提亚做愚人众顾问时，瓦列里告诫他保密。",
+    "prov": "voice"
+  },
+  {
+    "source": "米提亚",
+    "target": "沃雅妮莎",
+    "category": "friend",
+    "label": "朋友",
+    "note": "米提亚很欣赏沃雅妮莎的歌声。",
+    "prov": "voice"
+  },
+  {
+    "source": "米提亚",
+    "target": "奥黛塔",
+    "category": "friend",
+    "label": "粉丝",
+    "note": "米提亚常去看奥黛塔与沃雅妮莎的演出。",
+    "prov": "voice"
+  },
+  {
+    "source": "沃雅妮莎",
+    "target": "奥黛塔",
+    "category": "friend",
+    "label": "挚友",
+    "note": "沃雅妮莎生病时总缠着奥黛塔，两人关系亲密。",
+    "prov": "voice"
+  },
+  {
+    "source": "沃雅妮莎",
+    "target": "阿罗夏",
+    "category": "colleague",
+    "label": "呼啸社",
+    "note": "沃雅妮莎是呼啸社重要的情报来源。",
+    "prov": "voice"
+  },
+  {
+    "source": "奥黛塔",
+    "target": "阿罗夏",
+    "category": "colleague",
+    "label": "呼啸社",
+    "note": "两人都是呼啸社成员。",
+    "prov": "voice"
+  },
+  {
+    "source": "阿罗夏",
+    "target": "瓦列里",
+    "category": "rival",
+    "label": "立场相左",
+    "note": "阿罗夏与瓦列里在军械宫前对峙，立场不同。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "爱诺",
+    "category": "friend",
+    "label": "忘年交",
+    "note": "法尔伽在挪德卡莱常陪爱诺玩。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "伊涅芙",
+    "category": "colleague",
+    "label": "可靠盟友",
+    "note": "伊涅芙认为法尔伽是可靠的合作伙伴。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "菲林斯",
+    "category": "friend",
+    "label": "骑士与贵族",
+    "note": "法尔伽欣赏菲林斯的礼节。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "奈芙尔",
+    "category": "colleague",
+    "label": "情报合作",
+    "note": "北大陆情报网与远征军合作。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "雅珂达",
+    "category": "colleague",
+    "label": "想挖角",
+    "note": "法尔伽想招雅珂达进骑士团。",
+    "prov": "voice"
+  },
+  {
+    "source": "法尔伽",
+    "target": "玛薇卡",
+    "category": "friend",
+    "label": "互相敬佩",
+    "note": "法尔伽敬佩作为人与神的玛薇卡。",
+    "prov": "voice"
+  },
+  {
+    "source": "埃洛伊",
+    "target": "安柏",
+    "category": "bond",
+    "label": "异界猎手",
+    "note": "联动角色，剧情关系稀少；按同为猎人的身份作弱关联（整理者注）。",
+    "prov": "note"
+  },
+  {
+    "source": "奇偶·男",
+    "target": "奇偶·女",
+    "category": "family",
+    "label": "成对的人偶",
+    "note": "魔女「欧科塔维亚」托付给旅行者与派蒙的一对人偶。",
+    "prov": "story"
+  },
+  {
+    "source": "奇偶·男",
+    "target": "空",
+    "category": "bond",
+    "label": "千星奇域",
+    "note": "人偶被托付给旅行者，用于探索千星奇域。",
+    "prov": "story"
+  },
+  {
+    "source": "奇偶·女",
+    "target": "空",
+    "category": "bond",
+    "label": "千星奇域",
+    "note": "人偶被托付给旅行者，用于探索千星奇域。",
+    "prov": "story"
+  },
+  {
+    "source": "薇斯纳",
+    "target": "米提亚",
+    "category": "friend",
+    "label": "游戏玩伴",
+    "note": "薇斯纳、米提亚和他的围巾是固定的游戏三人组。",
+    "prov": "voice"
+  },
+  {
+    "source": "薇斯纳",
+    "target": "奥黛塔",
+    "category": "colleague",
+    "label": "至冬同僚",
+    "note": "薇斯纳在朝会上常留意奥黛塔。",
+    "prov": "voice"
+  },
+  {
+    "source": "薇斯纳",
+    "target": "桑多涅",
+    "category": "colleague",
+    "label": "愚人众",
+    "note": "薇斯纳很欣赏桑多涅的举止与逻辑。",
+    "prov": "voice"
+  },
+  {
+    "source": "雷泽",
+    "target": "可莉",
+    "category": "friend",
+    "label": "狼与火花",
+    "note": "雷泽把可莉称作「红色的发烫的女孩」。",
+    "prov": "graph"
+  },
+  {
+    "source": "罗莎莉亚",
+    "target": "阿贝多",
+    "category": "colleague",
+    "label": "互相警惕",
+    "note": "罗莎莉亚对阿贝多保持警惕，认为他像一幅看不透的油画。",
+    "prov": "graph"
+  },
+  {
+    "source": "空",
+    "target": "琴",
+    "category": "friend",
+    "label": "西风骑士团",
+    "note": "荣誉骑士与代理团长，共同守护蒙德。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "安柏",
+    "category": "friend",
+    "label": "蒙德向导",
+    "note": "安柏是旅行者在蒙德结识的第一位骑士。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "凯亚",
+    "category": "bond",
+    "label": "坎瑞亚线索",
+    "note": "骑士团骑兵队长，也是坎瑞亚血脉的重要线索。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "迪卢克",
+    "category": "friend",
+    "label": "晨曦酒庄",
+    "note": "旅行者与暗夜英雄在蒙德并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "可莉",
+    "category": "friend",
+    "label": "火花骑士",
+    "note": "旅行者常陪可莉冒险，也帮她收拾烂摊子。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "魈",
+    "category": "friend",
+    "label": "璃月夜叉",
+    "note": "旅行者与魈在璃月并肩作战，逐渐成为朋友。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "甘雨",
+    "category": "friend",
+    "label": "七星秘书",
+    "note": "旅行者与甘雨共同经历璃月事务。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "凝光",
+    "category": "bond",
+    "label": "群玉阁",
+    "note": "旅行者与天权星在群玉阁事件中合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "胡桃",
+    "category": "friend",
+    "label": "往生堂",
+    "note": "旅行者与胡桃在璃月海灯节等事件中相识。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "枫原万叶",
+    "category": "friend",
+    "label": "稻妻浪人",
+    "note": "旅行者与万叶在稻妻、南十字船队并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "神里绫华",
+    "category": "friend",
+    "label": "社奉行",
+    "note": "旅行者帮助神里家，也与绫华结下情谊。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "神里绫人",
+    "category": "bond",
+    "label": "社奉行",
+    "note": "旅行者与神里家主在稻妻事务中合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "八重神子",
+    "category": "bond",
+    "label": "鸣神大社",
+    "note": "旅行者与八重宫司共同处理稻妻危机。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "珊瑚宫心海",
+    "category": "bond",
+    "label": "反抗军",
+    "note": "旅行者与心海在稻妻内战中并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "柯莱",
+    "category": "friend",
+    "label": "须弥巡林",
+    "note": "旅行者与柯莱在须弥相识，并帮助她成长。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "提纳里",
+    "category": "friend",
+    "label": "须弥巡林",
+    "note": "旅行者与提纳里共同处理雨林事务。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "赛诺",
+    "category": "friend",
+    "label": "大风纪官",
+    "note": "旅行者与赛诺在须弥事件中合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "艾尔海森",
+    "category": "bond",
+    "label": "教令院",
+    "note": "旅行者与艾尔海森共同解决教令院危机。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "迪希雅",
+    "category": "friend",
+    "label": "沙漠佣兵",
+    "note": "旅行者与迪希雅在须弥沙漠并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "林尼",
+    "category": "friend",
+    "label": "枫丹魔术",
+    "note": "旅行者与林尼兄妹在枫丹相识。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "娜维娅",
+    "category": "friend",
+    "label": "刺玫会",
+    "note": "旅行者与娜维娅在枫丹事件中合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "克洛琳德",
+    "category": "friend",
+    "label": "决斗代理人",
+    "note": "旅行者与克洛琳德在枫丹并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "莱欧斯利",
+    "category": "bond",
+    "label": "梅洛彼得堡",
+    "note": "旅行者与莱欧斯利在梅洛彼得堡合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "卡齐娜",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与卡齐娜在纳塔并肩冒险。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "玛拉妮",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与玛拉妮在纳塔同行。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "基尼奇",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与基尼奇在纳塔并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "希诺宁",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与希诺宁在纳塔合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "恰斯卡",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与恰斯卡在纳塔并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "茜特菈莉",
+    "category": "friend",
+    "label": "纳塔",
+    "note": "旅行者与茜特菈莉在纳塔事件中合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "菈乌玛",
+    "category": "bond",
+    "label": "挪德卡莱",
+    "note": "旅行者与菈乌玛在挪德卡莱同行。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "爱诺",
+    "category": "friend",
+    "label": "挪德卡莱",
+    "note": "旅行者与爱诺在挪德卡莱相识。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "伊涅芙",
+    "category": "friend",
+    "label": "挪德卡莱",
+    "note": "旅行者与伊涅芙在挪德卡莱并肩。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "菲林斯",
+    "category": "bond",
+    "label": "挪德卡莱",
+    "note": "旅行者与菲林斯在挪德卡莱合作。",
+    "prov": "main"
+  },
+  {
+    "source": "空",
+    "target": "达达利亚",
+    "category": "rival",
+    "label": "亦敌亦友",
+    "note": "旅行者与达达利亚多次交手，也多次合作。",
+    "prov": "main"
+  },
+  {
+    "source": "派蒙",
+    "target": "温迪",
+    "category": "friend",
+    "label": "风神与派蒙",
+    "note": "派蒙与温迪在蒙德经常斗嘴，也一起经历风魔龙事件。",
+    "prov": "main"
+  },
+  {
+    "source": "派蒙",
+    "target": "钟离",
+    "category": "friend",
+    "label": "往生堂客卿",
+    "note": "派蒙很敬重钟离，也常被他的账单吓到。",
+    "prov": "main"
+  },
+  {
+    "source": "派蒙",
+    "target": "纳西妲",
+    "category": "friend",
+    "label": "草神与派蒙",
+    "note": "派蒙在须弥与纳西妲相处融洽。",
+    "prov": "main"
+  },
+  {
+    "source": "派蒙",
+    "target": "芙宁娜",
+    "category": "friend",
+    "label": "枫丹的伙伴",
+    "note": "派蒙与芙宁娜在枫丹的审判与日常中互动频繁。",
+    "prov": "main"
+  },
+  {
+    "source": "派蒙",
+    "target": "玛薇卡",
+    "category": "friend",
+    "label": "火神与派蒙",
+    "note": "派蒙在纳塔与玛薇卡并肩。",
+    "prov": "main"
+  }
+]

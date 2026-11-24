@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/cache/
+.DS_Store
+*.log
+.pnpm-store/
+.tools/
+# 头像源文件保留在本地，仓库只收录体积小得多的 WebP
+public/avatars/*.png

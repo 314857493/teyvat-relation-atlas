@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080d1a" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080d1a'/%3E%3Cpath d='M32 8l5 19 19 5-19 5-5 19-5-19-19-5 19-5z' fill='%23e7c27d'/%3E%3C/svg%3E" />
+    <meta name="description" content="原神全角色关系图谱：以 AntV G2 弧长连接图呈现角色之间的家人、师徒、挚友、同僚与语音提及关系。" />
+    <title>提瓦特关系图谱 · Teyvat Relation Atlas</title>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop-glow backdrop-glow-a"></div>
+      <div class="backdrop-glow backdrop-glow-b"></div>
+      <div class="backdrop-grid"></div>
+    </div>
+
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-sigil" aria-hidden="true"><span>✦</span></div>
+          <div class="brand-copy">
+            <p class="eyebrow">TEYVAT RELATION ATLAS</p>
+            <h1>提瓦特关系图谱</h1>
+          </div>
+        </div>
+
+        <div class="hero-stats" id="hero-stats" aria-label="数据统计"></div>
+
+        <div class="top-actions">
+          <button class="icon-btn search-trigger" id="search-trigger" type="button" aria-label="搜索角色">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <span>搜索角色</span>
+            <kbd>⌘ K</kbd>
+          </button>
+          <button class="ghost-btn" id="about-trigger" type="button">
+            <span class="ghost-dot"></span>
+            数据与来源
+          </button>
+        </div>
+      </header>
+
+      <section class="controlbar" aria-label="筛选">
+        <div class="nation-tabs" id="nation-tabs" role="tablist" aria-label="按地区筛选"></div>
+        <div class="legend" id="legend" aria-label="按关系类型筛选"></div>
+        <div class="view-count" id="view-count"></div>
+      </section>
+
+      <main class="workspace">
+        <section class="stage" id="stage">
+          <div class="stage-head">
+            <div class="stage-title">
+              <p class="eyebrow" id="stage-kicker">ALL OF TEYVAT</p>
+              <h2 id="stage-name">七国与旅途的相遇</h2>
+              <p class="stage-meta" id="stage-meta"></p>
+            </div>
+            <div class="stage-tools">
+              <div class="layout-toggle" id="layout-toggle" role="group" aria-label="布局切换">
+                <button type="button" data-layout="circular" class="is-active">环形</button>
+                <button type="button" data-layout="linear">线性</button>
+              </div>
+              <label class="switch" for="mention-toggle">
+                <input id="mention-toggle" type="checkbox" />
+                <span class="switch-track"><span class="switch-thumb"></span></span>
+                <span class="switch-label">语音提及</span>
+              </label>
+              <button class="ghost-btn small" id="origin-btn" type="button">回到起点</button>
+            </div>
+          </div>
+
+          <div class="viewport-shell">
+            <div class="viewport" id="viewport">
+              <div class="canvas-wrap" id="canvas-wrap">
+                <div class="bands" id="bands" aria-hidden="true"></div>
+                <div id="chart" aria-hidden="true"></div>
+                <svg class="highlight-layer" id="highlight" aria-hidden="true"></svg>
+                <div class="nodes-layer" id="nodes"></div>
+                <div class="ring-core" id="ring-core" hidden><span>✦</span></div>
+                <div class="arc-loading" id="arc-loading" hidden aria-hidden="true">
+                  <span class="arc-loading-dot"></span>正在绘制关系弧线…
+                </div>
+              </div>
+            </div>
+            <div class="compare-hint" id="compare-hint" hidden></div>
+            <div class="chart-empty" id="chart-empty" hidden>
+              <div class="empty-card">
+                <span class="empty-sigil">◇</span>
+                <h3>当前筛选下没有弧线</h3>
+                <p>关系类型可能被全部关闭，或该地区内部暂时没有可展示的核心关系。</p>
+                <div class="empty-actions">
+                  <button class="primary-btn" type="button" data-reset-filters>恢复核心关系</button>
+                  <button class="ghost-btn small" type="button" data-show-all>查看全部地区</button>
+                </div>
+              </div>
+            </div>
+            <div class="ring-legend" id="ring-legend" hidden>
+              <span><i style="--c:#f3d28a"></i>圆心 空 / 荧 / 派蒙</span>
+              <span><i style="--c:#7ec8e3"></i>内环 蒙德</span>
+              <span><i style="--c:#e7c27d"></i>中环 璃月 / 稻妻</span>
+              <span><i style="--c:#9fc94a"></i>外环 须弥 — 至冬</span>
+            </div>
+            <div class="scroll-hint" id="scroll-hint">
+              <span class="scroll-hint-line"></span>
+              横向滚动 · 沿时间与国度探索
+              <span class="scroll-hint-line"></span>
+            </div>
+            <div class="minimap" id="minimap" aria-hidden="true">
+              <div class="minimap-track" id="minimap-track"></div>
+              <div class="minimap-window" id="minimap-window"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel" id="panel" aria-label="角色详情">
+          <div class="panel-inner" id="panel-inner"></div>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <p>非官方粉丝整理 · 含剧情剧透 · 关系依据角色语音、角色故事与主线剧情，部分为整理者推定</p>
+        <p class="footer-mark">ANTV G2 · 弧长连接图</p>
+      </footer>
+    </div>
+
+    <div class="search-popover" id="search-popover" role="dialog" aria-modal="false"
+      aria-label="搜索角色" hidden>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input id="search-input" type="text" role="combobox" aria-expanded="true"
+          aria-controls="search-results" aria-autocomplete="list" aria-label="搜索角色"
+          placeholder="输入角色名，例如：钟离、绫华、仆人" autocomplete="off" spellcheck="false" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
+      <div class="search-hint" aria-live="polite">支持中文名、别名、英文名、称号、地区与 CV · ↑↓ 选择 · Enter 定位</div>
+    </div>
+
+    <div class="node-tooltip" id="node-tooltip" hidden></div>
+    <div class="arc-tooltip" id="arc-tooltip" role="tooltip" hidden></div>
+
+    <button class="back-to-chart" id="back-to-chart" type="button" hidden>
+      <span aria-hidden="true">↑</span> 回到图谱
+    </button>
+
+    <dialog class="relation-dialog" id="relation-dialog" aria-labelledby="relation-dialog-title">
+      <div class="relation-dialog-inner">
+        <button class="dialog-close" id="relation-dialog-close" type="button" aria-label="关闭">×</button>
+        <div class="relation-dialog-pair" id="relation-dialog-pair"></div>
+        <div class="relation-dialog-meta" id="relation-dialog-meta"></div>
+        <div class="relation-dialog-body" id="relation-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <dialog class="source-dialog" id="source-dialog">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow">DATA & METHOD</p>
+          <h2>数据与来源</h2>
+        </div>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="dialog-body" id="dialog-body"></div>
+      <div class="dialog-foot">
+        <button class="ghost-btn small" id="download-data" type="button">下载 JSON 数据</button>
+        <button class="primary-btn" id="dialog-ok" type="button">开始探索</button>
+      </div>
+    </dialog>
+
+    <div class="loading" id="loading">
+      <div class="loading-sigil">✦</div>
+      <p>正在展开提瓦特的关系之网…</p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

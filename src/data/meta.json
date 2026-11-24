@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-11-24T02:12:23.306Z",
+  "characters": 127,
+  "relations": 778,
+  "curated": 296,
+  "mentions": 482,
+  "categories": {
+    "family": 19,
+    "mentor": 14,
+    "friend": 129,
+    "rival": 11,
+    "colleague": 76,
+    "bond": 47,
+    "mention": 482
+  },
+  "nations": [
+    "旅行者",
+    "蒙德",
+    "璃月",
+    "稻妻",
+    "须弥",
+    "枫丹",
+    "纳塔",
+    "挪德卡莱",
+    "至冬",
+    "其他"
+  ],
+  "sources": [
+    {
+      "id": "biligame",
+      "name": "原神 Biligame WIKI",
+      "url": "https://wiki.biligame.com/ys/",
+      "note": "角色条目、角色故事与设定核对；每个角色详情中提供直达链接。"
+    },
+    {
+      "id": "amber",
+      "name": "Project Amber / Yatta",
+      "url": "https://gi.yatta.moe/",
+      "note": "角色基础资料、头像资源与「关于…」角色语音（额外收录来源）。"
+    },
+    {
+      "id": "mihoyo",
+      "name": "米游社 · 观测枢",
+      "url": "https://baike.mihoyo.com/ys/obc/?visit_device=pc&bbs_presentation_style=no_header",
+      "note": "官方设定与剧情参考。"
+    },
+    {
+      "id": "graphlink",
+      "name": "GraphLink 原神人物关系图",
+      "url": "https://github.com/Houraiji/genshin-lore-graph",
+      "note": "人物关系参考（额外收录来源）；用于交叉核对并补充少量关系，主要关系仍以角色语音与人工整理为准。"
+    },
+    {
+      "id": "game",
+      "name": "《原神》游戏内文本",
+      "url": "https://ys.mihoyo.com/",
+      "note": "主线、角色故事、活动剧情与角色语音。"
+    }
+  ]
+}
