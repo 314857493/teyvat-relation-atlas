@@ -55,13 +55,15 @@
               <p class="stage-meta" id="stage-meta" aria-live="polite"></p>
             </div>
             <div class="stage-tools">
-              <button class="stage-tool-btn" id="theme-trigger" type="button" aria-haspopup="dialog"
-                aria-controls="theme-dialog" title="按主题 / 阵营查看群像">
-                <span class="st-glyph" aria-hidden="true">✦</span>
-                <span class="st-text" id="theme-trigger-label">主题群像</span>
-              </button>
-              <button class="stage-tool-btn is-clear" id="theme-clear" type="button" hidden
-                aria-label="退出主题，查看全部角色" title="退出主题">×</button>
+              <span class="theme-control">
+                <button class="stage-tool-btn" id="theme-trigger" type="button" aria-haspopup="dialog"
+                  aria-controls="theme-dialog" title="按主题 / 阵营查看群像">
+                  <span class="st-glyph" aria-hidden="true">✦</span>
+                  <span class="st-text" id="theme-trigger-label">主题群像</span>
+                </button>
+                <button class="stage-tool-btn is-clear" id="theme-clear" type="button" hidden
+                  aria-label="退出主题，查看全部角色" title="退出主题">×</button>
+              </span>
               <button class="stage-tool-btn" id="path-trigger" type="button" aria-haspopup="dialog"
                 aria-controls="path-dialog" title="查找两位角色之间的最短关系链">
                 <span class="st-glyph" aria-hidden="true">⇢</span>

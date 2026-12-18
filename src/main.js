@@ -418,6 +418,7 @@ function updateThemeUI() {
   els.themeTrigger.classList.toggle('is-active', Boolean(theme));
   els.themeTriggerLabel.textContent = theme ? theme.name : '主题群像';
   els.themeTrigger.style.setProperty('--tc', theme ? theme.color : '#e7c27d');
+  els.themeClear.style.setProperty('--tc', theme ? theme.color : '#e7c27d');
   els.themeTrigger.setAttribute('aria-pressed', String(Boolean(theme)));
   els.themeTrigger.setAttribute('aria-label', theme ? `当前主题：${theme.name}，点击切换主题` : '打开主题群像');
   els.themeClear.hidden = !theme;

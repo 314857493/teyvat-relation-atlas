@@ -2883,11 +2883,21 @@ button {
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc, var(--gold)) 12%, transparent);
 }
 
+.theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 .stage-tool-btn.is-clear {
-  width: 24px;
+  width: 29px;
+  height: 29px;
   padding: 0;
-  color: var(--faint);
-  font-size: 15px;
+  border-radius: 50%;
+  border-color: color-mix(in srgb, var(--tc, var(--gold)) 32%, transparent);
+  background: color-mix(in srgb, var(--tc, var(--gold)) 8%, transparent);
+  color: var(--tc, var(--gold-soft));
+  font-size: 16px;
   line-height: 1;
 }
 
@@ -2896,7 +2906,9 @@ button {
 }
 
 .stage-tool-btn.is-clear:hover {
-  color: var(--gold);
+  border-color: color-mix(in srgb, var(--tc, var(--gold)) 68%, transparent);
+  background: color-mix(in srgb, var(--tc, var(--gold)) 18%, transparent);
+  color: var(--tc, var(--gold));
 }
 
 /* ------------------------------------------------------------------ */
@@ -4050,6 +4062,16 @@ body:has(dialog[open]) {
   .relation-expand {
     font-size: 10.5px;
     padding: 8px;
+  }
+
+  .theme-control {
+    gap: 4px;
+  }
+
+  .stage-tool-btn.is-clear {
+    width: 27px;
+    height: 27px;
+    font-size: 15px;
   }
 
   /* 移动端的线性默认视图保持更大的触控节点与标签 */
