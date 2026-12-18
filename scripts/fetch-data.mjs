@@ -5,6 +5,8 @@ import sharp from 'sharp';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const CACHE = path.join(ROOT, 'data/cache');
 const AVATAR_DIR = path.join(ROOT, 'public/avatars');
+// PNG 源图只留在本地，不放进 Vite 的 public/，避免被整目录拷进 dist。
+const AVATAR_SRC_DIR = path.join(ROOT, 'data/avatar-src');
 const API = 'https://gi.yatta.moe/api/v2/CHS';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36';
 const FRESH = process.argv.includes('--fresh');
@@ -12,6 +14,7 @@ const PULLED_AT = Date.now();
 
 await fs.mkdir(CACHE, { recursive: true });
 await fs.mkdir(AVATAR_DIR, { recursive: true });
+await fs.mkdir(AVATAR_SRC_DIR, { recursive: true });
 
 const ELEMENT = {
   Fire: ['火', '#ef7d57'],
@@ -243,7 +246,7 @@ characters.unshift(...travelers);
 console.log('Downloading avatars…');
 let done = 0;
 await pool(characters, 8, async (char) => {
-  const file = path.join(AVATAR_DIR, `${char.icon}.png`);
+  const file = path.join(AVATAR_SRC_DIR, `${char.icon}.png`);
   try {
     await fs.access(file);
   } catch {
@@ -260,7 +263,8 @@ await pool(characters, 8, async (char) => {
 
 await pool(characters, 4, async (char) => {
   const raw = path.join(CACHE, `${char.icon}.png`);
-  const out = path.join(AVATAR_DIR, `${char.icon}.png`);
+  const out = path.join(AVATAR_SRC_DIR, `${char.icon}.png`);
+  const webpOut = path.join(AVATAR_DIR, `${char.icon}.webp`);
   const size = 176;
   const mask = Buffer.from(
     `<svg width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${size / 2 - 1}" fill="#fff"/></svg>`,
@@ -287,8 +291,8 @@ await pool(characters, 4, async (char) => {
     ])
     .png({ compressionLevel: 9 })
     .toFile(out);
-  // 同步产出 WebP：PNG 是 5.84MB，WebP 只有 1.07MB，页面实际引用后者。
-  await sharp(out).webp({ quality: 82, effort: 6 }).toFile(out.replace(/\.png$/, '.webp'));
+  // 同步产出 WebP：PNG 是 5.94MB，WebP 只有 1.09MB，页面实际引用后者。
+  await sharp(out).webp({ quality: 82, effort: 6 }).toFile(webpOut);
 });
 
 await fs.writeFile(path.join(ROOT, 'data/characters.raw.json'), JSON.stringify(characters, null, 2));

@@ -4,16 +4,20 @@ import { CATEGORIES, arcToPath } from './geometry.js';
  * G2 与 SVG renderer 采用动态引入。
  *
  * 这两个包合计约 385KB gzip，占整个 bundle 的 62%，而首屏真正必需的是
- * 127 个头像节点；弧线可以晚一步出现。静态 import 会把它们塞进主 chunk，
+ * 129 个头像节点；弧线可以晚一步出现。静态 import 会把它们塞进主 chunk，
  * 下载解析完之前页面一片空白（3G 下实测 3.2s）。改为按需加载后，
  * 主 chunk 先跑起来画节点，弧线在后台补上。
  */
 let g2Promise = null;
 function loadG2() {
   if (!g2Promise) {
-    g2Promise = Promise.all([import('@antv/g2'), import('@antv/g-svg')]).then(
-      ([g2, gsvg]) => ({ Chart: g2.Chart, Renderer: gsvg.Renderer }),
-    );
+    g2Promise = Promise.all([import('@antv/g2'), import('@antv/g-svg')])
+      .then(([g2, gsvg]) => ({ Chart: g2.Chart, Renderer: gsvg.Renderer }))
+      .catch((error) => {
+        // 网络抖动 / 部署切换时，不能让一次 rejected Promise 永久占位。
+        g2Promise = null;
+        throw error;
+      });
   }
   return g2Promise;
 }
@@ -29,7 +33,7 @@ export function preloadArcChart() {
 /*
  * 弧线视觉权重。
  *
- * 127 个头像 + 296 条弧线时，弧线一旦偏亮就会盖过头像、整张图显得“毛”。
+ * 129 个头像 + 315 条核心弧线时，弧线一旦偏亮就会盖过头像、整张图显得“毛”。
  * 这里统一收细约 20%、降低不透明度，让头像回到视觉主体，弧线退为关系底纹；
  * 悬停时再由高亮层把单条弧线提起来，对比反而更清楚。
  */

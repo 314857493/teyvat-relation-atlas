@@ -7,3 +7,4 @@ data/cache/
 .tools/
 # 头像源文件保留在本地，仓库只收录体积小得多的 WebP
 public/avatars/*.png
+data/avatar-src/

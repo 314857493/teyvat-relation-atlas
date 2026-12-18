@@ -2,7 +2,7 @@
  * 主题群像。
  *
  * 地区按国籍切分；主题则按组织与故事线切分，让 129 人的全图收拢成能一眼读完的群像。
- * 成员只收录确实属于该主题的可玩角色，按资历 / 登场顺序排列。
+ * 成员表按最新剧情口径整理；包含曾任 / 相关者时会在主题描述里标明。
  */
 export const THEMES = [
   {
@@ -10,7 +10,7 @@ export const THEMES = [
     name: '尘世七执政',
     kicker: 'THE SEVEN ARCHONS',
     color: '#e7c27d',
-    description: '风、岩、雷、草、水、火、冰——七位神明各自守望的国度与永恒。',
+    description: '风、岩、雷、草、水、火、冰——七国神座与执政者们；水之位包含了以人类之身谢幕的芙宁娜。',
     members: ['温迪', '钟离', '雷电将军', '纳西妲', '芙宁娜', '玛薇卡', '安娜丝塔夏'],
   },
   {
@@ -18,7 +18,7 @@ export const THEMES = [
     name: '愚人众执行官',
     kicker: 'FATUI HARBINGERS',
     color: '#b48ce0',
-    description: '效忠冰之女皇的执行官们，也包括曾任第六席「散兵」的流浪者。',
+    description: '曾在或仍在冰之女皇麾下的执行官们；含曾任第六席「散兵」的流浪者，以及后来离开愚人众的哥伦比娅。',
     members: ['达达利亚', '流浪者', '阿蕾奇诺', '哥伦比娅', '桑多涅'],
   },
   {
@@ -35,7 +35,7 @@ export const THEMES = [
     kicker: 'ADEPTI OF LIYUE',
     color: '#9fc94a',
     description: '岩王帝君与守望璃月的仙人、仙家子弟们。',
-    members: ['钟离', '魈', '甘雨', '申鹤', '闲云', '兹白', '瑶瑶'],
+    members: ['钟离', '魈', '甘雨', '申鹤', '闲云', '兹白', '瑶瑶', '烟绯'],
   },
   {
     id: 'hearth',
@@ -50,8 +50,8 @@ export const THEMES = [
     name: '魔女与猎人',
     kicker: 'WITCHES & HUNTERS',
     color: '#c8a7ff',
-    description: '魔女会的成员、魔女笔下的造物，以及追踪魔女的猎人。',
-    members: ['尼可', '莫娜', '杜林', '布伦妮', '丽莎'],
+    description: '魔女会的成员尼可与莫娜、魔女M笔下的龙杜林，以及追踪魔女的猎人布伦妮。',
+    members: ['尼可', '莫娜', '杜林', '布伦妮'],
   },
   {
     id: 'yashiro',

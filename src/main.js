@@ -72,14 +72,15 @@ const ALIASES = {
   派蒙: ['Paimon', '应急食品'],
   温迪: ['风神', '巴巴托斯', 'Venti'],
   钟离: ['岩王帝君', '摩拉克斯', '岩神', 'Zhongli'],
-  雷电将军: ['雷神', '影', '巴尔', 'Raiden Shogun'],
+  雷电将军: ['雷神', '影', '雷电影', '巴尔', 'Raiden Shogun'],
   纳西妲: ['草神', '小吉祥草王', '布耶尔', 'Nahida'],
   芙宁娜: ['水神', '芙卡洛斯', 'Furina'],
   玛薇卡: ['火神', 'Mavuika'],
+  安娜丝塔夏: ['女皇', '冰之女皇', '冰神', '至冬女皇', '女皇陛下', '瓦沙嘉', 'Anastasya'],
   达达利亚: ['公子', 'Tartaglia', 'Childe'],
   流浪者: ['散兵', '国崩', 'Wanderer', 'Scaramouche'],
   阿蕾奇诺: ['仆人', 'Arlecchino'],
-  哥伦比娅: ['少女', 'Columbina'],
+  哥伦比娅: ['少女', '月之少女', 'Columbina'],
   桑多涅: ['木偶', 'Sandrone'],
   丝柯克: ['极恶骑', 'Skirk'],
   法尔伽: ['大团长', 'Varka', '法尔加'],
@@ -111,13 +112,14 @@ const state = {
   selected: null,
   hovered: null,
   expandedMentions: null,
+  expandedCategories: new Set(),
+  renderError: null,
   chart: null,
   layout: null,
   nodeIndex: new Map(),
   arcs: [],
   arcHitIndex: [],
   hoveredArc: null,
-  pendingArc: null,
   tooltipArc: null,
   tooltipSize: null,
   visibleChars: [],
@@ -132,7 +134,6 @@ const state = {
   chartReady: false,
   compareFrom: null,
   layoutScope: null,
-  historyPushed: false,
   theme: null,
   path: null,
   pathPicks: { from: null, to: null },
@@ -171,6 +172,7 @@ const els = {
   searchPopover: $('#search-popover'),
   searchInput: $('#search-input'),
   searchResults: $('#search-results'),
+  searchStatus: $('#search-status'),
   tooltip: $('#node-tooltip'),
   arcTooltip: $('#arc-tooltip'),
   backToChart: $('#back-to-chart'),
@@ -206,6 +208,7 @@ const els = {
   pathSearch: $('#path-search'),
   pathRange: $('#path-range'),
   pathResult: $('#path-result'),
+  retryRender: $('#retry-render'),
 };
 
 function escapeHtml(value = '') {
@@ -215,14 +218,6 @@ function escapeHtml(value = '') {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-}
-
-function formatCount(value) {
-  return new Intl.NumberFormat('zh-CN').format(value);
-}
-
-function nationOf(name) {
-  return charMap.get(name)?.nation || '其他';
 }
 
 /**
@@ -250,6 +245,23 @@ function inScope(name) {
   return state.nation === '全部' || char.nation === state.nation;
 }
 
+function cancelCompare() {
+  if (!state.compareFrom) return;
+  state.compareFrom = null;
+  els.canvasWrap.classList.remove('is-compare');
+  updateCompareHint();
+}
+
+function focusPanelHeading() {
+  els.panelInner.querySelector('[data-panel-heading]')?.focus({ preventScroll: true });
+}
+
+function focusNodeByName(name) {
+  if (!name) return;
+  const node = $$('.node', els.nodes).find((candidate) => candidate.dataset.id === name);
+  node?.focus({ preventScroll: true });
+}
+
 /* ------------------------------------------------------------------ */
 /* Header, filters, sources                                            */
 /* ------------------------------------------------------------------ */
@@ -270,7 +282,7 @@ function buildNationTabs() {
     if (!count) return '';
     return `
       <button class="nation-tab${!state.theme && state.nation === nation ? ' is-active' : ''}" type="button"
-        role="tab" aria-selected="${!state.theme && state.nation === nation}" data-nation="${escapeHtml(nation)}">
+        aria-pressed="${!state.theme && state.nation === nation}" data-nation="${escapeHtml(nation)}">
         ${escapeHtml(nation)}<span class="count">${count}</span>
       </button>`;
   }).join('');
@@ -325,7 +337,7 @@ function updateNationTabs() {
   $$('.nation-tab', els.nationTabs).forEach((tab) => {
     const active = !state.theme && tab.dataset.nation === state.nation;
     tab.classList.toggle('is-active', active);
-    tab.setAttribute('aria-selected', String(active));
+    tab.setAttribute('aria-pressed', String(active));
   });
 }
 
@@ -395,6 +407,10 @@ function renderThemeDialog() {
 function openThemeDialog() {
   renderThemeDialog();
   if (!els.themeDialog.open) els.themeDialog.showModal();
+  requestAnimationFrame(() => {
+    const activeCard = els.themeGrid.querySelector('.theme-card.is-active');
+    (activeCard || els.themeGrid.querySelector('.theme-card'))?.focus();
+  });
 }
 
 function updateThemeUI() {
@@ -418,13 +434,10 @@ async function applyTheme(themeId, { resetAll = false, push = true } = {}) {
   if (resetAll || nextTheme) state.nation = '全部';
   state.hovered = null;
   state.expandedMentions = null;
+  state.expandedCategories = new Set();
   if (state.selected && !inScope(state.selected)) state.selected = null;
-  if (state.path) clearPath({ repaint: false });
-  if (state.compareFrom) {
-    state.compareFrom = null;
-    els.canvasWrap.classList.remove('is-compare');
-    updateCompareHint();
-  }
+  if (state.path) clearPath({ repaint: false, syncUrl: false });
+  cancelCompare();
   hideTooltip();
   clearArcHover();
   updateThemeUI();
@@ -471,7 +484,7 @@ function buildAboutDialog() {
   const extra = new Set(['amber', 'graphlink']);
   els.dialogBody.innerHTML = `
     <p class="dialog-intro">
-      这是一张以《原神》角色为节点的关系图谱。节点沿地区与实装时间排成一条轴，弧线表示关系；
+      这是一张以《原神》角色为节点的关系图谱。默认是三层同心圆环，也可以切换为沿地区与实装时间排列的线性轴；弧线表示关系。
       默认展示人工整理的核心关系，打开「语音提及」可以看到角色语音中互相提到对方的完整网络。
     </p>
     <div class="dialog-stats">
@@ -512,16 +525,32 @@ let renderQueue = Promise.resolve();
 
 function requestRender(options = {}) {
   renderQueue = renderQueue
-    .then(() => doRender(options))
+    .then(async () => {
+      await doRender(options);
+      state.renderError = null;
+      els.loading.classList.remove('is-error');
+      if (els.retryRender) els.retryRender.hidden = true;
+      return true;
+    })
     .catch((error) => {
       console.error(error);
+      state.renderError = error;
       els.loading.classList.remove('is-done');
-      els.loading.querySelector('p').textContent = '图谱渲染失败，请刷新重试';
+      els.loading.classList.add('is-error');
+      els.loading.querySelector('p').textContent = '关系弧线绘制失败，请重试';
+      if (els.retryRender) els.retryRender.hidden = false;
+      return false;
     });
   return renderQueue;
 }
 
-async function doRender({ preserveScroll = true, scrollTo = null, resetScroll = false, edgesOnly = false } = {}) {
+async function doRender({
+  preserveScroll = true,
+  scrollTo = null,
+  resetScroll = false,
+  edgesOnly = false,
+  onNodesReady = null,
+} = {}) {
   if (
     edgesOnly &&
     state.layout &&
@@ -636,17 +665,7 @@ async function doRender({ preserveScroll = true, scrollTo = null, resetScroll = 
     })
     .join('');
 
-  state.chart = await renderArcChart(els.chart, {
-    width: layout.width,
-    height: layout.height,
-    baseline: circular ? null : layout.baseline,
-    arcs,
-    existing: state.chart,
-  });
-  state.chartReady = true;
-  if (els.arcLoading) els.arcLoading.hidden = true;
-  state.hasRendered = true;
-
+  // 节点已经就位就先允许交互，弧线的加载 / 重绘放到后面独立完成。
   if (!circular) {
     if (resetScroll) {
       els.viewport.scrollLeft = 0;
@@ -659,6 +678,19 @@ async function doRender({ preserveScroll = true, scrollTo = null, resetScroll = 
   syncRovingTabStop();
   updateMinimap();
   updateViewCount();
+  if (typeof onNodesReady === 'function') onNodesReady();
+
+  state.chart = await renderArcChart(els.chart, {
+    width: layout.width,
+    height: layout.height,
+    baseline: circular ? null : layout.baseline,
+    arcs,
+    existing: state.chart,
+  });
+  state.chartReady = true;
+  if (els.arcLoading) els.arcLoading.hidden = true;
+  state.hasRendered = true;
+
   if (scrollTo && !circular) requestAnimationFrame(() => scrollToCharacter(scrollTo, 'auto'));
   else if (state.path && !circular) requestAnimationFrame(() => scrollPathIntoView('auto'));
 }
@@ -904,10 +936,18 @@ function openRelationDialog(relation) {
           <p>${escapeHtml(stripTags(quote.text || ''))}</p>
         </blockquote>`);
     }
-  } else if (evidence) {
-    parts.push(`<h3>语音原文</h3><blockquote class="rd-quote"><p>${escapeHtml(evidence)}</p></blockquote>`);
-  } else {
-    parts.push('<h3>语音原文</h3><p class="rd-empty">这条关系来自人工整理，没有对应的语音条目。</p>');
+  } else if (evidence && evidence !== note) {
+    const heading =
+      relation.provenance === '角色语音'
+        ? '语音原文'
+        : relation.provenance === '角色故事'
+          ? '角色故事'
+          : relation.provenance === '游戏主线'
+            ? '主线摘录'
+            : '来源摘录';
+    parts.push(`<h3>${heading}</h3><blockquote class="rd-quote"><p>${escapeHtml(evidence)}</p></blockquote>`);
+  } else if (!note) {
+    parts.push('<p class="rd-empty">这条关系来自人工整理，没有对应的语音条目。</p>');
   }
 
   parts.push(`
@@ -986,14 +1026,16 @@ function renderPathHint() {
       .map((name) => escapeHtml(name))
       .join('<i aria-hidden="true">→</i>')}</span>
     <span class="ph-hops">${steps.length} 跳</span>
+    ${state.layoutMode === 'linear' ? '<button class="ph-btn" type="button" data-path-circular>环形</button>' : ''}
     <button class="ph-btn" type="button" data-path-reopen>查看</button>
     <button class="ph-btn" type="button" data-path-clear>清除</button>`;
 }
 
-function clearPath({ repaint = true } = {}) {
+function clearPath({ repaint = true, syncUrl = true } = {}) {
   if (!state.path) return;
   state.path = null;
   renderPathHint();
+  if (syncUrl) updateUrlState();
   if (repaint) applyFocus();
 }
 
@@ -1057,7 +1099,8 @@ function movePathSuggestion(side, delta) {
 
 function renderPathRange() {
   const active = relations.filter((relation) => !state.hidden.has(relation.category)).length;
-  els.pathRange.textContent = `搜索范围：当前开启的 ${active} 条关系${
+  const leavesScope = Boolean(state.theme) || state.nation !== '全部';
+  els.pathRange.textContent = `搜索范围：${leavesScope ? '全图（会退出当前主题/地区）' : '当前视图'} · 当前开启 ${active} 条关系${
     state.hidden.has('mention') ? '' : '（含语音提及）'
   }`;
 }
@@ -1109,6 +1152,11 @@ function renderPathResult(result) {
     <div class="path-result-actions">
       <button class="primary-btn" type="button" data-path-close>在图上查看</button>
       <button class="ghost-btn small" type="button" data-path-reset>换一组</button>
+      ${
+        state.layoutMode === 'linear'
+          ? '<button class="ghost-btn small" type="button" data-path-circular>切到环形看全链</button>'
+          : ''
+      }
     </div>`;
 }
 
@@ -1167,11 +1215,13 @@ async function runPathSearch() {
   const from = state.pathPicks.from;
   const to = state.pathPicks.to;
   if (!from || !to) {
+    clearPath();
     renderPathMessage('请先选择两位角色（可以输入名字或别名，再点候选）。');
     (!from ? els.pathFromInput : els.pathToInput).focus();
     return null;
   }
   if (from === to) {
+    clearPath();
     renderPathMessage('起点和终点是同一位角色，请换一位。');
     return null;
   }
@@ -1198,11 +1248,7 @@ async function runPathSearch() {
   state.selected = null;
   state.expandedMentions = null;
   state.hovered = null;
-  if (state.compareFrom) {
-    state.compareFrom = null;
-    els.canvasWrap.classList.remove('is-compare');
-    updateCompareHint();
-  }
+  cancelCompare();
   hideTooltip();
   clearArcHover();
   renderPanel();
@@ -1363,6 +1409,11 @@ function isMobileLayout() {
   return window.matchMedia('(max-width: 900px)').matches;
 }
 
+function defaultLayoutMode() {
+  // 手机竖屏下 129 人的环形图不可读；默认用可横向滚动的线性图，用户仍可手动切回环形。
+  return window.matchMedia('(max-width: 640px)').matches ? 'linear' : 'circular';
+}
+
 /**
  * 移动端选完角色后整页滚到面板、图完全离开屏幕，
  * 需要给一条明确的回图路径，而不是让用户手动上滑 749px。
@@ -1392,6 +1443,9 @@ function enterCompareMode(from) {
   state.compareFrom = from;
   els.canvasWrap.classList.add('is-compare');
   updateCompareHint();
+  if (isMobileLayout()) {
+    requestAnimationFrame(() => els.viewport.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+  }
 }
 
 function updateBackToChart() {
@@ -1435,6 +1489,16 @@ function scrollPathIntoView(behavior = 'smooth') {
   els.viewport.scrollTo({ left: Math.max(0, target), behavior });
 }
 
+async function switchPathToCircular() {
+  if (state.layoutMode === 'circular') return;
+  state.layoutMode = 'circular';
+  updateLayoutToggle();
+  renderPathHint();
+  updateUrlState();
+  if (els.pathDialog?.open) els.pathDialog.close();
+  await requestRender({ preserveScroll: false, resetScroll: true });
+}
+
 /* ------------------------------------------------------------------ */
 /* Panel                                                               */
 /* ------------------------------------------------------------------ */
@@ -1476,6 +1540,7 @@ function relationItemHtml(relation, currentName) {
   const hasDetail = Boolean(relation.note || relation.evidence || (relation.quotes || []).length);
   return `<div class="relation-row">
     <button class="relation-item" type="button" data-target="${escapeHtml(otherName)}"
+      data-focus-key="relation:${escapeHtml(otherName)}"
       aria-label="查看角色 ${escapeHtml(otherName)}">
       <img src="${escapeHtml(other.avatar)}" alt="" loading="lazy" />
       <span class="relation-main">
@@ -1490,6 +1555,7 @@ function relationItemHtml(relation, currentName) {
     ${
       hasDetail
         ? `<button class="relation-more" type="button" data-arc="${escapeHtml(moreId)}"
+      data-focus-key="relation-detail:${escapeHtml(otherName)}"
       aria-label="查看 ${escapeHtml(currentName)} 与 ${escapeHtml(otherName)} 的关系详情"
       title="关系详情">
       <span aria-hidden="true">❝</span>
@@ -1499,7 +1565,12 @@ function relationItemHtml(relation, currentName) {
   </div>`;
 }
 
+const GROUP_PREVIEW = 4;
+
 function renderPanel() {
+  const activeElement = document.activeElement;
+  const hadPanelFocus = els.panelInner.contains(activeElement);
+  const focusKey = hadPanelFocus ? activeElement.dataset.focusKey || null : null;
   if (!state.selected) {
     const theme = state.theme ? THEME_MAP[state.theme] : null;
     const hubs = [...scopedCharacters()].sort((a, b) => b.degree - a.degree).slice(0, 7);
@@ -1542,21 +1613,31 @@ function renderPanel() {
     if (rows.length) groups.push({ cat, rows });
   }
   const mentionGroup = groups.find((g) => g.cat.id === 'mention');
-  const visibleGroups = groups.filter((g) => g.cat.id !== 'mention');
+  const visibleGroups = groups.filter((g) => g.cat.id !== 'mention' && !state.hidden.has(g.cat.id));
   // 顶部开关已经打开「语音提及」时，面板默认就展开，不需要用户再点一次。
   const mentionOn = !state.hidden.has('mention');
   const showMentions = showMentionsNow();
   if (mentionGroup && showMentions) visibleGroups.push(mentionGroup);
   // 头部徽章必须反映「此刻真正列出的条数」，否则会出现「26 条关系」但只看到 9 条。
   const visibleCount = visibleGroups.reduce((n, g) => n + g.rows.length, 0);
+  const hiddenCoreCount = groups
+    .filter((g) => g.cat.id !== 'mention' && state.hidden.has(g.cat.id))
+    .reduce((sum, g) => sum + g.rows.length, 0);
+  const collapsedMentionCount = mentionGroup && !showMentions ? mentionGroup.rows.length : 0;
+  const countTitle =
+    visibleCount === allRelations.length
+      ? `共 ${allRelations.length} 条关系`
+      : `共 ${allRelations.length} 条关系，当前筛选下 ${visibleCount} 条${
+          hiddenCoreCount ? `；${hiddenCoreCount} 条因关系类型筛选被隐藏` : ''
+        }${collapsedMentionCount ? `；${collapsedMentionCount} 条语音提及折叠中` : ''}`;
 
   els.panelInner.innerHTML = `
     <div class="panel-profile" style="--el:${char.elementColor}">
-      <button class="panel-close" type="button" data-close-selection aria-label="取消选择" title="取消选择">×</button>
+      <button class="panel-close" type="button" data-close-selection data-focus-key="panel-close" aria-label="取消选择" title="取消选择">×</button>
       <div class="profile-avatar"><img src="${escapeHtml(char.avatar)}" alt="${escapeHtml(char.name)}" /></div>
       <div class="profile-copy">
         <p class="profile-title">${escapeHtml(char.title || '提瓦特角色')}</p>
-        <h2>${escapeHtml(char.name)}</h2>
+        <h2 tabindex="-1" data-panel-heading>${escapeHtml(char.name)}</h2>
         <p class="profile-sub">${escapeHtml(char.en)} · ${escapeHtml(char.nation)}</p>
       </div>
     </div>
@@ -1564,9 +1645,7 @@ function renderPanel() {
       <span class="tag element">${escapeHtml(char.element)}</span>
       ${char.rarity ? `<span class="tag rarity">${'★'.repeat(char.rarity)}</span>` : ''}
       <span class="tag">${escapeHtml(char.weapon)}</span>
-      <span class="tag" title="${visibleCount === allRelations.length
-        ? `共 ${allRelations.length} 条关系`
-        : `共 ${allRelations.length} 条关系，当前显示 ${visibleCount} 条（其余为语音提及，可用上方开关展开）`}">${
+      <span class="tag" title="${countTitle}">${
           visibleCount === allRelations.length
             ? `${allRelations.length} 条关系`
             : `${visibleCount} / ${allRelations.length} 条关系`
@@ -1582,31 +1661,48 @@ function renderPanel() {
     <div class="source-links">
       ${char.sources.map((s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.label)} ↗</a>`).join('')}
     </div>
+    <button class="panel-compare" type="button" data-compare-with="${escapeHtml(char.name)}" data-focus-key="compare">
+      <span aria-hidden="true">⇄</span> 查看与另一位角色的关系
+    </button>
+    <button class="panel-path" type="button" data-find-path="${escapeHtml(char.name)}" data-focus-key="path">
+      <span aria-hidden="true">⇢</span> 查找 TA 的关系链
+    </button>
     ${
       visibleGroups.length
         ? visibleGroups
-            .map(
-              ({ cat, rows }) => `
+            .map(({ cat, rows }) => {
+              const collapsible = cat.id !== 'mention' && rows.length > GROUP_PREVIEW;
+              const expanded = !collapsible || state.expandedCategories.has(cat.id);
+              const shownRows = expanded ? rows : rows.slice(0, GROUP_PREVIEW);
+              return `
         <div class="relation-section">
           <div class="relation-head" style="--c:${cat.color}">
             <span class="dot"></span>${cat.label}<span class="n">${rows.length}</span><span class="rule"></span>
           </div>
-          ${rows.map((r) => relationItemHtml(r, char.name)).join('')}
-        </div>`,
-            )
+          ${shownRows.map((r) => relationItemHtml(r, char.name)).join('')}
+          ${
+            collapsible
+              ? `<button class="relation-expand" type="button" data-expand-cat="${cat.id}"
+            data-focus-key="expand:${cat.id}" aria-expanded="${expanded}">
+            ${expanded ? '收起' : `展开其余 ${rows.length - GROUP_PREVIEW} 条`}
+            <span aria-hidden="true">${expanded ? '−' : '+'}</span></button>`
+              : ''
+          }
+        </div>`;
+            })
             .join('')
         : `<div class="empty-relations">当前筛选下没有可展示的关系。打开更多关系类型，或在「全部」视图中查看跨地区联系。</div>`
     }
     ${
       mentionGroup && !showMentions
-        ? `<button class="mentions-toggle" type="button" data-mention-toggle aria-expanded="false">
+        ? `<button class="mentions-toggle" type="button" data-mention-toggle data-focus-key="mention-toggle" aria-expanded="false">
             <span>还有 ${mentionGroup.rows.length} 条语音提及</span><span>展开 +</span>
           </button>`
         : ''
     }
     ${
       mentionGroup && showMentions
-        ? `<button class="mentions-toggle" type="button" data-mention-toggle aria-expanded="true">
+        ? `<button class="mentions-toggle" type="button" data-mention-toggle data-focus-key="mention-toggle" aria-expanded="true">
             <span>收起 ${mentionGroup.rows.length} 条语音提及</span><span>收起 −</span>
           </button>`
         : ''
@@ -1616,16 +1712,17 @@ function renderPanel() {
         ? `<p class="mentions-hint">顶部「语音提及」开关可让全图同时显示这一层。</p>`
         : ''
     }
-    <button class="panel-compare" type="button" data-compare-with="${escapeHtml(char.name)}">
-      <span aria-hidden="true">⇄</span> 查看与另一位角色的关系
-    </button>
-    <button class="panel-path" type="button" data-find-path="${escapeHtml(char.name)}">
-      <span aria-hidden="true">⇢</span> 查找 TA 的关系链
-    </button>
-    <button class="panel-clear" type="button" data-close-selection>
+    <button class="panel-clear" type="button" data-close-selection data-focus-key="clear">
       <span>×</span> 取消选择
     </button>
   `;
+  if (hadPanelFocus) {
+    const restored = focusKey
+      ? $$('[data-focus-key]', els.panelInner).find((node) => node.dataset.focusKey === focusKey)
+      : null;
+    if (restored) restored.focus({ preventScroll: true });
+    else focusPanelHeading();
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -1680,11 +1777,14 @@ function renderSearch(query = '') {
   state.searchIndex = 0;
   if (!state.searchResults.length) {
     els.searchResults.innerHTML = `<div class="search-empty">没有找到匹配的角色</div>`;
+    syncSearchActiveDescendant();
+    if (els.searchStatus) els.searchStatus.textContent = '没有找到匹配的角色';
     return;
   }
+  if (els.searchStatus) els.searchStatus.textContent = `找到 ${state.searchResults.length} 位匹配角色`;
   els.searchResults.innerHTML = state.searchResults
     .map(
-      (c, i) => `<button class="search-result${i === 0 ? ' is-active' : ''}" type="button"
+      (c, i) => `<button class="search-result${i === 0 ? ' is-active' : ''}" type="button" tabindex="-1"
         role="option" id="search-opt-${i}" aria-selected="${i === 0}" data-id="${escapeHtml(c.name)}">
         <img src="${escapeHtml(c.avatar)}" alt="" loading="lazy" />
         <span class="sr-name">${escapeHtml(c.name)}</span>
@@ -1716,9 +1816,10 @@ function openSearch() {
   requestAnimationFrame(() => els.searchInput.focus());
 }
 
-function closeSearch() {
+function closeSearch({ restoreFocus = false } = {}) {
   els.searchPopover.hidden = true;
   els.searchInput.blur();
+  if (restoreFocus) els.searchTrigger.focus();
 }
 
 function moveSearch(delta) {
@@ -1738,6 +1839,7 @@ async function chooseSearchResult(name) {
   closeSearch();
   await selectCharacter(name);
   revealPanelOnMobile();
+  focusPanelHeading();
 }
 
 /* ------------------------------------------------------------------ */
@@ -1751,9 +1853,7 @@ async function selectCharacter(name, { scroll = true, updateUrl = true, resetPan
   // 对照模式：已选定第一位角色，现在点到的第二位直接打开两人的关系档案。
   if (state.compareFrom) {
     const from = state.compareFrom;
-    state.compareFrom = null;
-    els.canvasWrap.classList.remove('is-compare');
-    updateCompareHint();
+    cancelCompare();
     if (from === name) return;
     const relation = relationBetween(from, name);
     if (relation) openRelationDialog(relation);
@@ -1766,6 +1866,7 @@ async function selectCharacter(name, { scroll = true, updateUrl = true, resetPan
   const changed = state.selected !== name;
   state.selected = name;
   state.expandedMentions = null;
+  state.expandedCategories = new Set();
   state.hovered = null;
   clearArcHover();
   renderPanel();
@@ -1795,14 +1896,18 @@ async function selectCharacter(name, { scroll = true, updateUrl = true, resetPan
 }
 
 function clearSelection({ history = true } = {}) {
+  const previous = state.selected;
+  cancelCompare();
   state.selected = null;
   state.expandedMentions = null;
+  state.expandedCategories = new Set();
   state.hovered = null;
   hideTooltip();
   clearArcHover();
   renderPanel();
   applyFocus();
   if (history) updateUrlState();
+  if (previous && document.activeElement === document.body) focusNodeByName(previous);
 }
 
 /**
@@ -1827,6 +1932,11 @@ function currentUrl() {
   const isDefault = state.hidden.size === 1 && state.hidden.has('mention');
   if (isDefault) url.searchParams.delete('show');
   else url.searchParams.set('show', shown.join(','));
+  if (state.path?.from && state.path?.to) {
+    url.searchParams.set('path', `${state.path.from},${state.path.to}`);
+  } else {
+    url.searchParams.delete('path');
+  }
   return url;
 }
 
@@ -1856,9 +1966,11 @@ function readStateFromUrl() {
 
   const show = params.get('show');
   if (show !== null) {
-    const ids = show.split(',').map((s) => s.trim()).filter(Boolean);
+    const raw = show.split(',').map((s) => s.trim()).filter(Boolean);
     const known = new Set(CATEGORIES.map((c) => c.id));
-    state.hidden = new Set([...known].filter((id) => !ids.includes(id)));
+    const ids = raw.filter((id) => known.has(id));
+    if (!raw.length) state.hidden = new Set(known);
+    else if (ids.length) state.hidden = new Set([...known].filter((id) => !ids.includes(id)));
   }
 
   const char = params.get('char');
@@ -1871,33 +1983,52 @@ function readStateFromUrl() {
       state.nation = '全部';
     }
   }
+
+  const pathParam = params.get('path');
+  if (pathParam) {
+    const [from, to] = pathParam.split(',').map((s) => s.trim());
+    if (charMap.has(from) && charMap.has(to) && from !== to) {
+      const result = findShortestPath(from, to);
+      if (result) {
+        state.path = { from: result.from, to: result.to, names: result.names, relations: result.relations };
+      }
+    }
+  }
 }
 
 /**
  * 浏览器前进/后退：把 URL 还原成界面状态，而不是直接离开站点。
  */
 let historySyncing = false;
+let historyPending = false;
 async function restoreFromHistory() {
-  if (historySyncing) return;
+  if (historySyncing) {
+    historyPending = true;
+    return;
+  }
   historySyncing = true;
   try {
     const prevNation = state.nation;
     const prevLayout = state.layoutMode;
     const prevTheme = state.theme;
+    const prevHidden = [...state.hidden].sort().join('\u0000');
     state.selected = null;
     state.expandedMentions = null;
+    state.expandedCategories = new Set();
     state.hovered = null;
     state.hidden = new Set(['mention']);
     state.nation = '全部';
     state.layoutMode = 'circular';
     state.theme = null;
     state.path = null;
-    renderPathHint();
+    state.pathPicks = { from: null, to: null };
+    cancelCompare();
 
     const params = new URLSearchParams(window.location.search);
     const char = params.get('char');
     readStateFromUrl();
 
+    renderPathHint();
     updateThemeUI();
     updateNationTabs();
     updateLayoutToggle();
@@ -1908,8 +2039,13 @@ async function restoreFromHistory() {
     hideTooltip();
     clearArcHover();
 
-    if (state.nation !== prevNation || state.layoutMode !== prevLayout || state.theme !== prevTheme) {
+    const nextHidden = [...state.hidden].sort().join('\u0000');
+    const fullScopeChanged =
+      state.nation !== prevNation || state.layoutMode !== prevLayout || state.theme !== prevTheme;
+    if (fullScopeChanged) {
       await requestRender({ preserveScroll: false, resetScroll: !char });
+    } else if (nextHidden !== prevHidden) {
+      await requestRender({ edgesOnly: true });
     } else {
       applyFocus();
     }
@@ -1921,6 +2057,10 @@ async function restoreFromHistory() {
     updateBackToChart();
   } finally {
     historySyncing = false;
+    if (historyPending) {
+      historyPending = false;
+      queueMicrotask(() => restoreFromHistory());
+    }
   }
 }
 
@@ -2002,6 +2142,36 @@ let minimapDragging = false;
 /* Events                                                              */
 /* ------------------------------------------------------------------ */
 
+function resetView() {
+  state.hovered = null;
+  state.selected = null;
+  state.expandedMentions = null;
+  state.expandedCategories = new Set();
+  cancelCompare();
+  state.path = null;
+  state.pathPicks = { from: null, to: null };
+  renderPathHint();
+  state.theme = null;
+  state.nation = '全部';
+  state.hidden = new Set(['mention']);
+  state.layoutMode = defaultLayoutMode();
+  hideTooltip();
+  clearArcHover();
+  updateThemeUI();
+  updateNationTabs();
+  updateLayoutToggle();
+  updateLegend();
+  refreshLegendCounts();
+  updateStageTitle();
+  renderPanel();
+  els.panel.scrollTop = 0;
+  updateBackToChart();
+  updateUrlState({ push: true });
+  requestRender({ preserveScroll: false, resetScroll: true });
+  if (state.layoutMode === 'linear') els.viewport.scrollTo({ left: 0, behavior: 'smooth' });
+  applyFocus();
+}
+
 function bindEvents() {
   els.nationTabs.addEventListener('click', (event) => {
     const tab = event.target.closest('[data-nation]');
@@ -2010,7 +2180,9 @@ function bindEvents() {
     state.nation = tab.dataset.nation;
     state.hovered = null;
     state.expandedMentions = null;
-    if (state.path) clearPath({ repaint: false });
+    state.expandedCategories = new Set();
+    cancelCompare();
+    if (state.path) clearPath({ repaint: false, syncUrl: false });
     // 已选角色若不在新地区，选择本身也失去意义；在地区内则保留，避免来回切换时丢失上下文。
     if (state.selected && !inScope(state.selected)) {
       state.selected = null;
@@ -2164,7 +2336,7 @@ function bindEvents() {
     el.scrollLeft += event.deltaY;
   }, { passive: false });
 
-  els.relationBody.addEventListener('click', (event) => {
+  els.relationBody.addEventListener('click', async (event) => {
     const pathBtn = event.target.closest('[data-path-from]');
     if (pathBtn) {
       els.relationDialog.close();
@@ -2175,8 +2347,9 @@ function bindEvents() {
     const go = event.target.closest('[data-goto]');
     if (!go) return;
     els.relationDialog.close();
-    selectCharacter(go.dataset.goto);
+    await selectCharacter(go.dataset.goto);
     revealPanelOnMobile();
+    focusPanelHeading();
   });
 
   els.relationClose?.addEventListener('click', () => els.relationDialog.close());
@@ -2186,7 +2359,10 @@ function bindEvents() {
 
   /* ---- 主题群像 ---- */
   els.themeTrigger.addEventListener('click', openThemeDialog);
-  els.themeClear.addEventListener('click', () => applyTheme(null));
+  els.themeClear.addEventListener('click', async () => {
+    await applyTheme(null);
+    els.themeTrigger.focus();
+  });
   els.themeDialogClose.addEventListener('click', () => els.themeDialog.close());
   els.themeDialog.addEventListener('click', (event) => {
     if (event.target === els.themeDialog) els.themeDialog.close();
@@ -2214,11 +2390,18 @@ function bindEvents() {
     // 先让关系链高亮保持可见，指针重新移入节点时再按正常悬停处理。
     state.hovered = null;
     hideTooltip();
-    requestAnimationFrame(() => applyFocus());
+    requestAnimationFrame(() => {
+      applyFocus();
+      if (isMobileLayout()) els.viewport.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
   });
   els.pathHint.addEventListener('click', (event) => {
     if (event.target.closest('[data-path-clear]')) {
       clearPath();
+      return;
+    }
+    if (event.target.closest('[data-path-circular]')) {
+      switchPathToCircular();
       return;
     }
     if (event.target.closest('[data-path-reopen]') && state.path) {
@@ -2239,6 +2422,10 @@ function bindEvents() {
   els.pathResult.addEventListener('click', async (event) => {
     if (event.target.closest('[data-path-close]')) {
       els.pathDialog.close();
+      return;
+    }
+    if (event.target.closest('[data-path-circular]')) {
+      await switchPathToCircular();
       return;
     }
     if (event.target.closest('[data-path-reset]')) {
@@ -2265,8 +2452,9 @@ function bindEvents() {
     const go = event.target.closest('[data-path-goto]');
     if (go) {
       els.pathDialog.close();
-      selectCharacter(go.dataset.pathGoto);
+      await selectCharacter(go.dataset.pathGoto);
       revealPanelOnMobile();
+      focusPanelHeading();
     }
   });
   ['from', 'to'].forEach((side) => {
@@ -2314,9 +2502,7 @@ function bindEvents() {
 
   $('#compare-hint')?.addEventListener('click', (event) => {
     if (!event.target.closest('[data-cancel-compare]')) return;
-    state.compareFrom = null;
-    els.canvasWrap.classList.remove('is-compare');
-    updateCompareHint();
+    cancelCompare();
   });
 
   els.backToChart?.addEventListener('click', () => {
@@ -2332,6 +2518,14 @@ function bindEvents() {
       return;
     }
     if (event.target.closest('a')) return;
+    const expand = event.target.closest('[data-expand-cat]');
+    if (expand) {
+      const catId = expand.dataset.expandCat;
+      if (state.expandedCategories.has(catId)) state.expandedCategories.delete(catId);
+      else state.expandedCategories.add(catId);
+      renderPanel();
+      return;
+    }
     const compare = event.target.closest('[data-compare-with]');
     if (compare) {
       enterCompareMode(compare.dataset.compareWith);
@@ -2463,29 +2657,43 @@ function bindEvents() {
       const active = state.searchResults[state.searchIndex];
       if (active) chooseSearchResult(active.name);
     } else if (event.key === 'Escape') {
-      closeSearch();
+      event.preventDefault();
+      event.stopPropagation();
+      closeSearch({ restoreFocus: true });
     }
+  });
+  els.searchPopover.addEventListener('focusout', () => {
+    setTimeout(() => {
+      if (els.searchPopover.hidden) return;
+      const active = document.activeElement;
+      if (active !== els.searchTrigger && !els.searchPopover.contains(active)) closeSearch();
+    }, 0);
   });
 
   document.addEventListener('keydown', (event) => {
+    if (
+      els.relationDialog?.open ||
+      els.pathDialog?.open ||
+      els.themeDialog?.open ||
+      els.sourceDialog?.open
+    ) {
+      return;
+    }
     if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
       event.preventDefault();
       if (els.searchPopover.hidden) openSearch();
-      else closeSearch();
+      else closeSearch({ restoreFocus: true });
     }
     if (event.key === 'Escape') {
-      if (state.compareFrom) {
-        state.compareFrom = null;
-        els.canvasWrap.classList.remove('is-compare');
-        updateCompareHint();
+      if (!els.searchPopover.hidden) {
+        closeSearch({ restoreFocus: true });
         return;
       }
-      if (els.relationDialog?.open) return;
-      if (els.pathDialog?.open) return;
-      if (els.themeDialog?.open) return;
-      if (els.sourceDialog.open) return;
-      if (!els.searchPopover.hidden) closeSearch();
-      else if (state.selected) clearSelection();
+      if (state.compareFrom) {
+        cancelCompare();
+        return;
+      }
+      if (state.selected) clearSelection();
     }
   });
 
@@ -2505,6 +2713,7 @@ function bindEvents() {
   els.dialogClose.addEventListener('click', () => els.sourceDialog.close());
   els.dialogOk.addEventListener('click', () => els.sourceDialog.close());
   $('#download-data').addEventListener('click', downloadData);
+  els.retryRender?.addEventListener('click', retryRenderAfterFailure);
   els.sourceDialog.addEventListener('click', (event) => {
     if (event.target === els.sourceDialog) els.sourceDialog.close();
   });
@@ -2512,7 +2721,7 @@ function bindEvents() {
   $('#chart-empty').addEventListener('click', (event) => {
     if (event.target.closest('[data-reset-filters]')) {
       state.hidden = new Set(['mention']);
-      if (state.path) clearPath({ repaint: false });
+      if (state.path) clearPath({ repaint: false, syncUrl: false });
       updateLegend();
       updateUrlState();
       requestRender({ edgesOnly: true });
@@ -2521,7 +2730,7 @@ function bindEvents() {
       state.hidden = new Set(['mention']);
       state.theme = null;
       state.nation = '全部';
-      if (state.path) clearPath({ repaint: false });
+      if (state.path) clearPath({ repaint: false, syncUrl: false });
       updateThemeUI();
       updateNationTabs();
       refreshLegendCounts();
@@ -2533,15 +2742,7 @@ function bindEvents() {
   });
 
   els.originBtn.addEventListener('click', () => {
-    state.hovered = null;
-    state.selected = null;
-    clearArcHover();
-    renderPanel();
-    els.panel.scrollTop = 0;
-    updateUrlState({ push: true });
-    if (state.layoutMode === 'linear') els.viewport.scrollTo({ left: 0, behavior: 'smooth' });
-    applyFocus();
-    updateBackToChart();
+    resetView();
   });
 
   els.layoutToggle.addEventListener('click', (event) => {
@@ -2551,6 +2752,8 @@ function bindEvents() {
     state.hovered = null;
     clearArcHover();
     updateLayoutToggle();
+    renderPathHint();
+    if (!state.selected) renderPanel();
     updateUrlState({ push: false });
     requestRender({ preserveScroll: false, resetScroll: true });
   });
@@ -2604,6 +2807,8 @@ async function boot() {
   updateStageTitle();
   renderPanel();
 
+  if (!new URLSearchParams(window.location.search).has('layout')) state.layoutMode = defaultLayoutMode();
+
   readStateFromUrl();
   const char = state.selected;
 
@@ -2614,21 +2819,38 @@ async function boot() {
   buildLegend();
   updateLegend();
   updateStageTitle();
-  await requestRender({ resetScroll: !char });
-  state.booted = true;
-  renderPanel();
-  if (char) {
-    requestAnimationFrame(() => {
-      scrollToCharacter(char, 'auto');
-      applyFocus();
-    });
-  }
-  setTimeout(() => {
-    els.loading.classList.add('is-done');
-    if (state.layoutMode === 'linear' && els.viewport.scrollWidth > els.viewport.clientWidth + 12) {
-      els.minimap.classList.add('is-visible');
+
+  let bootRevealed = false;
+  const revealBootUi = () => {
+    if (bootRevealed) return;
+    bootRevealed = true;
+    state.booted = true;
+    renderPanel();
+    if (char) {
+      requestAnimationFrame(() => {
+        scrollToCharacter(char, 'auto');
+        applyFocus();
+      });
     }
-  }, 350);
+    els.loading.classList.add('is-done');
+  };
+  const ok = await requestRender({ resetScroll: !char, onNodesReady: revealBootUi });
+  if (ok) revealBootUi();
+}
+
+async function retryRenderAfterFailure() {
+  if (!els.retryRender || els.retryRender.hidden) return;
+  els.retryRender.hidden = true;
+  els.loading.classList.remove('is-error');
+  els.loading.querySelector('p').textContent = '正在重新绘制关系弧线…';
+  const ok = await requestRender({ resetScroll: !state.selected });
+  if (!ok) return;
+  if (!state.booted) {
+    state.booted = true;
+    renderPanel();
+  }
+  els.loading.classList.add('is-done');
+  if (state.selected) requestAnimationFrame(() => applyFocus());
 }
 
 boot();

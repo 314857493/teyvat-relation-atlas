@@ -271,7 +271,7 @@ function polarPoint(cx, cy, radius, angle) {
 /**
  * 环形弧长连接图布局。
  *
- * 全部角色按「旧地区在内、新地区在外」分成三个同心圆环，避免 127 个头像
+ * 全部角色按「旧地区在内、新地区在外」分成三个同心圆环，避免 129 个头像
  * 挤在同一个圆周上；单独查看某个地区时自动退化为单环。
  */
 export function buildCircularLayout(
@@ -305,7 +305,7 @@ export function buildCircularLayout(
   const fractions = single
     ? [
         singleRing
-          ? 0.8
+          ? 0.92
           : characters.length < 8
             ? 0.56
             : characters.length < 16
@@ -344,7 +344,9 @@ export function buildCircularLayout(
         group = { nation: char.nation, ring: ring.index, radius, start: theta, end: theta, items: [] };
       }
       const p = polarPoint(center.x, center.y, radius, theta);
-      const scale = Math.min(1, maxR / 325);
+      const scale = singleRing
+        ? Math.max(0.7, Math.min(1, maxR / 325))
+        : Math.min(1, maxR / 325);
       const base = single
         ? chars.length < 8
           ? 46

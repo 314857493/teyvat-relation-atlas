@@ -41,7 +41,7 @@
       </header>
 
       <section class="controlbar" aria-label="筛选">
-        <div class="nation-tabs" id="nation-tabs" role="tablist" aria-label="按地区筛选"></div>
+        <div class="nation-tabs" id="nation-tabs" role="group" aria-label="按地区筛选"></div>
         <div class="legend" id="legend" aria-label="按关系类型筛选"></div>
         <div class="view-count" id="view-count"></div>
       </section>
@@ -52,7 +52,7 @@
             <div class="stage-title">
               <p class="eyebrow" id="stage-kicker">ALL OF TEYVAT</p>
               <h2 id="stage-name">七国与旅途的相遇</h2>
-              <p class="stage-meta" id="stage-meta"></p>
+              <p class="stage-meta" id="stage-meta" aria-live="polite"></p>
             </div>
             <div class="stage-tools">
               <button class="stage-tool-btn" id="theme-trigger" type="button" aria-haspopup="dialog"
@@ -76,7 +76,7 @@
                 <span class="switch-track"><span class="switch-thumb"></span></span>
                 <span class="switch-label">语音提及</span>
               </label>
-              <button class="ghost-btn small" id="origin-btn" type="button">回到起点</button>
+              <button class="ghost-btn small" id="origin-btn" type="button" title="清除选择、主题与筛选，恢复默认视图">重置视图</button>
             </div>
           </div>
 
@@ -93,9 +93,9 @@
                 </div>
               </div>
             </div>
-            <div class="compare-hint" id="compare-hint" hidden></div>
+            <div class="compare-hint" id="compare-hint" role="status" hidden></div>
             <div class="path-hint" id="path-hint" role="status" hidden></div>
-            <div class="chart-empty" id="chart-empty" hidden>
+            <div class="chart-empty" id="chart-empty" role="status" aria-live="polite" hidden>
               <div class="empty-card">
                 <span class="empty-sigil">◇</span>
                 <h3>当前筛选下没有弧线</h3>
@@ -146,6 +146,7 @@
       </div>
       <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
       <div class="search-hint" aria-live="polite">支持中文名、别名、英文名、称号、地区与 CV · ↑↓ 选择 · Enter 定位</div>
+      <div class="visually-hidden" id="search-status" role="status" aria-live="polite"></div>
     </div>
 
     <div class="node-tooltip" id="node-tooltip" hidden></div>
@@ -156,8 +157,8 @@
     </button>
 
     <dialog class="relation-dialog" id="relation-dialog" aria-labelledby="relation-dialog-title">
+      <button class="dialog-close" id="relation-dialog-close" type="button" aria-label="关闭">×</button>
       <div class="relation-dialog-inner">
-        <button class="dialog-close" id="relation-dialog-close" type="button" aria-label="关闭">×</button>
         <div class="relation-dialog-pair" id="relation-dialog-pair"></div>
         <div class="relation-dialog-meta" id="relation-dialog-meta"></div>
         <div class="relation-dialog-body" id="relation-dialog-body"></div>
@@ -222,11 +223,11 @@
       </div>
     </dialog>
 
-    <dialog class="source-dialog" id="source-dialog">
+    <dialog class="source-dialog" id="source-dialog" aria-labelledby="source-dialog-title">
       <div class="dialog-head">
         <div>
           <p class="eyebrow">DATA & METHOD</p>
-          <h2>数据与来源</h2>
+          <h2 id="source-dialog-title">数据与来源</h2>
         </div>
         <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭">×</button>
       </div>
@@ -237,9 +238,10 @@
       </div>
     </dialog>
 
-    <div class="loading" id="loading">
+    <div class="loading" id="loading" role="status" aria-live="polite">
       <div class="loading-sigil">✦</div>
       <p>正在展开提瓦特的关系之网…</p>
+      <button class="primary-btn loading-retry" id="retry-render" type="button" hidden>重试绘制关系弧线</button>
     </div>
 
     <script type="module" src="/src/main.js"></script>

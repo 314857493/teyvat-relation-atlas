@@ -2,9 +2,16 @@
 	root * /srv
 	encode zstd gzip
 
-	# 带指纹的构建产物和头像都是不可变资源，可以长缓存。
-	@immutable path /assets/* /avatars/*
-	header @immutable Cache-Control "public, max-age=2592000"
+	# 带内容指纹的构建产物可以长缓存；头像 URL 不带指纹，TTL 不宜过长。
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	@avatars path /avatars/*
+	header @avatars Cache-Control "public, max-age=86400"
+
+	# 入口 HTML 不能启发式缓存，否则旧 index 会引用已删除的旧 hash 资源。
+	@entry path / /index.html
+	header @entry Cache-Control "no-cache, must-revalidate"
 
 	# 资源目录下缺失的文件必须真的 404。
 	# 如果也走 index.html 回退，浏览器会把 HTML 当图片/脚本解析并静默失败，
