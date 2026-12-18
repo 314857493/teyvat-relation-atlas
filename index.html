@@ -55,6 +55,18 @@
               <p class="stage-meta" id="stage-meta"></p>
             </div>
             <div class="stage-tools">
+              <button class="stage-tool-btn" id="theme-trigger" type="button" aria-haspopup="dialog"
+                aria-controls="theme-dialog" title="按主题 / 阵营查看群像">
+                <span class="st-glyph" aria-hidden="true">✦</span>
+                <span class="st-text" id="theme-trigger-label">主题群像</span>
+              </button>
+              <button class="stage-tool-btn is-clear" id="theme-clear" type="button" hidden
+                aria-label="退出主题，查看全部角色" title="退出主题">×</button>
+              <button class="stage-tool-btn" id="path-trigger" type="button" aria-haspopup="dialog"
+                aria-controls="path-dialog" title="查找两位角色之间的最短关系链">
+                <span class="st-glyph" aria-hidden="true">⇢</span>
+                <span class="st-text">关系链</span>
+              </button>
               <div class="layout-toggle" id="layout-toggle" role="group" aria-label="布局切换">
                 <button type="button" data-layout="circular" class="is-active">环形</button>
                 <button type="button" data-layout="linear">线性</button>
@@ -82,6 +94,7 @@
               </div>
             </div>
             <div class="compare-hint" id="compare-hint" hidden></div>
+            <div class="path-hint" id="path-hint" role="status" hidden></div>
             <div class="chart-empty" id="chart-empty" hidden>
               <div class="empty-card">
                 <span class="empty-sigil">◇</span>
@@ -148,6 +161,64 @@
         <div class="relation-dialog-pair" id="relation-dialog-pair"></div>
         <div class="relation-dialog-meta" id="relation-dialog-meta"></div>
         <div class="relation-dialog-body" id="relation-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <dialog class="theme-dialog" id="theme-dialog" aria-labelledby="theme-dialog-title">
+      <div class="theme-dialog-head">
+        <div>
+          <p class="eyebrow">THEME ENSEMBLES</p>
+          <h2 id="theme-dialog-title">主题群像</h2>
+          <p class="theme-dialog-sub">按组织与故事线收拢人群：只留下主题成员，以及成员彼此之间的关系。</p>
+        </div>
+        <button class="dialog-close" id="theme-dialog-close" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="theme-grid" id="theme-grid"></div>
+      <div class="theme-dialog-foot">
+        <button class="ghost-btn small" id="theme-reset" type="button">← 查看全部角色</button>
+        <span>主题可与关系类型、环形 / 线性布局叠加</span>
+      </div>
+    </dialog>
+
+    <dialog class="path-dialog" id="path-dialog" aria-labelledby="path-dialog-title">
+      <div class="path-dialog-inner">
+        <div class="path-dialog-head">
+          <div>
+            <p class="eyebrow">RELATION PATH</p>
+            <h2 id="path-dialog-title">关系链查询</h2>
+          </div>
+          <button class="dialog-close" id="path-dialog-close" type="button" aria-label="关闭">×</button>
+        </div>
+        <p class="path-intro">选两位角色，在目前开启的关系类型中找出最短的一条关系链。</p>
+        <div class="path-pickers">
+          <div class="path-field" data-side="from">
+            <label for="path-from-input">角色 A</label>
+            <div class="path-field-box">
+              <span class="pf-badge" aria-hidden="true">A</span>
+              <input id="path-from-input" type="text" role="combobox" aria-expanded="false"
+                aria-controls="path-from-suggest" aria-autocomplete="list" aria-label="选择起点角色"
+                placeholder="输入或选择角色" autocomplete="off" spellcheck="false" />
+            </div>
+            <div class="path-suggest" id="path-from-suggest" role="listbox" aria-label="起点角色候选" hidden></div>
+          </div>
+          <button class="path-swap" id="path-swap" type="button" aria-label="交换起点与终点" title="交换">⇄</button>
+          <div class="path-field" data-side="to">
+            <label for="path-to-input">角色 B</label>
+            <div class="path-field-box">
+              <span class="pf-badge" aria-hidden="true">B</span>
+              <input id="path-to-input" type="text" role="combobox" aria-expanded="false"
+                aria-controls="path-to-suggest" aria-autocomplete="list" aria-label="选择终点角色"
+                placeholder="输入或选择角色" autocomplete="off" spellcheck="false" />
+            </div>
+            <div class="path-suggest" id="path-to-suggest" role="listbox" aria-label="终点角色候选" hidden></div>
+          </div>
+        </div>
+        <p class="path-range" id="path-range"></p>
+        <div class="path-result" id="path-result" aria-live="polite"></div>
+        <div class="path-dialog-foot">
+          <button class="ghost-btn small" id="path-clear" type="button">清空</button>
+          <button class="primary-btn" id="path-search" type="button">查找关系链</button>
+        </div>
       </div>
     </dialog>
 

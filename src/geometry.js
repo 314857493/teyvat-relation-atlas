@@ -274,11 +274,15 @@ function polarPoint(cx, cy, radius, angle) {
  * 全部角色按「旧地区在内、新地区在外」分成三个同心圆环，避免 127 个头像
  * 挤在同一个圆周上；单独查看某个地区时自动退化为单环。
  */
-export function buildCircularLayout(characters, { nation, viewportWidth, viewportHeight }) {
+export function buildCircularLayout(
+  characters,
+  { nation, viewportWidth, viewportHeight, singleRing = false },
+) {
   const width = Math.max(320, Math.round(viewportWidth || 900));
   const height = Math.max(320, Math.round(viewportHeight || 700));
   const center = { x: width / 2, y: height / 2 };
-  const single = nation !== '全部';
+  // 主题群像人数少、且不按国土分区，强制单环可获得更大的头像与常驻标签。
+  const single = singleRing || nation !== '全部';
   const maxR = Math.max(118, Math.min(width, height) / 2 - (single ? 62 : 24));
 
   const centerChars = single
@@ -299,7 +303,15 @@ export function buildCircularLayout(characters, { nation, viewportWidth, viewpor
   }
 
   const fractions = single
-    ? [characters.length < 8 ? 0.56 : characters.length < 16 ? 0.7 : 0.84]
+    ? [
+        singleRing
+          ? 0.8
+          : characters.length < 8
+            ? 0.56
+            : characters.length < 16
+              ? 0.7
+              : 0.84,
+      ]
     : [0.6, 0.8, 1];
 
   const rings = [];
