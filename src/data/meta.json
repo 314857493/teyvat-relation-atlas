@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-24T02:12:23.306Z",
-  "characters": 127,
-  "relations": 778,
-  "curated": 296,
-  "mentions": 482,
+  "generatedAt": "2026-12-18T03:22:54.366Z",
+  "characters": 129,
+  "relations": 804,
+  "curated": 315,
+  "mentions": 489,
   "categories": {
     "family": 19,
     "mentor": 14,
-    "friend": 129,
+    "friend": 133,
     "rival": 11,
-    "colleague": 76,
-    "bond": 47,
-    "mention": 482
+    "colleague": 89,
+    "bond": 49,
+    "mention": 489
   },
   "nations": [
     "旅行者",

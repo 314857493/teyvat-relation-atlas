@@ -7,6 +7,8 @@ const CACHE = path.join(ROOT, 'data/cache');
 const AVATAR_DIR = path.join(ROOT, 'public/avatars');
 const API = 'https://gi.yatta.moe/api/v2/CHS';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36';
+const FRESH = process.argv.includes('--fresh');
+const PULLED_AT = Date.now();
 
 await fs.mkdir(CACHE, { recursive: true });
 await fs.mkdir(AVATAR_DIR, { recursive: true });
@@ -64,13 +66,17 @@ async function getJSON(url, tries = 4) {
 
 async function cachedJSON(key, url) {
   const file = path.join(CACHE, key);
-  try {
-    return JSON.parse(await fs.readFile(file, 'utf8'));
-  } catch {
-    const data = await getJSON(url);
-    await fs.writeFile(file, JSON.stringify(data));
-    return data;
+  if (!FRESH) {
+    try {
+      return JSON.parse(await fs.readFile(file, 'utf8'));
+    } catch {}
   }
+  // Yatta sits behind Cloudflare, which kept serving a 10-day-old avatar list
+  // (without the two newest characters) until a cache-busting query was added.
+  const sep = url.includes('?') ? '&' : '?';
+  const data = await getJSON(`${url}${sep}_=${PULLED_AT}`);
+  await fs.writeFile(file, JSON.stringify(data));
+  return data;
 }
 
 async function pool(items, limit, fn) {

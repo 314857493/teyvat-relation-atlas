@@ -2366,5 +2366,157 @@
     "label": "火神与派蒙",
     "note": "派蒙在纳塔与玛薇卡并肩。",
     "prov": "main"
+  },
+  {
+    "source": "达妮卡",
+    "target": "安娜丝塔夏",
+    "category": "colleague",
+    "label": "女皇与女仆长",
+    "note": "达妮卡是至冬宫的宫廷女仆长，女皇将内务与暗中的「清扫」都交托给她，信任有加。",
+    "prov": "voice"
+  },
+  {
+    "source": "达妮卡",
+    "target": "薇斯纳",
+    "category": "friend",
+    "label": "同门冤家",
+    "note": "两人自幼相识，一同被「队长」收为亲传弟子；训练场上互不相让，私下却会替对方缠绷带、互相关心。",
+    "prov": "voice"
+  },
+  {
+    "source": "达妮卡",
+    "target": "迪希雅",
+    "category": "friend",
+    "label": "佣兵之交",
+    "note": "达妮卡与迪希雅在须弥沙漠不打不相识，如今仍以「哥们姐们」相称、书信往来，是佣兵间的最高信任。",
+    "prov": "voice"
+  },
+  {
+    "source": "达妮卡",
+    "target": "艾梅莉埃",
+    "category": "friend",
+    "label": "湖光铃兰",
+    "note": "达妮卡曾卷入枫丹灰河的一起案件，艾梅莉埃找出的新证据替她洗脱了嫌疑；两人的相识始于一朵湖光铃兰。",
+    "prov": "voice"
+  },
+  {
+    "source": "达妮卡",
+    "target": "米提亚",
+    "category": "colleague",
+    "label": "同僚",
+    "note": "米提亚曾把达妮卡误认成鲸鱼妖精，被她狠狠瞪了一眼；达妮卡仍称赞他是难得的杰出学者。",
+    "prov": "voice"
+  },
+  {
+    "source": "达妮卡",
+    "target": "瓦列里",
+    "category": "colleague",
+    "label": "同僚",
+    "note": "瓦列里曾与达妮卡接洽任务，对她的利落干练印象深刻，称她不愧是女皇陛下的近臣。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "薇斯纳",
+    "category": "colleague",
+    "label": "女皇与冬契军",
+    "note": "薇斯纳将效忠女皇视为风仙一族的职责与个人选择，也感念女皇的关怀；女皇则亲切地唤她「薇秋什卡」。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "阿蕾奇诺",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "阿蕾奇诺感念女皇的赦免与真正的「慈爱」，也坦言若被迫决裂会向她挥剑；女皇允许她以牺牲换取「壁炉之家」的独立。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "达达利亚",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "达达利亚称女皇大人其实很温柔，只是不得不变得冷酷；女皇则评价阿贾克斯还太年轻，但学得很快。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "哥伦比娅",
+    "category": "friend",
+    "label": "女皇与月之少女",
+    "note": "女皇说那只飞进宫廷的小鸽子歌声明亮而遥远，愿她无忧无虑地飞翔；哥伦比娅也记得女皇在花园里静静听她唱歌。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "桑多涅",
+    "category": "colleague",
+    "label": "愚人众执行官",
+    "note": "女皇唤桑多涅「玛丽诺奇卡」，记得她刚到至冬时的孤僻；桑多涅则好奇女皇如何将情感冻结得如此彻底。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "奥黛塔",
+    "category": "bond",
+    "label": "女皇与舞者",
+    "note": "女皇看过奥黛塔母亲的舞，也欣赏奥黛塔决绝炽烈的舞步，暂不打算让她继承任何人的名衔；奥黛塔视女皇为全至冬的信仰。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "沃雅妮莎",
+    "category": "bond",
+    "label": "女皇与歌者",
+    "note": "女皇说沃雅妮莎的歌声哀伤却明亮，值得被爱；沃雅妮莎愿为女皇陛下演唱水妖一族的老歌。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "米提亚",
+    "category": "colleague",
+    "label": "女皇与学者",
+    "note": "女皇评价米提亚是安静、严谨、勤恳的学者；米提亚则打趣，原来女皇陛下喜欢清净。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "温迪",
+    "category": "colleague",
+    "label": "风神与冰之女皇",
+    "note": "温迪眼中的安娜丝塔夏从一开始就是温柔慈爱的神；女皇对这位风神只留下一句「少喝点吧」。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "钟离",
+    "category": "colleague",
+    "label": "冰与岩的契约",
+    "note": "女皇与摩拉克斯立有契约，说他守护璃月的意志与实力可以毫无保留地相信；钟离则把这份契约称作「坚冰与层岩」的互信。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "雷电将军",
+    "category": "colleague",
+    "label": "雷神与冰之女皇",
+    "note": "女皇为巴尔泽布追求永恒所付的代价而感慨，也欣慰友人的妹妹被唤醒；雷电将军认为女皇应当拥有纠正世界的资格。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "纳西妲",
+    "category": "colleague",
+    "label": "草神与冰之女皇",
+    "note": "女皇对「布耶尔」的记忆似乎有些错位；纳西妲则将至冬一切生命的明媚归功于「慈爱」的滋养。",
+    "prov": "voice"
+  },
+  {
+    "source": "安娜丝塔夏",
+    "target": "玛薇卡",
+    "category": "colleague",
+    "label": "火神与冰之女皇",
+    "note": "玛薇卡认可安娜丝塔夏身为魔神却拥有「降临者级」的力量；女皇也知晓赫布里穆之名属于敢于以凡人之躯点燃太阳的勇士。",
+    "prov": "voice"
   }
 ]

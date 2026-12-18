@@ -558,7 +558,7 @@
     "constellation": "歌仙座",
     "faction": "蒙德城",
     "cv": "喵酱",
-    "degree": 22,
+    "degree": 23,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -1204,7 +1204,7 @@
     "constellation": "岩王帝君座",
     "faction": "璃月港",
     "cv": "彭博",
-    "degree": 26,
+    "degree": 27,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -1850,7 +1850,7 @@
     "constellation": "天下人座",
     "faction": "稻妻城",
     "cv": "菊花花",
-    "degree": 21,
+    "degree": 22,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -2462,7 +2462,7 @@
     "constellation": "智慧主座",
     "faction": "须弥城",
     "cv": "花玲",
-    "degree": 20,
+    "degree": 21,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -2564,7 +2564,7 @@
     "constellation": "浪客座",
     "faction": "无",
     "cv": "鹿喑",
-    "degree": 10,
+    "degree": 11,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -2632,7 +2632,7 @@
     "constellation": "蝎尾鬃狮座",
     "faction": "镀金旅团",
     "cv": "陈雨",
-    "degree": 11,
+    "degree": 12,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -2904,7 +2904,7 @@
     "constellation": "司颂座",
     "faction": "枫丹廷",
     "cv": "钱琛",
-    "degree": 17,
+    "degree": 18,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3108,7 +3108,7 @@
     "constellation": "香氛瓶座",
     "faction": "枫丹廷",
     "cv": "木子橙",
-    "degree": 11,
+    "degree": 12,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3380,7 +3380,7 @@
     "constellation": "不败阳焰座",
     "faction": "维茨特兰",
     "cv": "李晔",
-    "degree": 15,
+    "degree": 16,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3652,7 +3652,7 @@
     "constellation": "夜行灯座",
     "faction": "执灯人",
     "cv": "马正阳",
-    "degree": 9,
+    "degree": 10,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3754,7 +3754,7 @@
     "constellation": "御月鸽座",
     "faction": "银月之庭",
     "cv": "杨梦露",
-    "degree": 9,
+    "degree": 10,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3856,7 +3856,7 @@
     "constellation": "鲸天座",
     "faction": "愚人众",
     "cv": "鱼冻",
-    "degree": 11,
+    "degree": 12,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3890,7 +3890,7 @@
     "constellation": "净炼火座",
     "faction": "愚人众",
     "cv": "黄莺",
-    "degree": 14,
+    "degree": 15,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3924,7 +3924,7 @@
     "constellation": "镜中奇械座",
     "faction": "愚人众",
     "cv": "洪海天",
-    "degree": 12,
+    "degree": 14,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3958,7 +3958,7 @@
     "constellation": "迅捷犬座",
     "faction": "至冬",
     "cv": "王辅平",
-    "degree": 5,
+    "degree": 6,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -3992,7 +3992,7 @@
     "constellation": "雪鹄座",
     "faction": "科洛列夫茨基剧团",
     "cv": "潘丹妮",
-    "degree": 8,
+    "degree": 9,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -4026,7 +4026,7 @@
     "constellation": "花序座",
     "faction": "冬契军",
     "cv": "龟娘",
-    "degree": 6,
+    "degree": 8,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -4060,7 +4060,7 @@
     "constellation": "金鳍座",
     "faction": "科洛列夫茨基剧团",
     "cv": "苏婉",
-    "degree": 10,
+    "degree": 12,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -4094,7 +4094,7 @@
     "constellation": "纽结座",
     "faction": "至冬皇家能源协会",
     "cv": "苏尚卿",
-    "degree": 5,
+    "degree": 7,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -4128,7 +4128,7 @@
     "constellation": "熊罴座",
     "faction": "愚人众第一近卫掷弹兵团",
     "cv": "淦子齐",
-    "degree": 8,
+    "degree": 10,
     "sources": [
       {
         "label": "Biligame WIKI",
@@ -4137,6 +4137,74 @@
       {
         "label": "Project Amber",
         "url": "https://gi.yatta.moe/chs/archive/avatar/10000137"
+      }
+    ]
+  },
+  {
+    "id": "10000149",
+    "name": "安娜丝塔夏",
+    "en": "Anastasya",
+    "avatar": "avatars/UI_AvatarIcon_Anastasya.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "冰",
+    "elementColor": "#9fd8ea",
+    "rarity": 5,
+    "weapon": "弓",
+    "birthday": [
+      12,
+      22
+    ],
+    "release": 1797285600,
+    "releaseDate": "2026-12-14",
+    "title": "霜冕昭苏",
+    "description": "全至冬的女皇，「愚人众」所效忠的对象，誓要反抗天理的冰之魔神。",
+    "constellation": "复临主尊座",
+    "faction": "苍星王廷",
+    "cv": "刘校妤",
+    "degree": 19,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E5%AE%89%E5%A8%9C%E4%B8%9D%E5%A1%94%E5%A4%8F"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000149"
+      }
+    ]
+  },
+  {
+    "id": "10000147",
+    "name": "达妮卡",
+    "en": "Danica",
+    "avatar": "avatars/UI_AvatarIcon_Danica.webp",
+    "nation": "至冬",
+    "regionOrder": 8,
+    "element": "雷",
+    "elementColor": "#b48ce0",
+    "rarity": 5,
+    "weapon": "双手剑",
+    "birthday": [
+      4,
+      9
+    ],
+    "release": 1797285600,
+    "releaseDate": "2026-12-14",
+    "title": "冬宫侍影",
+    "description": "至冬宫的宫廷女仆长，行事严谨、战力强悍。",
+    "constellation": "逆戟鲸座",
+    "faction": "至冬宫",
+    "cv": "朱婧",
+    "degree": 8,
+    "sources": [
+      {
+        "label": "Biligame WIKI",
+        "url": "https://wiki.biligame.com/ys/%E8%BE%BE%E5%A6%AE%E5%8D%A1"
+      },
+      {
+        "label": "Project Amber",
+        "url": "https://gi.yatta.moe/chs/archive/avatar/10000147"
       }
     ]
   },

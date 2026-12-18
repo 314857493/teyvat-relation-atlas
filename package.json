@@ -6,7 +6,8 @@
     "dev": "vite --host 127.0.0.1 --port 5178",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4178",
-    "data": "node scripts/fetch-data.mjs && node scripts/build-app-data.mjs"
+    "data": "node scripts/fetch-data.mjs && node scripts/build-app-data.mjs",
+    "data:fresh": "node scripts/fetch-data.mjs --fresh && node scripts/build-app-data.mjs"
   },
   "keywords": [
     "genshin",
